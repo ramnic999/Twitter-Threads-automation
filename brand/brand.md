@@ -48,7 +48,8 @@ HOW TO FILL THIS IN
 
 ## Offers / CTAs
 <!-- What you want people to DM you about. Used in max 1 post per week. -->
-- Keyword: FRONT -> [what they get, e.g. my front lever progression guide]
+- Main offer: I help calisthenics athletes break through front lever plateaus and start progressing again. I also teach elite pulling skills.
+- Keyword: DM me "FRONT" to work 1:1.
 
 ## Topics to avoid
 <!-- Anything you never want posted about. -->

@@ -1,13 +1,21 @@
 {
   "posting": {
     "timezone": "Europe/London",
-    "times": ["13:00", "17:00", "22:00"]
+    "times": [
+      "13:00",
+      "17:00",
+      "22:00"
+    ]
   },
   "generator": {
     "timezone": "Europe/Warsaw"
   },
   "posts_per_week": 21,
   "max_cta_per_week": 1,
-  "platforms": ["x", "threads"],
-  "claude_model": "claude-opus-5-5"
+  "platforms": [
+    "x",
+    "threads"
+  ],
+  "claude_model": "claude-opus-5-5",
+  "threads_topic_tag": "Calisthenics"
 }

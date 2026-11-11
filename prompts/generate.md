@@ -23,11 +23,15 @@ Write exactly {{NUM_POSTS}} posts.
 
 - Use the transcripts first. Find 3 to 6 separate ideas per transcript, one idea per post. Don't repeat the same idea twice.
 - Only if the transcripts don't give you enough ideas, use the research section to fill the rest. Research is a fallback, not a main source.
-- Mix these formats across the week:
-  - "single": one sharp point or tip
-  - "list": a short list of steps, mistakes, or cues (plain lines, no markdown bullets or numbers with symbols like **)
-  - "story": an injury/comeback/struggle he actually describes in the source or brand, then the lesson
-  - "myth": a common belief, then why it's wrong
+- Follow the PLAYBOOK inside the brand section: it explains what works and why.
+- Mix these formats across the week (use each at least once, none more than 6 times):
+  - "value": one skill detail explained deeper than anyone else does (cue, progression, mistake and fix)
+  - "myth": what the reader believes, why it's wrong, the counter-argument (mindset shift)
+  - "story": a struggle/injury/plateau he actually describes in the source or brand, then the lesson
+  - "recently": something that recently happened in his training, as described in the source
+  - "list": 3 to 7 mistakes, cues or signs, one per line (plain lines, no bullet symbols or markdown)
+  - "idea": an interesting observation about training most people haven't considered
+  - "proof": his own real progress or results, only if they appear in the source
 
 # VOICE RULES
 - Sound like a real person talking, not a brand. Lowercase is fine.
@@ -48,7 +52,7 @@ Write exactly {{NUM_POSTS}} posts.
 - If a post needs a fact you don't have, write it without that fact.
 
 # CTA RULES
-- At most {{MAX_CTA}} post(s) in this batch may include a soft call to action, using an offer from the brand section, for example: "dm me FRONT on ig if you're stuck on front lever".
+- At most {{MAX_CTA}} post(s) in this batch may include a call to action, using the offer from the brand section, for example: "if you've been stuck on front lever for months, dm me FRONT on ig and we'll work 1:1". Put it on a strong value or myth post, not a random one.
 - All other posts have no CTA, no "follow me", no "link in bio".
 
 # LENGTH MIX
@@ -69,7 +73,7 @@ Return ONLY valid JSON, nothing before or after it, in exactly this shape:
   "posts": [
     {
       "idea": "short description of the idea, for the reviewer",
-      "format": "single | list | story | myth",
+      "format": "value | myth | story | recently | list | idea | proof",
       "length": "short | long",
       "x": "the X post text",
       "threads": "the Threads post text",

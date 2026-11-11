@@ -59,11 +59,13 @@ def post_to_x(text: str) -> str:
     return f"https://x.com/i/web/status/{r.json()['data']['id']}"
 
 
-def post_to_threads(text: str) -> str:
+def post_to_threads(text: str, topic_tag: str | None) -> str:
     token = os.environ["THREADS_ACCESS_TOKEN"]
     # Step 1: create the post (not visible yet).
-    r = requests.post(f"{THREADS_API}/me/threads", timeout=30, data={
-        "media_type": "TEXT", "text": text, "access_token": token})
+    data = {"media_type": "TEXT", "text": text, "access_token": token}
+    if topic_tag:
+        data["topic_tag"] = topic_tag  # Threads' topic label (not a hashtag in the text)
+    r = requests.post(f"{THREADS_API}/me/threads", timeout=30, data=data)
     if r.status_code != 200:
         raise RuntimeError(f"Threads (create) said {r.status_code}: {r.text[:300]}")
     creation_id = r.json()["id"]
@@ -131,7 +133,7 @@ def main():
         save_queue(queue)
     if "threads" in platforms and not post.get("threads_url"):
         try:
-            post["threads_url"] = post_to_threads(post["threads"])
+            post["threads_url"] = post_to_threads(post["threads"], settings.get("threads_topic_tag"))
             print(f"Threads: {post['threads_url']}")
         except KeyError as e:
             errors.append(f"Threads: missing GitHub secret {e}")

@@ -38,7 +38,7 @@ POST_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "idea": {"type": "string"},
-                    "format": {"type": "string", "enum": ["single", "list", "story", "myth"]},
+                    "format": {"type": "string", "enum": ["value", "myth", "story", "recently", "list", "idea", "proof"]},
                     "length": {"type": "string", "enum": ["short", "long"]},
                     "x": {"type": "string"},
                     "threads": {"type": "string"},
