@@ -76,7 +76,7 @@ def read_research() -> str:
     return "\n".join(lines).strip()
 
 
-def build_prompt(settings, transcripts, research, recent_ideas) -> str:
+def build_prompt(settings, transcripts, research, recent_ideas, num_posts) -> str:
     brand = strip_comments(BRAND_FILE.read_text(encoding="utf-8"))
     if PLAYBOOK_FILE.exists():
         playbook = strip_comments(PLAYBOOK_FILE.read_text(encoding="utf-8"))
@@ -97,7 +97,7 @@ def build_prompt(settings, transcripts, research, recent_ideas) -> str:
             .replace("{{BRAND}}", brand or "(not filled in yet)")
             .replace("{{TRANSCRIPTS}}", transcripts_text)
             .replace("{{RESEARCH}}", (research or "(not needed this week)") + research_note)
-            .replace("{{NUM_POSTS}}", str(settings["posts_per_week"]))
+            .replace("{{NUM_POSTS}}", str(num_posts))
             .replace("{{MAX_CTA}}", str(settings["max_cta_per_week"])))
 
 
@@ -142,10 +142,18 @@ def main():
     if not transcripts and not research:
         sys.exit("Nothing to write from: inputs/transcripts/ is empty and research.md has no topics.")
 
+    # Don't stretch a little material into 21 near-identical posts.
+    num_posts = needed
+    if not research:
+        num_posts = min(needed, len(transcripts) * 6)
+        if num_posts < needed:
+            print(f"Only enough material for up to {num_posts} posts this week "
+                  f"(add more transcripts or topics in research.md for {needed}).")
+
     print(f"Transcripts: {[n for n, _ in transcripts] or 'none'}")
     queue = load_queue()
     recent_ideas = [p["idea"] for p in queue["posts"][-42:]]
-    posts = ask_claude(settings, build_prompt(settings, transcripts, research, recent_ideas))
+    posts = ask_claude(settings, build_prompt(settings, transcripts, research, recent_ideas, num_posts))
 
     # Check every post and note problems so you see them while reviewing.
     cta_count = 0

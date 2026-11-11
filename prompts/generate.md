@@ -19,12 +19,14 @@ This is who he is, how he talks, and what he believes. Match this voice. Treat i
 </research>
 
 # TASK
-Write exactly {{NUM_POSTS}} posts.
+Write up to {{NUM_POSTS}} posts.
+
+- Every post must be a genuinely different idea. Never reword the same point or reuse the same cue as the main message of two posts. If the material only has enough for fewer posts, write fewer. 10 strong posts beat 21 repetitive ones.
 
 - Use the transcripts first. Find 3 to 6 separate ideas per transcript, one idea per post. Don't repeat the same idea twice.
 - Only if the transcripts don't give you enough ideas, use the research section to fill the rest. Research is a fallback, not a main source.
 - Follow the PLAYBOOK inside the brand section: it explains what works and why.
-- Mix these formats across the week (use each at least once, none more than 6 times):
+- Mix these formats across the week (no format more than 6 times; skip a format when the material doesn't fit it):
   - "value": one skill detail explained deeper than anyone else does (cue, progression, mistake and fix)
   - "myth": what the reader believes, why it's wrong, the counter-argument (mindset shift)
   - "story": a struggle/injury/plateau he actually describes in the source or brand, then the lesson
