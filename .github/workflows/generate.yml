@@ -1,0 +1,37 @@
+# GENERATOR: writes a week of posts from inputs/transcripts/ into queue/queue.json.
+# No schedule: it runs when you (or Claude) press "Run workflow" on the Actions tab.
+name: Generate posts
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test only (show posts, save nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: queue-writes
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Write posts with Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python scripts/generate.py
+      - name: Save queue to the repo
+        if: ${{ !inputs.dry_run }}
+        run: bash scripts/save_changes.sh "Add new posts to the queue"
