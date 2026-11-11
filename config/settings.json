@@ -1,0 +1,8 @@
+{
+  "timezone": "Europe/Warsaw",
+  "posting_times": ["09:00", "14:00", "20:00"],
+  "posts_per_week": 21,
+  "max_cta_per_week": 1,
+  "platforms": ["x", "threads"],
+  "claude_model": "claude-sonnet-5-5"
+}
