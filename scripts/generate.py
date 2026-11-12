@@ -132,6 +132,8 @@ def main():
     dry_run = is_dry_run()
     transcripts = read_transcripts()
     needed = settings["posts_per_week"]
+    if os.getenv("MAX_POSTS", "").strip():  # set by the "how many posts" box on GitHub
+        needed = int(os.environ["MAX_POSTS"])
 
     research = ""
     if len(transcripts) * IDEAS_PER_TRANSCRIPT < needed:
