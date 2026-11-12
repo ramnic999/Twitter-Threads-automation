@@ -54,7 +54,7 @@ Write up to {{NUM_POSTS}} posts.
 - If a post needs a fact you don't have, write it without that fact.
 
 # CTA RULES
-- At most {{MAX_CTA}} post(s) in this batch may include a call to action, using the offer from the brand section, for example: "if you've been stuck on front lever for months, dm me FRONT on ig and we'll work 1:1". Put it on a strong value or myth post, not a random one.
+- At most {{MAX_CTA}} post(s) in this batch may include a call to action, using the offer from the brand section, for example: "if you've been stuck on front lever for months, dm me FRONT and we'll work 1:1". Put it on a strong value or myth post, not a random one. People DM him on the same platform they read the post on, so never mention Instagram or any other app.
 - All other posts have no CTA, no "follow me", no "link in bio".
 
 # LENGTH MIX

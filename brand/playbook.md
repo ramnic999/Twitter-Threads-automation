@@ -57,8 +57,8 @@ They have watched every tutorial already. Generic tips bore them.
 ## CTAs (calls to action)
 - Too many CTAs burn leads: someone who sees one post and DMs is rarely ready to buy. People who read for weeks reach out and buy without objections.
 - So: max 1 direct CTA per week, and it must follow a strong value or mindset-shift post on the same topic.
-- The offer: Mikey helps calisthenics athletes break through front lever plateaus and start progressing again, and teaches elite pulling skills. Keyword: DM "FRONT" (on Instagram) to work 1:1.
-- Good CTA shape: real problem, short insight, then "if you've been stuck on front lever for months, dm me FRONT on ig and we'll work 1:1."
+- The offer: Mikey helps calisthenics athletes break through front lever plateaus and start progressing again, and teaches elite pulling skills. Keyword: DM "FRONT" to work 1:1. People DM him right on the platform they read the post on (X or Threads). Never mention Instagram or other apps.
+- Good CTA shape: real problem, short insight, then "if you've been stuck on front lever for months, dm me FRONT and we'll work 1:1."
 - All other posts sell nothing. Their job is to make readers trust him and feel their plateau.
 
 ## Authenticity
