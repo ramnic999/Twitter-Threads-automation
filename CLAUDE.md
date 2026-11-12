@@ -4,8 +4,11 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
 
 ## Weekly routine (owner sends a Google Drive link with new reels, usually Monday)
 1. Open the Drive folder/files with the Google Drive tools. Skip any file already listed in `inputs/processed_drive_files.json`.
-2. Download each reel and turn the speech into text (ffmpeg + faster-whisper, English).
-   The model downloads from huggingface.co: if that host is blocked, propose adding it to the environment.
+2. Download each reel (too big for the Drive tool) with
+   `curl -L -o reel.mp4 "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t"`
+   (works when the file is shared by link). Transcribe with faster-whisper `small.en`, feeding raw audio
+   from ffmpeg as a float32 numpy array (passing the file path breaks on the installed PyAV).
+   Fix obvious mishearings (e.g. "tug" -> "tuck"). Hosts needed are already allowed in the environment.
 3. Save each transcript to `inputs/transcripts/<YYYY-MM-DD>-<reel name>.txt`, record the Drive file id in
    `inputs/processed_drive_files.json`, commit and push.
 4. Run the "Generate posts" workflow (dry_run=false) on GitHub, then tell the owner the posts are ready to review.
