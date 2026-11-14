@@ -1,0 +1,32 @@
+# Connects @mikeycalis to the X app. Run once without a PIN (gives a link),
+# then again with the PIN from that link.
+name: Connect X account
+
+on:
+  workflow_dispatch:
+    inputs:
+      pin:
+        description: "PIN from X (leave empty the first time)"
+        type: string
+        default: ""
+
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Connect X account
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_REQUEST_TOKEN: ${{ secrets.X_REQUEST_TOKEN }}
+          X_REQUEST_TOKEN_SECRET: ${{ secrets.X_REQUEST_TOKEN_SECRET }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          PIN: ${{ inputs.pin }}
+        run: |
+          if [ -n "$PIN" ]; then python scripts/connect_x.py finish "$PIN"; else python scripts/connect_x.py start; fi
