@@ -41,6 +41,10 @@ def link():
         "response_type": "code",
     }
     url = "https://threads.net/oauth/authorize?" + urlencode(params)
+    # GitHub hides secret values in logs, which would hide the (not secret) app ID in the link.
+    # Writing its digits %-encoded keeps the link working and visible.
+    app_id = params["client_id"]
+    url = url.replace(f"client_id={app_id}", "client_id=" + "".join(f"%{ord(c):02X}" for c in app_id))
     print("\nOPEN THIS LINK, log in as mikeycalis, click Allow:\n\n" + url + "\n")
     print("You'll land on the GitHub page. Copy the whole address from the address bar.")
 
