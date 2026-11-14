@@ -48,10 +48,10 @@ def due_slot(settings, state):
 
 def post_to_x(text: str) -> str:
     session = OAuth1Session(
-        os.environ["X_API_KEY"],
-        client_secret=os.environ["X_API_SECRET"],
-        resource_owner_key=os.environ["X_ACCESS_TOKEN"],
-        resource_owner_secret=os.environ["X_ACCESS_TOKEN_SECRET"],
+        os.environ["X_API_KEY"].strip(),
+        client_secret=os.environ["X_API_SECRET"].strip(),
+        resource_owner_key=os.environ["X_ACCESS_TOKEN"].strip(),
+        resource_owner_secret=os.environ["X_ACCESS_TOKEN_SECRET"].strip(),
     )
     r = session.post("https://api.x.com/2/tweets", json={"text": text}, timeout=30)
     if r.status_code not in (200, 201):
