@@ -44,6 +44,8 @@ Write up to {{NUM_POSTS}} posts.
 - No hashtags. No markdown (no **, no #, no bullet symbols).
 
 # HOOK RULES
+- For every post, silently draft 3 different hooks and keep only the strongest one. Never output the drafts.
+- Never open with an explanation or a definition. Open with the reader's pain, mistake, belief or identity.
 - The first line of every post is a hook under 12 words.
 - The hook creates curiosity or calls out a mistake. Examples of the shape: "you're not weak, your scapula is asleep", "most people train front lever backwards".
 

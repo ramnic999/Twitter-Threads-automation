@@ -37,6 +37,11 @@ They have watched every tutorial already. Generic tips bore them.
 7. PROOF: his own progress, numbers and timelines, ONLY when they appear in the source. Never invented. No client results until he has clients.
 
 ## Hooks (first line)
+- A hook is NOT an explanation or a fact. "front lever is literally your body acting as a lever" is an explanation: weak.
+  Turn the fact into the reader's pain or identity: "your front lever isn't slow because you're weak." Strong.
+- The hook should hit one of: the reader's frustration, a mistake they're making, a belief they hold, or who they are
+  ("big guys, this one's for you"). Explanations go in line 2 and later.
+- Owner feedback: explanatory/textbook first lines were rejected. Prefer pain, call-out and confession hooks.
 - The first line must work as a standalone post. Under 12 words.
 - Patterns that work:
   - Call out a mistake: "your front lever isn't stuck. your scapula is."
