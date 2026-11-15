@@ -18,6 +18,7 @@ USED_DIR = ROOT / "inputs" / "used"
 RESEARCH_FILE = ROOT / "inputs" / "research.md"
 BRAND_FILE = ROOT / "brand" / "brand.md"
 PLAYBOOK_FILE = ROOT / "brand" / "playbook.md"
+NICHE_FILE = ROOT / "brand" / "niche-research.md"
 PROMPT_FILE = ROOT / "prompts" / "generate.md"
 
 X_MAX = 280

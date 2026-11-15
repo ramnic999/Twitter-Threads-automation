@@ -18,6 +18,8 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
 - `scripts/post.py`: hourly; posts the next "approved" post at the times in `config/settings.json` (US Eastern time); the same text goes to X and Threads.
 - `auto_approve` is on (owner's choice): generated posts are "approved" straight away and published without review,
   except posts breaking a hard rule (length, dash, hashtag), which stay "pending". The owner checks posts after they go live.
-- `brand/brand.md` (voice, story) and `brand/playbook.md` (tips that work on X/Threads) are read by the generator.
+- `brand/brand.md` (voice, story), `brand/playbook.md` (tips that work on X/Threads) and `brand/niche-research.md`
+  (pain points, topic bank, hook templates, weekly mix) are read by the generator. Topics/hooks come from the research;
+  reels give voice, story and cues. When the owner sends channels/videos/info, add findings to niche-research.md "Updates".
   When the owner pastes useful info or videos, summarize it into short bullets in `brand/playbook.md`.
 - Never put API keys in files; they are GitHub Secrets.

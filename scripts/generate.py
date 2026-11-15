@@ -2,7 +2,7 @@
 
 What it does, in order:
 1. Reads brand.md, playbook.md, all .txt files in inputs/transcripts/
-   (and research.md, only if there aren't enough transcripts).
+   plus brand/niche-research.md (topics, hooks, weekly mix) and inputs/research.md (this week's trends).
 2. Sends them to Claude with the instructions in prompts/generate.md.
 3. Checks every post (length, dashes, hashtags, CTA count).
 4. Adds the posts to queue/queue.json with status "pending".
@@ -20,14 +20,10 @@ import sys
 import anthropic
 
 from common import (
-    BRAND_FILE, PLAYBOOK_FILE, PROMPT_FILE, RESEARCH_FILE, TRANSCRIPTS_DIR,
+    BRAND_FILE, NICHE_FILE, PLAYBOOK_FILE, PROMPT_FILE, RESEARCH_FILE, TRANSCRIPTS_DIR,
     USED_DIR, is_dry_run, load_queue, load_settings, now_in, save_queue,
     strip_comments, text_problems,
 )
-
-# Each transcript gives roughly this many post ideas. If there are fewer
-# transcripts than needed for the week, research.md is used to fill the gap.
-IDEAS_PER_TRANSCRIPT = 5
 
 POST_SCHEMA = {
     "type": "object",
@@ -90,11 +86,13 @@ def build_prompt(settings, transcripts, research, recent_ideas, num_posts) -> st
     else:
         research_note = ""
 
+    niche = strip_comments(NICHE_FILE.read_text(encoding="utf-8")) if NICHE_FILE.exists() else ""
     prompt = PROMPT_FILE.read_text(encoding="utf-8")
     return (prompt
             .replace("{{BRAND}}", brand or "(not filled in yet)")
             .replace("{{TRANSCRIPTS}}", transcripts_text)
-            .replace("{{RESEARCH}}", (research or "(not needed this week)") + research_note)
+            .replace("{{NICHE}}", niche or "(none)")
+            .replace("{{RESEARCH}}", (research or "(nothing special this week)") + research_note)
             .replace("{{NUM_POSTS}}", str(num_posts))
             .replace("{{MAX_CTA}}", str(settings["max_cta_per_week"])))
 
@@ -133,26 +131,13 @@ def main():
     if os.getenv("MAX_POSTS", "").strip():  # set by the "how many posts" box on GitHub
         needed = int(os.environ["MAX_POSTS"])
 
-    research = ""
-    if len(transcripts) * IDEAS_PER_TRANSCRIPT < needed:
-        research = read_research()
-        if research:
-            print("Not enough transcripts, so research.md is used as a fallback.")
-
-    if not transcripts and not research:
-        sys.exit("Nothing to write from: inputs/transcripts/ is empty and research.md has no topics.")
-
-    # Don't stretch a little material into 21 near-identical posts.
-    num_posts = needed
-    if not research:
-        num_posts = min(needed, len(transcripts) * 6)
-        if num_posts < needed:
-            print(f"Only enough material for up to {num_posts} posts this week "
-                  f"(add more transcripts or topics in research.md for {needed}).")
+    # Weekly trending topics (inputs/research.md) are always included when filled in.
+    research = read_research()
+    num_posts = needed  # topics come from the niche research, so a full week is always possible
 
     print(f"Transcripts: {[n for n, _ in transcripts] or 'none'}")
     queue = load_queue()
-    recent_ideas = [p["idea"] for p in queue["posts"][-42:]]
+    recent_ideas = [p["idea"] for p in queue["posts"][-63:]]  # last ~3 weeks
     posts = ask_claude(settings, build_prompt(settings, transcripts, research, recent_ideas, num_posts))
 
     # Check every post and note problems so you see them while reviewing.
@@ -165,8 +150,6 @@ def main():
             cta_count += 1
             if cta_count > settings["max_cta_per_week"]:
                 warnings.append("too many CTA posts this week")
-        if p["source"] == "research":
-            warnings.append("made from research, not your own words: double-check facts")
         # auto_approve: posts go straight to "approved" unless they break a hard rule
         hard_problem = any(w in " ".join(warnings) for w in ("chars", "empty", "dash", "hashtag"))
         status = "approved" if settings.get("auto_approve") and not hard_problem else "pending"
