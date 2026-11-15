@@ -2,7 +2,7 @@
   "posts": [
     {
       "id": "2026-11-15-test",
-      "status": "approved",
+      "status": "posted",
       "x": "front lever was easier for me than for you. not because i'm better.\n\ni was the skinny kid at the park with short legs. when i started i couldn't even hold a tuck.\n\nlighter body, shorter lever. that's the whole \"talent\".",
       "threads": "front lever was easier for me than it'll be for most of you. not because i'm better.\n\nwhen i started i had like 12 pullups and couldn't even hold a tuck. i was just the skinny kid at the park.\n\nlighter body, shorter legs, shorter lever. that's the whole \"talent\".\n\nso if you're taller or heavier, stop comparing. you're holding way more.",
       "idea": "front lever is easier for light, short people; not talent",
@@ -14,9 +14,9 @@
       "source_quote": "it's not because i'm talented ... it's because i was the skinny kid at the park",
       "warnings": [],
       "created_at": "2026-11-15",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
+      "posted_at": "2026-11-15 00:21 GMT",
+      "x_url": "https://x.com/i/web/status/2121760481077866592",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dfve00PgMPb",
       "error": null
     }
   ]
