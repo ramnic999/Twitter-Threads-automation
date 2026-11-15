@@ -3,8 +3,12 @@
 name: Post to X and Threads
 
 on:
+  # GitHub often delays or skips scheduled runs, so we check 3 times an hour, but only
+  # around the posting hours (9:00, 12:00, 15:00 New York = 13-14h, 16-17h, 19-20h UTC,
+  # covering summer and winter time). The script checks the real New York time and posts
+  # each slot only once. If you change the posting times in config/settings.json, update these hours too.
   schedule:
-    - cron: "7 * * * *"  # every hour at :07 (UTC). The script checks the real UK time.
+    - cron: "11,31,51 13,14,16,17,19,20 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
