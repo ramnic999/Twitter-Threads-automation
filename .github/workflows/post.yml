@@ -3,8 +3,8 @@
 name: Post to X and Threads
 
 on:
-  # schedule:              # turned on in step 7
-  #   - cron: "7 * * * *"  # every hour at :07 (UTC). The script checks the real UK time.
+  schedule:
+    - cron: "7 * * * *"  # every hour at :07 (UTC). The script checks the real UK time.
   workflow_dispatch:
     inputs:
       dry_run:
