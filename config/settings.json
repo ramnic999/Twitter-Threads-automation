@@ -17,5 +17,6 @@
     "threads"
   ],
   "claude_model": "claude-opus-5-5",
-  "threads_topic_tag": "Calisthenics"
+  "threads_topic_tag": "Calisthenics",
+  "auto_approve": true
 }

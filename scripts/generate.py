@@ -167,9 +167,12 @@ def main():
                 warnings.append("too many CTA posts this week")
         if p["source"] == "research":
             warnings.append("made from research, not your own words: double-check facts")
+        # auto_approve: posts go straight to "approved" unless they break a hard rule
+        hard_problem = any(w in " ".join(warnings) for w in ("chars", "empty", "dash", "hashtag"))
+        status = "approved" if settings.get("auto_approve") and not hard_problem else "pending"
         new_items.append({
             "id": f"{today}-{i:02d}",
-            "status": "pending",
+            "status": status,
             "text": p["text"],
             "idea": p["idea"],
             "format": p["format"],
@@ -201,14 +204,14 @@ def main():
     USED_DIR.mkdir(parents=True, exist_ok=True)
     for name, _ in transcripts:
         shutil.move(str(TRANSCRIPTS_DIR / name), str(USED_DIR / name))
-    print(f"\nSaved {len(new_items)} pending posts to queue/queue.json "
+    print(f"\nSaved {len(new_items)} posts to queue/queue.json "
           f"and moved {len(transcripts)} transcript(s) to inputs/used/.")
 
 
 def format_report(items, dry_run) -> str:
     lines = [f"## {'DRY RUN: ' if dry_run else ''}{len(items)} new posts\n"]
     for it in items:
-        lines.append(f"### {it['id']} ({it['format']}, {len(it['text'])} chars, from {it['source_file']})")
+        lines.append(f"### {it['id']} [{it['status']}] ({it['format']}, {len(it['text'])} chars, from {it['source_file']})")
         lines.append(f"```\n{it['text']}\n```")
         if it["warnings"]:
             lines.append("Warnings: " + "; ".join(it["warnings"]))
