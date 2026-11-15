@@ -21,7 +21,7 @@ import requests
 from requests_oauthlib import OAuth1Session
 
 from common import (
-    is_dry_run, load_queue, load_settings, load_state, now_in, save_queue,
+    post_text, is_dry_run, load_queue, load_settings, load_state, now_in, save_queue,
     save_state, text_problems,
 )
 
@@ -99,8 +99,9 @@ def main():
         print("No approved posts in the queue. Nothing posted.")
         return
 
-    print(f"Post {post['id']} is next.\n--- X ---\n{post['x']}\n--- Threads ---\n{post['threads']}")
-    problems = text_problems(post["x"], post["threads"])
+    text = post_text(post)
+    print(f"Post {post['id']} is next:\n{text}")
+    problems = text_problems(text)
     too_long = [p for p in problems if "chars" in p or "empty" in p]
 
     if dry_run:
@@ -124,7 +125,7 @@ def main():
     # never shows up twice on the same platform.
     if "x" in platforms and not post.get("x_url"):
         try:
-            post["x_url"] = post_to_x(post["x"])
+            post["x_url"] = post_to_x(text)
             print(f"X: {post['x_url']}")
         except KeyError as e:
             errors.append(f"X: missing GitHub secret {e}")
@@ -133,7 +134,7 @@ def main():
         save_queue(queue)
     if "threads" in platforms and not post.get("threads_url"):
         try:
-            post["threads_url"] = post_to_threads(post["threads"], settings.get("threads_topic_tag"))
+            post["threads_url"] = post_to_threads(text, settings.get("threads_topic_tag"))
             print(f"Threads: {post['threads_url']}")
         except KeyError as e:
             errors.append(f"Threads: missing GitHub secret {e}")

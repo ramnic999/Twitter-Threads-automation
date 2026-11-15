@@ -67,20 +67,20 @@ def strip_comments(text: str) -> str:
     return re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL).strip()
 
 
-def text_problems(x: str, threads: str) -> list[str]:
+def text_problems(text: str) -> list[str]:
     """Checks a post against the hard rules. Returns a list of problems."""
     problems = []
-    if not x.strip():
-        problems.append("X text is empty")
-    if len(x) > X_MAX:
-        problems.append(f"X text is {len(x)} chars (max {X_MAX})")
-    if not threads.strip():
-        problems.append("Threads text is empty")
-    if len(threads) > THREADS_MAX:
-        problems.append(f"Threads text is {len(threads)} chars (max {THREADS_MAX})")
-    for name, text in (("X", x), ("Threads", threads)):
-        if "—" in text or "–" in text:
-            problems.append(f"{name} text has a long dash")
-        if re.search(r"(^|\s)#\w", text):
-            problems.append(f"{name} text has a hashtag")
+    if not text.strip():
+        problems.append("text is empty")
+    if len(text) > X_MAX:
+        problems.append(f"text is {len(text)} chars (max {X_MAX})")
+    if "\u2014" in text or "\u2013" in text:
+        problems.append("text has a long dash")
+    if re.search(r"(^|\s)#\w", text):
+        problems.append("text has a hashtag")
     return problems
+
+
+def post_text(post: dict) -> str:
+    """The text to publish. Older queue items had separate x/threads fields."""
+    return post.get("text") or post.get("x", "")

@@ -71,9 +71,8 @@ They have watched every tutorial already. Generic tips bore them.
 - Admitting struggle and showing the process beats looking perfect.
 - Don't claim secret methods. Being open ("there's nothing magic here, you just need the right progression for your body") builds more trust than hype.
 
-## X vs Threads
-- X: punchier, sharper hook, less explanation. Short posts often outperform.
-- Threads: more conversational, like talking to a friend, a bit more context or one extra cue. Questions and replies drive reach even more than on X.
+## X and Threads
+- The same text goes to both. Length follows the idea, not the platform.
 
 ## Learnings from our own posts
 <!-- Add what worked / didn't for YOUR account here as you see analytics. -->

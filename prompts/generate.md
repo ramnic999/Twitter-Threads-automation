@@ -59,15 +59,11 @@ Write up to {{NUM_POSTS}} posts.
 - At most {{MAX_CTA}} post(s) in this batch may include a call to action, using the offer from the brand section, for example: "if you've been stuck on front lever for months, dm me FRONT and we'll work 1:1". Put it on a strong value or myth post, not a random one. People DM him on the same platform they read the post on, so never mention Instagram or any other app.
 - All other posts have no CTA, no "follow me", no "link in bio".
 
-# LENGTH MIX
-Short posts often perform best, but long ones work too, so mix them. Roughly half the batch "short", half "long", in a random-feeling order.
-- "short": X 40 to 140 characters, Threads 60 to 220 characters. One punchy thought.
-- "long": X 180 to 280 characters, Threads 300 to 500 characters. More detail, a list, or a story.
-
-# PLATFORM RULES
-- The X and Threads posts go out at the same time with the same idea, but the wording must be different. Never copy one into the other.
-- "x": hard limit 280 characters total, including line breaks.
-- "threads": hard limit 500 characters. A bit more conversational than X.
+# LENGTH AND PLATFORM
+- Each post is ONE text, published word for word on both X and Threads.
+- Hard limit: 280 characters total, including line breaks (X's limit).
+- Let the idea decide the length. A one-liner that hits is better than padding; a list or story can use the full 280.
+  Naturally you'll end up with a mix of short and longer posts. Don't force either.
 - Use line breaks between sentences or list items for readability.
 
 # OUTPUT FORMAT
@@ -78,9 +74,7 @@ Return ONLY valid JSON, nothing before or after it, in exactly this shape:
     {
       "idea": "short description of the idea, for the reviewer",
       "format": "value | myth | story | recently | list | idea | proof",
-      "length": "short | long",
-      "x": "the X post text",
-      "threads": "the Threads post text",
+      "text": "the post text (same on X and Threads)",
       "source": "transcript | research",
       "source_file": "the transcript filename it came from, or \"research.md\"",
       "source_quote": "the exact sentence(s) from the source this idea is based on",

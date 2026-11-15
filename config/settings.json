@@ -1,10 +1,10 @@
 {
   "posting": {
-    "timezone": "Europe/London",
+    "timezone": "America/New_York",
     "times": [
-      "13:00",
-      "17:00",
-      "22:00"
+      "09:00",
+      "12:00",
+      "15:00"
     ]
   },
   "generator": {

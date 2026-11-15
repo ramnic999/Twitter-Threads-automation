@@ -39,15 +39,13 @@ POST_SCHEMA = {
                 "properties": {
                     "idea": {"type": "string"},
                     "format": {"type": "string", "enum": ["value", "myth", "story", "recently", "list", "idea", "proof"]},
-                    "length": {"type": "string", "enum": ["short", "long"]},
-                    "x": {"type": "string"},
-                    "threads": {"type": "string"},
+                    "text": {"type": "string"},
                     "source": {"type": "string", "enum": ["transcript", "research"]},
                     "source_file": {"type": "string"},
                     "source_quote": {"type": "string"},
                     "has_cta": {"type": "boolean"},
                 },
-                "required": ["idea", "format", "length", "x", "threads", "source",
+                "required": ["idea", "format", "text", "source",
                              "source_file", "source_quote", "has_cta"],
                 "additionalProperties": False,
             },
@@ -162,7 +160,7 @@ def main():
     today = now_in(settings["generator"]["timezone"]).strftime("%Y-%m-%d")
     new_items = []
     for i, p in enumerate(posts, start=1):
-        warnings = text_problems(p["x"], p["threads"])
+        warnings = text_problems(p["text"])
         if p["has_cta"]:
             cta_count += 1
             if cta_count > settings["max_cta_per_week"]:
@@ -172,11 +170,9 @@ def main():
         new_items.append({
             "id": f"{today}-{i:02d}",
             "status": "pending",
-            "x": p["x"],
-            "threads": p["threads"],
+            "text": p["text"],
             "idea": p["idea"],
             "format": p["format"],
-            "length": p["length"],
             "has_cta": p["has_cta"],
             "source": p["source"],
             "source_file": p["source_file"],
@@ -212,9 +208,8 @@ def main():
 def format_report(items, dry_run) -> str:
     lines = [f"## {'DRY RUN: ' if dry_run else ''}{len(items)} new posts\n"]
     for it in items:
-        lines.append(f"### {it['id']} ({it['format']}, {it['length']}, from {it['source_file']})")
-        lines.append(f"**X ({len(it['x'])} chars):**\n```\n{it['x']}\n```")
-        lines.append(f"**Threads ({len(it['threads'])} chars):**\n```\n{it['threads']}\n```")
+        lines.append(f"### {it['id']} ({it['format']}, {len(it['text'])} chars, from {it['source_file']})")
+        lines.append(f"```\n{it['text']}\n```")
         if it["warnings"]:
             lines.append("Warnings: " + "; ".join(it["warnings"]))
         lines.append("")
