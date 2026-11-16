@@ -91,10 +91,18 @@ def _tokens(text: str) -> set:
     return set(re.findall(r"[a-z0-9']+", text.lower()))
 
 
+def strip_cta(text: str) -> str:
+    """Removes the standard CTA lines so CTA posts aren't flagged as duplicates of each other."""
+    keep = [l for l in text.splitlines()
+            if not re.search(r"(?i)\b(comment|dm me)\s+front\b", l)]
+    return "\n".join(keep)
+
+
 def similarity(a: str, b: str) -> float:
     """Hybrid of character-trigram and word Jaccard (like last30days dedupe). 0..1"""
     def jac(x, y):
         return len(x & y) / len(x | y) if x and y else 0.0
+    a, b = strip_cta(a), strip_cta(b)
     return max(jac(_trigrams(a), _trigrams(b)), jac(_tokens(a), _tokens(b)))
 
 
