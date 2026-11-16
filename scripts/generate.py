@@ -1,30 +1,33 @@
-"""GENERATOR: turns transcripts into a week of X + Threads posts.
+"""GENERATOR: writes a week of X + Threads posts.
 
 What it does, in order:
-1. Reads brand.md, playbook.md, all .txt files in inputs/transcripts/
-   plus brand/niche-research.md (topics, hooks, weekly mix) and inputs/research.md (this week's trends).
-2. Sends them to Claude with the instructions in prompts/generate.md.
-3. Checks every post (length, dashes, hashtags, CTA count).
-4. Adds the posts to queue/queue.json with status "pending".
-5. Moves the used transcripts to inputs/used/.
+1. Reads the story bank (brand.md), playbook, niche research, real audience questions,
+   new reel transcripts, this week's trends, recent posts and their performance.
+2. Asks Claude for the week's posts (prompts/generate.md).
+3. AI-tell check on every post (scripts/lint.py). Posts that sound like AI get ONE rewrite pass.
+4. Duplicate guard: drops posts too similar to the last 60 posts or to each other.
+5. Checks length, CTA counts and story cooldown, orders the week, saves to queue/queue.json.
+6. Moves the used transcripts to inputs/used/.
 
-DRY_RUN=true: steps 1-3 only. Prints the posts, changes no files.
+DRY_RUN=true: steps 1-5 only. Prints the posts, changes no files.
 """
 
 import json
-import math
 import os
 import shutil
 import sys
+from datetime import date, timedelta
 
 import anthropic
 
 from common import (
-    BRAND_FILE, NICHE_FILE, PLAYBOOK_FILE, PROMPT_FILE, RESEARCH_FILE, TRANSCRIPTS_DIR,
-    USED_DIR, is_dry_run, load_queue, load_settings, now_in, save_queue,
-    strip_comments, text_problems,
+    BRAND_FILE, NICHE_FILE, PLAYBOOK_FILE, PROMPT_FILE, QUESTIONS_FILE, RESEARCH_FILE,
+    TRANSCRIPTS_DIR, USED_DIR, is_dry_run, load_queue, load_settings, now_in, post_text,
+    save_queue, strip_comments, text_problems,
 )
+from lint import lint, most_similar, similarity
 
+FORMATS = ["story", "insight", "conviction", "proof", "question", "answer", "list", "myth", "analogy", "then_vs_now"]
 POST_SCHEMA = {
     "type": "object",
     "properties": {
@@ -34,15 +37,19 @@ POST_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "idea": {"type": "string"},
-                    "format": {"type": "string", "enum": ["value", "myth", "story", "recently", "list", "idea", "proof"]},
+                    "format": {"type": "string", "enum": FORMATS},
+                    "pillar": {"type": "string", "enum": ["personal", "expertise", "proof", "trend", "opinion"]},
+                    "hook_type": {"type": "string"},
+                    "story_id": {"type": "string"},
+                    "cta": {"type": "string", "enum": ["none", "lead_magnet", "offer"]},
+                    "experiment": {"type": "boolean"},
                     "text": {"type": "string"},
-                    "source": {"type": "string", "enum": ["transcript", "research"]},
+                    "source": {"type": "string", "enum": ["transcript", "research", "brand"]},
                     "source_file": {"type": "string"},
                     "source_quote": {"type": "string"},
-                    "has_cta": {"type": "boolean"},
                 },
-                "required": ["idea", "format", "text", "source",
-                             "source_file", "source_quote", "has_cta"],
+                "required": ["idea", "format", "pillar", "hook_type", "story_id", "cta", "experiment",
+                             "text", "source", "source_file", "source_quote"],
                 "additionalProperties": False,
             },
         }
@@ -50,116 +57,208 @@ POST_SCHEMA = {
     "required": ["posts"],
     "additionalProperties": False,
 }
+REWRITE_SCHEMA = {
+    "type": "object",
+    "properties": {"rewrites": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"index": {"type": "integer"}, "text": {"type": "string"}},
+        "required": ["index", "text"], "additionalProperties": False}}},
+    "required": ["rewrites"], "additionalProperties": False,
+}
+DUPLICATE_LIMIT = 0.6     # similarity at or above this = too close to an earlier post
+STORY_COOLDOWN_DAYS = 10
+
+
+def read_file(path) -> str:
+    return strip_comments(path.read_text(encoding="utf-8")) if path.exists() else ""
 
 
 def read_transcripts() -> list[tuple[str, str]]:
-    files = sorted(
-        p for p in TRANSCRIPTS_DIR.iterdir()
-        if p.is_file() and p.suffix.lower() in (".txt", ".md")
-    )
+    files = sorted(p for p in TRANSCRIPTS_DIR.iterdir()
+                   if p.is_file() and p.suffix.lower() in (".txt", ".md"))
     return [(p.name, p.read_text(encoding="utf-8").strip()) for p in files]
 
 
 def read_research() -> str:
-    if not RESEARCH_FILE.exists():
-        return ""
-    text = strip_comments(RESEARCH_FILE.read_text(encoding="utf-8"))
-    # Ignore the template placeholder lines like "- [trending topic ...]".
-    lines = [l for l in text.splitlines()
+    lines = [l for l in read_file(RESEARCH_FILE).splitlines()
              if l.strip() and not l.lstrip("-* ").startswith("[") and not l.startswith("#")]
     return "\n".join(lines).strip()
 
 
-def build_prompt(settings, transcripts, research, recent_ideas, num_posts) -> str:
-    brand = strip_comments(BRAND_FILE.read_text(encoding="utf-8"))
-    if PLAYBOOK_FILE.exists():
-        playbook = strip_comments(PLAYBOOK_FILE.read_text(encoding="utf-8"))
-        brand += "\n\n# PLAYBOOK (what works on X and Threads)\n" + playbook
+def engagement(p: dict) -> float:
+    """Simple score from Threads Insights: replies count most (strongest signal)."""
+    m = p.get("metrics") or {}
+    return m.get("likes", 0) + 3 * m.get("replies", 0) + 2 * (m.get("reposts", 0) + m.get("quotes", 0))
 
+
+def performance_block(posts: list[dict]) -> str:
+    measured = [p for p in posts if p.get("status") == "posted" and p.get("metrics")][-60:]
+    if len(measured) < 6:
+        return "(not enough performance data yet. Use the niche research and his Instagram proof.)"
+    ranked = sorted(measured, key=engagement, reverse=True)
+
+    def line(p):
+        m = p["metrics"]
+        return (f"- [{p.get('format')}/{p.get('hook_type')}/{p.get('pillar')}/story:{p.get('story_id')}] "
+                f"views {m.get('views', 0)}, likes {m.get('likes', 0)}, replies {m.get('replies', 0)}, "
+                f"reposts {m.get('reposts', 0)}: \"{post_text(p)[:160]}\"")
+    best, worst = ranked[:5], ranked[-5:]
+    return ("TOP 5 (do more of WHY these worked):\n" + "\n".join(line(p) for p in best) +
+            "\n\nBOTTOM 5 (avoid what these have in common):\n" + "\n".join(line(p) for p in worst))
+
+
+def recent_block(posts: list[dict]) -> str:
+    recent = [p for p in posts if p.get("status") in ("posted", "approved")][-30:]
+    if not recent:
+        return "(nothing yet)"
+    return "\n".join(f"- {p.get('posted_at') or p.get('created_at')} [story:{p.get('story_id', 'none')}] "
+                     f"\"{post_text(p)[:140]}\"" for p in recent)
+
+
+def build_prompt(settings, transcripts, research, queue_posts, num_posts) -> str:
+    brand = read_file(BRAND_FILE)
+    playbook = read_file(PLAYBOOK_FILE)
+    if playbook:
+        brand += "\n\n# PLAYBOOK (what works on X and Threads)\n" + playbook
     transcripts_text = "\n\n".join(
         f'<transcript file="{name}">\n{text}\n</transcript>' for name, text in transcripts
-    ) or "(no transcripts this week)"
-
-    if recent_ideas:
-        research_note = "\n\nIdeas already used in recent weeks (don't repeat them):\n" + \
-            "\n".join(f"- {i}" for i in recent_ideas)
-    else:
-        research_note = ""
-
-    niche = strip_comments(NICHE_FILE.read_text(encoding="utf-8")) if NICHE_FILE.exists() else ""
-    prompt = PROMPT_FILE.read_text(encoding="utf-8")
-    return (prompt
-            .replace("{{BRAND}}", brand or "(not filled in yet)")
+    ) or "(no new reels this week: use the brand story bank and the niche research)"
+    cta = settings["cta_per_week"]
+    scale = num_posts / settings["posts_per_week"]
+    lead, offer = round(cta["lead_magnet"] * scale), round(cta["offer"] * scale)
+    return (PROMPT_FILE.read_text(encoding="utf-8")
+            .replace("{{BRAND}}", brand)
+            .replace("{{NICHE}}", read_file(NICHE_FILE) or "(none)")
+            .replace("{{QUESTIONS}}", read_file(QUESTIONS_FILE) or "(none yet)")
+            .replace("{{PERFORMANCE}}", performance_block(queue_posts))
             .replace("{{TRANSCRIPTS}}", transcripts_text)
-            .replace("{{NICHE}}", niche or "(none)")
-            .replace("{{RESEARCH}}", (research or "(nothing special this week)") + research_note)
+            .replace("{{RESEARCH}}", research or "(nothing special this week)")
+            .replace("{{RECENT}}", recent_block(queue_posts))
             .replace("{{NUM_POSTS}}", str(num_posts))
-            .replace("{{MAX_CTA}}", str(settings["max_cta_per_week"])))
+            .replace("{{LEAD_CTAS}}", str(lead))
+            .replace("{{OFFER_CTAS}}", str(offer)))
 
 
-def ask_claude(settings, prompt) -> list[dict]:
+def call_claude(settings, prompt, schema, effort="high") -> dict:
     client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
     with client.beta.messages.stream(
         model=settings["claude_model"],
         max_tokens=64000,
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",  # if the main model declines, another one finishes the job
-        output_config={
-            "effort": "medium",
-            "format": {"type": "json_schema", "schema": POST_SCHEMA},
-        },
+        output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
         messages=[{"role": "user", "content": prompt}],
     ) as stream:
         response = stream.get_final_message()
-
     if response.stop_reason == "refusal":
-        sys.exit("Claude declined to write the posts. Check the transcripts and try again.")
+        sys.exit("Claude declined to write the posts. Try again.")
     if response.stop_reason == "max_tokens":
         sys.exit("Claude's answer was cut off. Try again, or lower posts_per_week.")
-
-    text = "".join(b.text for b in response.content if b.type == "text")
     u = response.usage
     print(f"Claude usage: {u.input_tokens} input tokens, {u.output_tokens} output tokens")
-    return json.loads(text)["posts"]
+    return json.loads("".join(b.text for b in response.content if b.type == "text"))
+
+
+def rewrite_pass(settings, posts: list[dict], max_chars: int) -> None:
+    """Sends posts that sound like AI back to Claude once, with the exact problems found."""
+    todo = [(i, p, lint(p["text"])) for i, p in enumerate(posts)]
+    todo = [(i, p, r) for i, p, r in todo if r["verdict"] == "rewrite" or text_problems(p["text"], max_chars)]
+    if not todo:
+        return
+    print(f"Rewriting {len(todo)} post(s) that failed the AI-tell or length check.")
+    rules = PROMPT_FILE.read_text(encoding="utf-8")
+    rules = rules[rules.index("# HOOK"):rules.index("# OUTPUT FORMAT")]
+    items = "\n\n".join(
+        f"<post index=\"{i}\">\n{p['text']}\n</post>\nProblems: {'; '.join(r['issues'] + text_problems(p['text'], max_chars))}"
+        for i, p, r in todo)
+    prompt = (f"These posts by @mikeycalis break the writing rules below. Rewrite each one so it keeps the same idea, "
+              f"facts, hook strength and his casual lowercase voice, but fixes every listed problem. Use full, natural "
+              f"sentences. Do not add new facts. Do not add confessions, hedges or new fragments. Keep any CTA line.\n\n"
+              f"{rules}\n\n{items}\n\nReturn JSON: {{\"rewrites\": [{{\"index\": <index>, \"text\": \"...\"}}]}}")
+    result = call_claude(settings, prompt, REWRITE_SCHEMA, effort="medium")
+    for r in result["rewrites"]:
+        if 0 <= r["index"] < len(posts):
+            posts[r["index"]]["text"] = r["text"]
+            posts[r["index"]]["rewritten"] = True
+
+
+def order_week(items: list[dict]) -> list[dict]:
+    """Spreads CTA posts through the week (about every other day) and avoids two stories in a row."""
+    ctas = [p for p in items if p["cta"] != "none"]
+    rest = [p for p in items if p["cta"] == "none"]
+    # no two story posts back to back
+    ordered = []
+    while rest:
+        nxt = next((p for p in rest if not (ordered and ordered[-1]["format"] == "story" and p["format"] == "story")), rest[0])
+        rest.remove(nxt)
+        ordered.append(nxt)
+    # CTA posts at roughly days 2, 4 and 6 (offer last), each after a non-CTA post
+    ctas.sort(key=lambda p: p["cta"] == "offer")
+    slots = [4, 10, 16, 19, 7, 13]
+    for p, pos in zip(ctas, slots):
+        ordered.insert(min(pos, len(ordered)), p)
+    for p in ctas[len(slots):]:
+        ordered.append(p)
+    return ordered
 
 
 def main():
     settings = load_settings()
     dry_run = is_dry_run()
+    max_chars = settings.get("max_chars", 450)
     transcripts = read_transcripts()
-    needed = settings["posts_per_week"]
-    if os.getenv("MAX_POSTS", "").strip():  # set by the "how many posts" box on GitHub
-        needed = int(os.environ["MAX_POSTS"])
-
-    # Weekly trending topics (inputs/research.md) are always included when filled in.
-    research = read_research()
-    num_posts = needed  # topics come from the niche research, so a full week is always possible
+    num_posts = int(os.getenv("MAX_POSTS", "").strip() or settings["posts_per_week"])
+    queue = load_queue()
+    history = queue["posts"]
 
     print(f"Transcripts: {[n for n, _ in transcripts] or 'none'}")
-    queue = load_queue()
-    recent_ideas = [p["idea"] for p in queue["posts"][-63:]]  # last ~3 weeks
-    posts = ask_claude(settings, build_prompt(settings, transcripts, research, recent_ideas, num_posts))
+    prompt = build_prompt(settings, transcripts, read_research(), history, num_posts)
+    posts = call_claude(settings, prompt, POST_SCHEMA)["posts"]
 
-    # Check every post and note problems so you see them while reviewing.
-    cta_count = 0
-    today = now_in(settings["generator"]["timezone"]).strftime("%Y-%m-%d")
-    new_items = []
-    for i, p in enumerate(posts, start=1):
-        warnings = text_problems(p["text"])
-        if p["has_cta"]:
-            cta_count += 1
-            if cta_count > settings["max_cta_per_week"]:
-                warnings.append("too many CTA posts this week")
-        # auto_approve: posts go straight to "approved" unless they break a hard rule
-        hard_problem = any(w in " ".join(warnings) for w in ("chars", "empty", "dash", "hashtag"))
+    # 1. AI-tell / length check, one rewrite pass for the failures
+    rewrite_pass(settings, posts, max_chars)
+
+    # 2. Duplicate guard against the last 60 posts and within this batch
+    earlier = [post_text(p) for p in history[-60:]]
+    kept = []
+    for p in posts:
+        score = most_similar(p["text"], earlier + [k["text"] for k in kept])
+        if score >= DUPLICATE_LIMIT:
+            print(f"Dropped (too similar to an earlier post, {score:.2f}): {p['text'][:80]}")
+            continue
+        kept.append(p)
+
+    # 3. Story cooldown: the same story angle at most once per 10 days
+    today_d = now_in(settings["generator"]["timezone"]).date()
+    recent_stories = {p.get("story_id") for p in history
+                      if p.get("story_id") not in (None, "none")
+                      and p.get("created_at", "") >= str(today_d - timedelta(days=STORY_COOLDOWN_DAYS))}
+
+    today = str(today_d)
+    items, seen_stories = [], set()
+    for p in order_week(kept):
+        warnings = text_problems(p["text"], max_chars)
+        lint_result = lint(p["text"])
+        if lint_result["verdict"] == "rewrite":
+            warnings.append("still sounds like AI: " + "; ".join(lint_result["issues"]))
+        sid = p["story_id"]
+        if sid != "none" and (sid in recent_stories or sid in seen_stories):
+            warnings.append(f"story '{sid}' used in the last {STORY_COOLDOWN_DAYS} days")
+        seen_stories.add(sid)
+        hard_problem = any(k in " ".join(warnings) for k in ("chars", "empty", "dash", "hashtag", "sounds like AI", "story '"))
         status = "approved" if settings.get("auto_approve") and not hard_problem else "pending"
-        new_items.append({
-            "id": f"{today}-{i:02d}",
+        items.append({
+            "id": f"{today}-{len(items) + 1:02d}",
             "status": status,
             "text": p["text"],
             "idea": p["idea"],
             "format": p["format"],
-            "has_cta": p["has_cta"],
+            "pillar": p["pillar"],
+            "hook_type": p["hook_type"],
+            "story_id": sid,
+            "cta": p["cta"],
+            "experiment": p["experiment"],
+            "rewritten": p.get("rewritten", False),
             "source": p["source"],
             "source_file": p["source_file"],
             "source_quote": p["source_quote"],
@@ -168,33 +267,36 @@ def main():
             "posted_at": None,
             "x_url": None,
             "threads_url": None,
+            "threads_id": None,
+            "metrics": None,
             "error": None,
         })
 
-    report = format_report(new_items, dry_run)
+    ctas = {c: sum(1 for i in items if i["cta"] == c) for c in ("lead_magnet", "offer")}
+    report = format_report(items, dry_run, ctas)
     print(report)
-    summary = os.getenv("GITHUB_STEP_SUMMARY")
-    if summary:
-        with open(summary, "a", encoding="utf-8") as f:
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(report)
 
     if dry_run:
         print("\nDRY_RUN: nothing was saved and no transcripts were moved.")
         return
-
-    queue["posts"].extend(new_items)
+    history.extend(items)
     save_queue(queue)
     USED_DIR.mkdir(parents=True, exist_ok=True)
     for name, _ in transcripts:
         shutil.move(str(TRANSCRIPTS_DIR / name), str(USED_DIR / name))
-    print(f"\nSaved {len(new_items)} posts to queue/queue.json "
-          f"and moved {len(transcripts)} transcript(s) to inputs/used/.")
+    print(f"\nSaved {len(items)} posts and moved {len(transcripts)} transcript(s) to inputs/used/.")
 
 
-def format_report(items, dry_run) -> str:
-    lines = [f"## {'DRY RUN: ' if dry_run else ''}{len(items)} new posts\n"]
+def format_report(items, dry_run, ctas) -> str:
+    lines = [f"## {'DRY RUN: ' if dry_run else ''}{len(items)} new posts "
+             f"(lead magnet CTAs: {ctas['lead_magnet']}, offer CTAs: {ctas['offer']})\n"]
     for it in items:
-        lines.append(f"### {it['id']} [{it['status']}] ({it['format']}, {len(it['text'])} chars, from {it['source_file']})")
+        tag = f"{it['format']}/{it['hook_type']}/{it['pillar']}, story: {it['story_id']}, cta: {it['cta']}"
+        extra = (", rewritten" if it["rewritten"] else "") + (", EXPERIMENT" if it["experiment"] else "")
+        lines.append(f"### {it['id']} [{it['status']}] ({tag}, {len(it['text'])} chars{extra})")
         lines.append(f"```\n{it['text']}\n```")
         if it["warnings"]:
             lines.append("Warnings: " + "; ".join(it["warnings"]))

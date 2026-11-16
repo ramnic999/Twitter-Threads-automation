@@ -11,12 +11,16 @@
     "timezone": "Europe/Warsaw"
   },
   "posts_per_week": 21,
-  "max_cta_per_week": 1,
   "platforms": [
     "x",
     "threads"
   ],
   "claude_model": "claude-opus-5-5",
   "threads_topic_tag": "Calisthenics",
-  "auto_approve": true
+  "auto_approve": true,
+  "cta_per_week": {
+    "lead_magnet": 2,
+    "offer": 1
+  },
+  "max_chars": 450
 }

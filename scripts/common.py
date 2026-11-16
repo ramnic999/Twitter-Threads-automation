@@ -19,6 +19,7 @@ RESEARCH_FILE = ROOT / "inputs" / "research.md"
 BRAND_FILE = ROOT / "brand" / "brand.md"
 PLAYBOOK_FILE = ROOT / "brand" / "playbook.md"
 NICHE_FILE = ROOT / "brand" / "niche-research.md"
+QUESTIONS_FILE = ROOT / "brand" / "questions.md"
 PROMPT_FILE = ROOT / "prompts" / "generate.md"
 
 X_MAX = 280
@@ -68,13 +69,15 @@ def strip_comments(text: str) -> str:
     return re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL).strip()
 
 
-def text_problems(text: str) -> list[str]:
-    """Checks a post against the hard rules. Returns a list of problems."""
+def text_problems(text: str, max_chars: int = 450) -> list[str]:
+    """Checks a post against the hard rules. Returns a list of problems.
+    Length is counted the way X counts it (emoji = 2). Threads' own limit is 500."""
     problems = []
+    length = len(text) + sum(1 for ch in text if ord(ch) > 0xFFFF)
     if not text.strip():
         problems.append("text is empty")
-    if len(text) > X_MAX:
-        problems.append(f"text is {len(text)} chars (max {X_MAX})")
+    if length > max_chars:
+        problems.append(f"text is {length} chars (max {max_chars})")
     if "\u2014" in text or "\u2013" in text:
         problems.append("text has a long dash")
     if re.search(r"(^|\s)#\w", text):

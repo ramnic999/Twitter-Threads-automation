@@ -59,7 +59,8 @@ def post_to_x(text: str) -> str:
     return f"https://x.com/i/web/status/{r.json()['data']['id']}"
 
 
-def post_to_threads(text: str, topic_tag: str | None) -> str:
+def post_to_threads(text: str, topic_tag: str | None) -> tuple[str, str]:
+    """Returns (link, post id). The id is used later to read the post's Insights."""
     token = os.environ["THREADS_ACCESS_TOKEN"]
     # Step 1: create the post (not visible yet).
     data = {"media_type": "TEXT", "text": text, "access_token": token}
@@ -79,7 +80,8 @@ def post_to_threads(text: str, topic_tag: str | None) -> str:
     # Step 3: get the link.
     r = requests.get(f"{THREADS_API}/{post_id}", timeout=30, params={
         "fields": "permalink", "access_token": token})
-    return r.json().get("permalink", f"threads post id {post_id}") if r.ok else f"threads post id {post_id}"
+    link = r.json().get("permalink", f"threads post id {post_id}") if r.ok else f"threads post id {post_id}"
+    return link, post_id
 
 
 def main():
@@ -101,7 +103,7 @@ def main():
 
     text = post_text(post)
     print(f"Post {post['id']} is next:\n{text}")
-    problems = text_problems(text)
+    problems = text_problems(text, settings.get("max_chars", 450))
     too_long = [p for p in problems if "chars" in p or "empty" in p]
 
     if dry_run:
@@ -134,7 +136,7 @@ def main():
         save_queue(queue)
     if "threads" in platforms and not post.get("threads_url"):
         try:
-            post["threads_url"] = post_to_threads(text, settings.get("threads_topic_tag"))
+            post["threads_url"], post["threads_id"] = post_to_threads(text, settings.get("threads_topic_tag"))
             print(f"Threads: {post['threads_url']}")
         except KeyError as e:
             errors.append(f"Threads: missing GitHub secret {e}")

@@ -14,7 +14,13 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
 4. Run the "Generate posts" workflow (dry_run=false) on GitHub, then tell the owner the posts are ready to review.
 
 ## How the system works
-- `scripts/generate.py`: transcripts -> Claude -> up to 21 posts in `queue/queue.json`, transcripts moved to `inputs/used/`.
+- `scripts/generate.py`: story bank + niche research + real questions + results of recent posts + transcripts -> Claude ->
+  21 posts (2 lead-magnet "comment FRONT" + 1 direct-offer "DM me FRONT" per week) -> AI-tell check (`scripts/lint.py`)
+  with one rewrite pass -> duplicate guard (last 60 posts) + 10-day story cooldown -> `queue/queue.json`.
+- `scripts/metrics.py` (daily): reads Threads Insights per post into queue.json; the generator learns from top 5 / bottom 5.
+- Same text on X (owner has X Premium) and Threads, max 450 chars. Research = Threads/IG/Reddit only (owner: X niche too small).
+- Owner wants everything FREE (no paid APIs beyond what exists). No automatic replies under posts.
+- `brand/brand.md` is the confirmed story bank (owner said nothing is off-limits). `brand/questions.md` = real audience questions.
 - `scripts/post.py`: hourly; posts the next "approved" post at the times in `config/settings.json` (US Eastern time); the same text goes to X and Threads.
 - `auto_approve` is on (owner's choice): generated posts are "approved" straight away and published without review,
   except posts breaking a hard rule (length, dash, hashtag), which stay "pending". The owner checks posts after they go live.

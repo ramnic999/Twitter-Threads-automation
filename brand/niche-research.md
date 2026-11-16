@@ -117,13 +117,19 @@ Contrast (Dan Go style)
 - Question post: one-line context + a question that's easy to answer (level, hold time, height/weight).
 
 ## 5. Weekly mix for a small account (21 posts)
-We're small, so the job is: reach the RIGHT people (calisthenics athletes stuck on pulling skills) and make them follow.
-- ~6 reach posts: identity call-outs, contrarian myths, relatable struggles. Broad enough to travel, still calisthenics.
-- ~8 value posts: specific cues, standards, fixes for the pain points above. The "proof he knows his stuff" posts.
-- ~4 connection posts: Mikey's story, confessions, recently, opinions. Builds trust.
-- ~2 question posts: designed to get replies (replies are the strongest signal on X and Threads).
-- 1 CTA post: right after a strong value post on the same pain point. "dm me FRONT".
-Never sacrifice relevance for reach. 1,000 views from stuck calisthenics athletes beat 100,000 random views.
+We're small (under 5k followers): reach the RIGHT people and make them follow.
+- At least half the week is BROAD calisthenics (pull-ups, the first pull-up, comparison, injury and recovery,
+  discipline, tall/heavy or short/light bodies). Pure front lever technique "starves" a tiny account.
+- Stories (his real story, told from different angles) win reach and trust: 4-5 per week.
+- Insight posts (WHY something happens, where to look) instead of step-by-step how-tos: how-tos attract
+  other coaches, insight attracts buyers. 4-5 per week.
+- 2 conviction takes per week: one side, stated as fact, no nuance ("nuance does not go viral").
+- 1-2 proof posts per week from his real numbers (comeback timeline, current level).
+- 2-3 easy-to-answer question posts (replies are the strongest signal on Threads and X).
+- 1 post answering a real audience question (brand/questions.md).
+- CTA posts (exactly 3 per week, see prompt): 2 free 80-second video posts, 1 direct 1:1 offer post.
+- 1-2 experiments per week (a new format or hook type), tagged as experiments.
+Never sacrifice relevance for reach.
 
 ## 6. Small-account growth rules (for the generator)
 - Specific beats generic. A cue they've never heard > a tip every coach says.
@@ -133,4 +139,33 @@ Never sacrifice relevance for reach. 1,000 views from stuck calisthenics athlete
 - Topics stay inside the niche (calisthenics, pulling, front lever) so the algorithms learn who to show us to.
 
 ## Updates
-<!-- Add new findings here (from channel analyses, own analytics, etc.) -->
+
+### Research Nov 2026 (about 200 videos incl. all of Marcos Ruiz, 3 GitHub skills, his IG, Threads, Reddit)
+Pain points in the audience's own words (most common first):
+1. Plateau / stuck for months: "stuck at straddle FL for 5 seconds", "can't get over 4 reps ... stuck there for over a year".
+2. Body type: "178cm, 75 kg bw ... more difficult due its bw", "Front lever @92kg/193cm". His own height/weight post got his best comment ratio.
+3. Strength doesn't transfer: "weighted pull-ups increasing but unweighted aren't", 22kg added pull-ups but stuck at straddle.
+4. "Does this count / is my form right": "Is front lever still good even with bent arms?", "Can I count this as a front lever?", "Rate my form".
+5. Next step: press at adv tuck, one leg, banded half lay vs full.
+6. Comparison and fake timelines: "Unlocked front lever in 2 weeks?", "is this normal progress for 1 year?", "I often compare myself to others".
+7. Injury, overtraining, guilt about rest days, "is regaining strength faster than building it from zero?".
+8. The first pull-up and shame: "They laughed at my son for his 1 pull up" (1,096 upvotes), "Why can't I do a pull-up?".
+
+Hook patterns that perform in the niche (versions for Mikey):
+- Identity + specific behaviour: "if you can do 15 pull-ups but your tuck shakes after 5 seconds, ..."
+- Plea / vulnerability: "please hear me out" (his TOP reels: 422, 341, 281 likes). Text: "hear me out on this one: ..."
+- Normality question: "is 8 months at advanced tuck normal?"
+- Then vs now: "2 years ago i couldn't hold a tuck. now ..." (only real numbers)
+- Advice to a specific group: "my advice to anyone stuck at advanced tuck for 6+ months: ..."
+- Identity stance: "i don't choose between X and Y. i ..." (Threads, 1,294 likes)
+- Saveable plan list: "my exact adv tuck -> straddle week:" + 4-5 lines (Threads plan lists: 4,188 likes)
+- Shame-to-pride story: the short, skinny, bullied kid.
+- Analogy: "a plateau is a flat tire, not a weak engine."
+- "The hill i'd die on: ..."
+- List that ends with "what would you add?"
+
+What the research says works:
+- Every post aims at ONE of: make them laugh, strike an emotion, or teach. One idea, one emotion.
+- "Only i could post this": every post carries one concrete, true detail from his life or numbers.
+- Use the literal words people search ("front lever not progressing", "stuck at advanced tuck").
+- Questions must be easy to answer ("where are you starting from?"). A post with 40 replies beats one with 400 likes.

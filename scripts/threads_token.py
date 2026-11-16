@@ -37,7 +37,7 @@ def link():
     params = {
         "client_id": os.environ["THREADS_APP_ID"].strip(),
         "redirect_uri": REDIRECT_URI,
-        "scope": "threads_basic,threads_content_publish",
+        "scope": "threads_basic,threads_content_publish,threads_manage_insights",
         "response_type": "code",
     }
     url = "https://threads.net/oauth/authorize?" + urlencode(params)
