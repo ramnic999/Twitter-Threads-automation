@@ -21,7 +21,7 @@ import requests
 from requests_oauthlib import OAuth1Session
 
 from common import (
-    post_text, is_dry_run, load_queue, load_settings, load_state, now_in, save_queue,
+    capitalize, post_text, is_dry_run, load_queue, load_settings, load_state, now_in, save_queue,
     save_state, text_problems,
 )
 
@@ -101,7 +101,7 @@ def main():
         print("No approved posts in the queue. Nothing posted.")
         return
 
-    text = post_text(post)
+    text = capitalize(post_text(post))
     print(f"Post {post['id']} is next:\n{text}")
     problems = text_problems(text, settings.get("max_chars", 450))
     too_long = [p for p in problems if "chars" in p or "empty" in p]

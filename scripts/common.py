@@ -85,6 +85,13 @@ def text_problems(text: str, max_chars: int = 450) -> list[str]:
     return problems
 
 
+def capitalize(text: str) -> str:
+    """Every sentence starts with a capital letter, and "i" is always "I" (owner's rule)."""
+    text = re.sub(r"\bi(?=('m|'d|'ve|'ll|\b))", "I", text)
+    # first letter of the text, of each line, and after . ! ? followed by a space
+    return re.sub(r"(^|[.!?]\s+|\n\s*)([a-z])", lambda m: m.group(1) + m.group(2).upper(), text)
+
+
 def post_text(post: dict) -> str:
     """The text to publish. Older queue items had separate x/threads fields."""
     return post.get("text") or post.get("x", "")

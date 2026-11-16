@@ -22,7 +22,7 @@ import anthropic
 
 from common import (
     BRAND_FILE, NICHE_FILE, PLAYBOOK_FILE, PROMPT_FILE, QUESTIONS_FILE, RESEARCH_FILE,
-    TRANSCRIPTS_DIR, USED_DIR, is_dry_run, load_queue, load_settings, now_in, post_text,
+    TRANSCRIPTS_DIR, USED_DIR, capitalize, is_dry_run, load_queue, load_settings, now_in, post_text,
     save_queue, strip_comments, text_problems,
 )
 from lint import lint, most_similar, similarity
@@ -177,7 +177,7 @@ def rewrite_pass(settings, posts: list[dict], max_chars: int) -> None:
         f"<post index=\"{i}\">\n{p['text']}\n</post>\nProblems: {'; '.join(r['issues'] + text_problems(p['text'], max_chars))}"
         for i, p, r in todo)
     prompt = (f"These posts by @mikeycalis break the writing rules below. Rewrite each one so it keeps the same idea, "
-              f"facts, hook strength and his casual lowercase voice, but fixes every listed problem. Use full, natural "
+              f"facts, hook strength and his casual voice (with proper capitalization), but fixes every listed problem. Use full, natural "
               f"sentences. Do not add new facts. Do not add confessions, hedges or new fragments. Keep any CTA line.\n\n"
               f"{rules}\n\n{items}\n\nReturn JSON: {{\"rewrites\": [{{\"index\": <index>, \"text\": \"...\"}}]}}")
     result = call_claude(settings, prompt, REWRITE_SCHEMA, effort="medium")
@@ -222,6 +222,9 @@ def main():
 
     # 1. AI-tell / length check, one rewrite pass for the failures
     rewrite_pass(settings, posts, max_chars)
+
+    for p in posts:
+        p["text"] = capitalize(p["text"])
 
     # 2. Duplicate guard against the last 60 posts and within this batch
     earlier = [post_text(p) for p in history[-60:]]

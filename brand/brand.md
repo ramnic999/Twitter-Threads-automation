@@ -72,7 +72,8 @@ Lessons he draws from it (use these):
   Never mention a price.
 
 ## How he talks
-- Casual, direct, like texting a friend. Lowercase is fine. Says "bro" sometimes.
+- Casual, direct, like texting a friend. Says "bro" sometimes.
+- Always proper capitalization: every sentence starts with a capital letter, "I" is always capital.
 - Honest and raw about his mistakes ("i got injured and couldn't do anything").
 - Not a guru: "there's nothing magic", "it's not talent".
 - Avoid: hype, "unlock your potential", "level up", "journey", "game-changer", motivational clichés.

@@ -33,8 +33,8 @@ SINCERITY = [
     r"(?i)\b(i might be wrong,? but|in my humble opinion)\b",
 ]
 STACCATO = [
-    r"(?m)^[a-z']+\.$",                                   # one-word line: "still."
-    r"(?m)^(\w+\. ){2,}\w+\.$",                           # "short. punchy. done."
+    r"(?im)^[a-z']+\.$",                                  # one-word line: "Still."
+    r"(?im)^(\w+\. ){2,}\w+\.$",                           # "short. punchy. done."
     r"(?i)\bno \w+\. no \w+\. (just|only) \w+",           # "no x. no y. just z."
     r"(?i)\ball (of )?the \w+\. none of the \w+",
     r"(?i)\bsame \w+\. different \w+\b",                  # "same muscles. different job."
