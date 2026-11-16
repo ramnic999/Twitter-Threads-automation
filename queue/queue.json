@@ -17,7 +17,16 @@
       "posted_at": "2026-11-15 00:21 GMT",
       "x_url": "https://x.com/i/web/status/2121760481077866592",
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dfve00PgMPb",
-      "error": null
+      "error": null,
+      "threads_id": "18084220355379657",
+      "metrics": {
+        "views": 87,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "metrics_at": "2026-11-16 14:38 UTC"
     },
     {
       "id": "2026-11-15-01",
@@ -35,7 +44,16 @@
       "x_url": "https://x.com/i/web/status/2121978155300704260",
       "threads_url": "https://www.threads.com/@mikeycalis/post/DfxBz8Am4U4",
       "error": null,
-      "length": "short"
+      "length": "short",
+      "threads_id": "18101441177406092",
+      "metrics": {
+        "views": 272,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "metrics_at": "2026-11-16 14:38 UTC"
     },
     {
       "id": "2026-11-15-02",
@@ -53,7 +71,16 @@
       "x_url": "https://x.com/i/web/status/2122031087488569694",
       "threads_url": "https://www.threads.com/@mikeycalis/post/DfxZ4d8luxK",
       "error": null,
-      "length": "medium"
+      "length": "medium",
+      "threads_id": "18181610350384415",
+      "metrics": {
+        "views": 96,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "metrics_at": "2026-11-16 14:38 UTC"
     },
     {
       "id": "2026-11-16-01",
@@ -76,9 +103,16 @@
       "x_url": "https://x.com/i/web/status/2122336846743273900",
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dfzk7O1m85-",
       "threads_id": "18148691398570451",
-      "metrics": null,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "length": "long"
+      "length": "long",
+      "metrics_at": "2026-11-16 14:38 UTC"
     },
     {
       "id": "2026-11-16-01",
