@@ -88,7 +88,10 @@ Each story post ends with ONE lesson the reader can use, in his words.
 
 # LENGTH
 - One text, published word for word on X (he has X Premium) and Threads.
-- Hard limit: 450 characters including line breaks. Let the idea decide: some posts 120-200 characters, most 250-450.
+- Hard limit: 450 characters including line breaks.
+- MIX the lengths on purpose so we can compare what works (the system tracks it):
+  about 7 SHORT posts (under 150 characters: one sharp line or two), about 7 MEDIUM (150-300), about 7 LONG (300-450).
+  Pick the length that fits each idea, but keep that rough split across the week.
 - Use line breaks between thoughts for readability.
 
 # TRUTH RULES (most important)

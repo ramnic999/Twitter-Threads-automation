@@ -34,7 +34,8 @@
       "posted_at": "2026-11-15 09:46 EST",
       "x_url": "https://x.com/i/web/status/2121978155300704260",
       "threads_url": "https://www.threads.com/@mikeycalis/post/DfxBz8Am4U4",
-      "error": null
+      "error": null,
+      "length": "short"
     },
     {
       "id": "2026-11-15-02",
@@ -51,7 +52,8 @@
       "posted_at": "2026-11-15 13:17 EST",
       "x_url": "https://x.com/i/web/status/2122031087488569694",
       "threads_url": "https://www.threads.com/@mikeycalis/post/DfxZ4d8luxK",
-      "error": null
+      "error": null,
+      "length": "medium"
     },
     {
       "id": "2026-11-16-01",
@@ -75,7 +77,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-02",
@@ -99,7 +102,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-03",
@@ -123,7 +127,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "medium"
     },
     {
       "id": "2026-11-16-04",
@@ -147,7 +152,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-05",
@@ -171,7 +177,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-06",
@@ -195,7 +202,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-07",
@@ -219,7 +227,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-08",
@@ -243,7 +252,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-09",
@@ -267,7 +277,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-10",
@@ -291,7 +302,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-11",
@@ -315,7 +327,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-12",
@@ -339,7 +352,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-13",
@@ -363,7 +377,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-14",
@@ -387,7 +402,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-15",
@@ -411,7 +427,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-16",
@@ -435,7 +452,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-17",
@@ -459,7 +477,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     },
     {
       "id": "2026-11-16-18",
@@ -483,7 +502,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "medium"
     },
     {
       "id": "2026-11-16-19",
@@ -507,7 +527,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "medium"
     },
     {
       "id": "2026-11-16-20",
@@ -531,7 +552,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "medium"
     },
     {
       "id": "2026-11-16-21",
@@ -555,7 +577,8 @@
       "threads_url": null,
       "threads_id": null,
       "metrics": null,
-      "error": null
+      "error": null,
+      "length": "long"
     }
   ]
 }

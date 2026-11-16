@@ -85,6 +85,11 @@ def read_research() -> str:
     return "\n".join(lines).strip()
 
 
+def length_bucket(text: str) -> str:
+    n = len(text)
+    return "short" if n < 150 else ("medium" if n <= 300 else "long")
+
+
 def engagement(p: dict) -> float:
     """Simple score from Threads Insights: replies count most (strongest signal)."""
     m = p.get("metrics") or {}
@@ -99,7 +104,7 @@ def performance_block(posts: list[dict]) -> str:
 
     def line(p):
         m = p["metrics"]
-        return (f"- [{p.get('format')}/{p.get('hook_type')}/{p.get('pillar')}/story:{p.get('story_id')}] "
+        return (f"- [{p.get('format')}/{p.get('hook_type')}/{p.get('pillar')}/{length_bucket(post_text(p))}/story:{p.get('story_id')}] "
                 f"views {m.get('views', 0)}, likes {m.get('likes', 0)}, replies {m.get('replies', 0)}, "
                 f"reposts {m.get('reposts', 0)}: \"{post_text(p)[:160]}\"")
     best, worst = ranked[:5], ranked[-5:]
@@ -258,6 +263,7 @@ def main():
             "story_id": sid,
             "cta": p["cta"],
             "experiment": p["experiment"],
+            "length": length_bucket(p["text"]),
             "rewritten": p.get("rewritten", False),
             "source": p["source"],
             "source_file": p["source_file"],
@@ -273,6 +279,7 @@ def main():
         })
 
     ctas = {c: sum(1 for i in items if i["cta"] == c) for c in ("lead_magnet", "offer")}
+    print("Lengths:", {b: sum(1 for i in items if i["length"] == b) for b in ("short", "medium", "long")})
     report = format_report(items, dry_run, ctas)
     print(report)
     if os.getenv("GITHUB_STEP_SUMMARY"):
@@ -294,7 +301,7 @@ def format_report(items, dry_run, ctas) -> str:
     lines = [f"## {'DRY RUN: ' if dry_run else ''}{len(items)} new posts "
              f"(lead magnet CTAs: {ctas['lead_magnet']}, offer CTAs: {ctas['offer']})\n"]
     for it in items:
-        tag = f"{it['format']}/{it['hook_type']}/{it['pillar']}, story: {it['story_id']}, cta: {it['cta']}"
+        tag = f"{it['format']}/{it['hook_type']}/{it['pillar']}/{it['length']}, story: {it['story_id']}, cta: {it['cta']}"
         extra = (", rewritten" if it["rewritten"] else "") + (", EXPERIMENT" if it["experiment"] else "")
         lines.append(f"### {it['id']} [{it['status']}] ({tag}, {len(it['text'])} chars{extra})")
         lines.append(f"```\n{it['text']}\n```")
