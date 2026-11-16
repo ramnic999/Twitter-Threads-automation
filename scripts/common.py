@@ -88,6 +88,11 @@ def text_problems(text: str, max_chars: int = 450) -> list[str]:
 def capitalize(text: str) -> str:
     """Every sentence starts with a capital letter, and "i" is always "I" (owner's rule)."""
     text = re.sub(r"\bi(?=('m|'d|'ve|'ll|\b))", "I", text)
+    names = (r"january|february|march|april|may|june|july|august|september|october|november|december|"
+             r"monday|tuesday|wednesday|thursday|friday|saturday|sunday|poland|polish|instagram|threads|reddit|youtube")
+    text = re.sub(rf"\b({names})\b", lambda m: m.group(1).capitalize(),
+                  text, flags=re.IGNORECASE) if False else re.sub(
+        rf"\b(?<!may )({names})\b", lambda m: m.group(1).capitalize() if m.group(1) != "may" else m.group(1), text)
     # first letter of the text, of each line, and after . ! ? followed by a space
     return re.sub(r"(^|[.!?]\s+|\n\s*)([a-z])", lambda m: m.group(1) + m.group(2).upper(), text)
 
