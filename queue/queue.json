@@ -26,7 +26,15 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-17 16:29 UTC"
+      "metrics_at": "2026-11-17 16:47 UTC",
+      "x_metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-15-01",
@@ -53,7 +61,15 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-17 16:29 UTC"
+      "metrics_at": "2026-11-17 16:47 UTC",
+      "x_metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-15-02",
@@ -80,7 +96,15 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-17 16:29 UTC"
+      "metrics_at": "2026-11-17 16:47 UTC",
+      "x_metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-01",
@@ -112,7 +136,7 @@
       },
       "error": null,
       "length": "long",
-      "metrics_at": "2026-11-17 16:29 UTC"
+      "metrics_at": "2026-11-17 16:47 UTC"
     },
     {
       "id": "2026-11-16-50",
@@ -144,7 +168,7 @@
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-11-17 16:29 UTC"
+      "metrics_at": "2026-11-17 16:47 UTC"
     },
     {
       "id": "2026-11-16-02",
@@ -176,7 +200,7 @@
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-11-17 16:29 UTC"
+      "metrics_at": "2026-11-17 16:47 UTC"
     },
     {
       "id": "2026-11-16-03",
@@ -209,7 +233,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T14:09:33.325833+00:00",
-      "metrics_at": "2026-11-17 16:29 UTC"
+      "metrics_at": "2026-11-17 16:47 UTC"
     },
     {
       "id": "2026-11-16-04",
