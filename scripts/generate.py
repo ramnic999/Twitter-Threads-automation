@@ -90,26 +90,33 @@ def length_bucket(text: str) -> str:
     return "short" if n < 150 else ("medium" if n <= 300 else "long")
 
 
-def engagement(p: dict) -> float:
-    """Simple score from Threads Insights: replies count most (strongest signal)."""
-    m = p.get("metrics") or {}
-    return m.get("likes", 0) + 3 * m.get("replies", 0) + 2 * (m.get("reposts", 0) + m.get("quotes", 0))
+def engagement(m: dict) -> float:
+    """Simple score: replies count most (strongest signal on both platforms)."""
+    return (m.get("likes", 0) + 3 * m.get("replies", 0) + 2 * (m.get("reposts", 0) + m.get("quotes", 0))
+            + m.get("bookmarks", 0) + m.get("views", 0) / 100)
+
+
+def platform_block(posts: list[dict], key: str, name: str) -> str:
+    measured = [p for p in posts if p.get("status") == "posted" and p.get(key)][-60:]
+    if len(measured) < 6:
+        return f"{name}: not enough data yet ({len(measured)} posts measured)."
+    ranked = sorted(measured, key=lambda p: engagement(p[key]), reverse=True)
+
+    def line(p):
+        m = p[key]
+        return (f"- [{p.get('format')}/{p.get('hook_type')}/{p.get('pillar')}/{length_bucket(post_text(p))}/"
+                f"story:{p.get('story_id')}] views {m.get('views', 0)}, likes {m.get('likes', 0)}, "
+                f"replies {m.get('replies', 0)}, reposts {m.get('reposts', 0)}: \"{post_text(p)[:160]}\"")
+    return (f"{name} TOP 5 (do more of WHY these worked):\n" + "\n".join(line(p) for p in ranked[:5]) +
+            f"\n{name} BOTTOM 5 (avoid what these have in common):\n" + "\n".join(line(p) for p in ranked[-5:]))
 
 
 def performance_block(posts: list[dict]) -> str:
-    measured = [p for p in posts if p.get("status") == "posted" and p.get("metrics")][-60:]
-    if len(measured) < 6:
-        return "(not enough performance data yet. Use the niche research and his Instagram proof.)"
-    ranked = sorted(measured, key=engagement, reverse=True)
-
-    def line(p):
-        m = p["metrics"]
-        return (f"- [{p.get('format')}/{p.get('hook_type')}/{p.get('pillar')}/{length_bucket(post_text(p))}/story:{p.get('story_id')}] "
-                f"views {m.get('views', 0)}, likes {m.get('likes', 0)}, replies {m.get('replies', 0)}, "
-                f"reposts {m.get('reposts', 0)}: \"{post_text(p)[:160]}\"")
-    best, worst = ranked[:5], ranked[-5:]
-    return ("TOP 5 (do more of WHY these worked):\n" + "\n".join(line(p) for p in best) +
-            "\n\nBOTTOM 5 (avoid what these have in common):\n" + "\n".join(line(p) for p in worst))
+    """Results per platform. The same text goes to both, so prefer formats that win on BOTH,
+    and note where the platforms disagree."""
+    return (platform_block(posts, "metrics", "THREADS") + "\n\n" + platform_block(posts, "x_metrics", "X") +
+            "\n\nWhen choosing formats, prefer what works on both platforms. If they disagree, "
+            "lean toward Threads (where most of the views are now), but keep 1-2 posts aimed at what wins on X.")
 
 
 def recent_block(posts: list[dict]) -> str:
@@ -243,6 +250,8 @@ def main():
                       and p.get("created_at", "") >= str(today_d - timedelta(days=STORY_COOLDOWN_DAYS))}
 
     today = str(today_d)
+    used_ids = {p.get("id") for p in history}
+    next_n = 1
     items, seen_stories = [], set()
     for p in order_week(kept):
         warnings = text_problems(p["text"], max_chars)
@@ -255,8 +264,11 @@ def main():
         seen_stories.add(sid)
         hard_problem = any(k in " ".join(warnings) for k in ("chars", "empty", "dash", "hashtag", "sounds like AI", "story '"))
         status = "approved" if settings.get("auto_approve") and not hard_problem else "pending"
+        while f"{today}-{next_n:02d}" in used_ids:
+            next_n += 1
+        used_ids.add(f"{today}-{next_n:02d}")
         items.append({
-            "id": f"{today}-{len(items) + 1:02d}",
+            "id": f"{today}-{next_n:02d}",
             "status": status,
             "text": p["text"],
             "idea": p["idea"],

@@ -144,6 +144,7 @@ def main():
             errors.append(f"Threads: {e}")
 
     post["posted_at"] = now_in(settings["posting"]["timezone"]).strftime("%Y-%m-%d %H:%M %Z")
+    post["posted_utc"] = datetime.now(ZoneInfo("UTC")).isoformat()
     if errors:
         post["status"] = "failed"
         post["error"] = " | ".join(errors)

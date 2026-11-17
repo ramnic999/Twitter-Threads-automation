@@ -13,11 +13,16 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
    `inputs/processed_drive_files.json`, commit and push.
 4. Run the "Generate posts" workflow (dry_run=false) on GitHub, then tell the owner the posts are ready to review.
 
+5. If the owner also sends an X Analytics CSV export (free with X Premium), import it:
+   `cd scripts && python import_x_analytics.py <file.csv>`, then commit/push queue.json. This is how X results
+   are learned for free (reading them through the X API costs money, so `read_x_metrics` is false).
+
 ## How the system works
 - `scripts/generate.py`: story bank + niche research + real questions + results of recent posts + transcripts -> Claude ->
   21 posts (2 lead-magnet "comment FRONT" + 1 direct-offer "DM me FRONT" per week) -> AI-tell check (`scripts/lint.py`)
   with one rewrite pass -> duplicate guard (last 60 posts) + 10-day story cooldown -> `queue/queue.json`.
-- `scripts/metrics.py` (daily): reads Threads Insights per post into queue.json; the generator learns from top 5 / bottom 5.
+- `scripts/metrics.py` (daily): Threads Insights per post -> `metrics` (free). X results -> `x_metrics` come from the weekly
+  X Analytics CSV (free). The generator learns top 5 / bottom 5 SEPARATELY per platform.
 - Same text on X (owner has X Premium) and Threads, max 450 chars. Research = Threads/IG/Reddit only (owner: X niche too small).
 - Owner wants everything FREE (no paid APIs beyond what exists). No automatic replies under posts.
 - `brand/brand.md` is the confirmed story bank (owner said nothing is off-limits). `brand/questions.md` = real audience questions.

@@ -1,5 +1,5 @@
 # RESULTS: reads Threads Insights for every published post and saves them in queue.json,
-# so the generator learns which posts work. Daily (free), and on demand.
+# and X results (once per post, ~$0.005 each), so the generator learns what works on each platform.
 name: Read post results
 
 on:
@@ -27,6 +27,10 @@ jobs:
       - name: Read Threads Insights
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
         run: python scripts/metrics.py
       - name: Save results to the repo
         if: always()

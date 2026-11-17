@@ -1,8 +1,10 @@
-"""RESULTS: reads how each published post did on Threads (views, likes, replies, reposts, quotes)
-and saves the numbers on the post in queue/queue.json. The generator then learns from the top 5
-and bottom 5 posts. Free (Threads Insights). The same text goes to X, so Threads numbers are enough.
+"""RESULTS: reads how each published post did, separately on Threads and on X, and saves the
+numbers on the post in queue/queue.json ("metrics" = Threads, "x_metrics" = X).
+The generator then learns what works on EACH platform (top 5 / bottom 5 per platform).
 
-Needs the Threads permission "threads_manage_insights" in the token.
+- Threads: free (Threads Insights), refreshed daily. Needs the "threads_manage_insights" permission.
+- X: read ONCE per post, when it is 2+ days old (X charges about $0.005 per post read,
+  so about $0.10 a week from the X credit). Turn off with "read_x_metrics": false in config/settings.json.
 """
 
 import os
@@ -10,8 +12,9 @@ import sys
 from datetime import datetime, timezone
 
 import requests
+from requests_oauthlib import OAuth1Session
 
-from common import load_queue, post_text, save_queue
+from common import load_queue, load_settings, post_text, save_queue
 
 API = "https://graph.threads.net/v1.0"
 METRICS = "views,likes,replies,reposts,quotes"
@@ -38,8 +41,46 @@ def my_recent_threads(limit_pages: int = 4) -> list[dict]:
     return out
 
 
+def read_x(queue: dict) -> None:
+    """X public metrics, once per post, when the post is at least 2 days old."""
+    from datetime import timedelta
+    now = datetime.now(timezone.utc)
+    todo = []
+    for p in queue["posts"]:
+        if p.get("status") != "posted" or not p.get("x_url") or p.get("x_metrics"):
+            continue
+        posted_utc = p.get("posted_utc")
+        if posted_utc and now - datetime.fromisoformat(posted_utc) < timedelta(days=2):
+            continue
+        if not posted_utc and (p.get("created_at") or "") > (now - timedelta(days=2)).strftime("%Y-%m-%d"):
+            continue
+        todo.append(p)
+    if not todo:
+        print("X: nothing old enough to read yet.")
+        return
+    session = OAuth1Session(os.environ["X_API_KEY"].strip(), client_secret=os.environ["X_API_SECRET"].strip(),
+                            resource_owner_key=os.environ["X_ACCESS_TOKEN"].strip(),
+                            resource_owner_secret=os.environ["X_ACCESS_TOKEN_SECRET"].strip())
+    ids = {p["x_url"].rstrip("/").split("/")[-1]: p for p in todo}
+    r = session.get("https://api.x.com/2/tweets", timeout=30,
+                    params={"ids": ",".join(list(ids)[:100]), "tweet.fields": "public_metrics"})
+    if not r.ok:
+        print(f"X said {r.status_code}: {r.text[:300]}")
+        return
+    for t in r.json().get("data", []):
+        m = t.get("public_metrics", {})
+        p = ids[t["id"]]
+        p["x_metrics"] = {"views": m.get("impression_count", 0), "likes": m.get("like_count", 0),
+                          "replies": m.get("reply_count", 0), "reposts": m.get("retweet_count", 0),
+                          "quotes": m.get("quote_count", 0), "bookmarks": m.get("bookmark_count", 0)}
+        print(f"{p['id']} X: {p['x_metrics']}")
+
+
 def main():
     queue = load_queue()
+    if load_settings().get("read_x_metrics", True) and os.getenv("X_API_KEY"):
+        read_x(queue)
+        save_queue(queue)
     posted = [p for p in queue["posts"] if p.get("status") == "posted" and p.get("threads_url")]
     if not posted:
         print("No published posts yet.")
