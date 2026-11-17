@@ -14,7 +14,9 @@ from datetime import datetime, timezone
 import requests
 from requests_oauthlib import OAuth1Session
 
-from common import load_queue, load_settings, post_text, save_queue
+from common import load_queue, load_settings, load_state, post_text, save_queue, save_state
+
+X_MONTHLY_READ_CAP = 180  # X charges ~$0.005 per post read -> max ~$0.90/month (owner's limit: $1)
 
 API = "https://graph.threads.net/v1.0"
 METRICS = "views,likes,replies,reposts,quotes"
@@ -58,6 +60,14 @@ def read_x(queue: dict) -> None:
     if not todo:
         print("X: nothing old enough to read yet.")
         return
+    state = load_state()
+    month = now.strftime("%Y-%m")
+    used = state.get("x_reads", {}).get(month, 0)
+    room = X_MONTHLY_READ_CAP - used
+    if room <= 0:
+        print(f"X: monthly read cap reached ({used} reads this month). Skipping until next month.")
+        return
+    todo = todo[:min(room, 100)]
     session = OAuth1Session(os.environ["X_API_KEY"].strip(), client_secret=os.environ["X_API_SECRET"].strip(),
                             resource_owner_key=os.environ["X_ACCESS_TOKEN"].strip(),
                             resource_owner_secret=os.environ["X_ACCESS_TOKEN_SECRET"].strip())
@@ -67,7 +77,12 @@ def read_x(queue: dict) -> None:
     if not r.ok:
         print(f"X said {r.status_code}: {r.text[:300]}")
         return
-    for t in r.json().get("data", []):
+    data = r.json().get("data", [])
+    state.setdefault("x_reads", {})[month] = used + len(data)
+    save_state(state)
+    print(f"X: read {len(data)} posts (~${len(data) * 0.005:.3f}). This month: {used + len(data)} reads "
+          f"(~${(used + len(data)) * 0.005:.2f} of the $1 cap).")
+    for t in data:
         m = t.get("public_metrics", {})
         p = ids[t["id"]]
         p["x_metrics"] = {"views": m.get("impression_count", 0), "likes": m.get("like_count", 0),

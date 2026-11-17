@@ -15,14 +15,14 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
 
 5. (Only if he gets X Premium again) X Analytics CSV export can be imported for free:
    `cd scripts && python import_x_analytics.py <file.csv>`, then commit/push queue.json. This is how X results
-   are learned for free (reading them through the X API costs money, so `read_x_metrics` is false).
+   are learned for free (the API route costs ~$0.005 per post read).
 
 ## How the system works
 - `scripts/generate.py`: story bank + niche research + real questions + results of recent posts + transcripts -> Claude ->
   21 posts (2 lead-magnet "comment FRONT" + 1 direct-offer "DM me FRONT" per week) -> AI-tell check (`scripts/lint.py`)
   with one rewrite pass -> duplicate guard (last 60 posts) + 10-day story cooldown -> `queue/queue.json`.
-- `scripts/metrics.py` (daily): Threads Insights per post -> `metrics` (free). X results are NOT read now (no Premium = no free
-  analytics export; the API costs money), so learning comes from Threads. The generator learns top 5 / bottom 5 SEPARATELY per platform.
+- `scripts/metrics.py` (daily): Threads Insights per post -> `metrics` (free). X results: read once per post via the API 2 days after posting
+  (~$0.005 each), capped at 180 reads/month (~$0.90; owner's limit is $1/month). The generator learns top 5 / bottom 5 SEPARATELY per platform.
 - Same text on X and Threads, max 450 chars. Owner has NO X Premium: posts over 280 chars go to X as a short
   thread (split at paragraph breaks in `scripts/post.py`); Threads gets one post. Research = Threads/IG/Reddit only (owner: X niche too small).
 - Owner wants everything FREE (no paid APIs beyond what exists). No automatic replies under posts.

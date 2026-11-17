@@ -23,6 +23,6 @@
     "offer": 1
   },
   "max_chars": 450,
-  "read_x_metrics": false,
+  "read_x_metrics": true,
   "x_premium": false
 }
