@@ -87,7 +87,7 @@ def read_research() -> str:
 
 def length_bucket(text: str) -> str:
     n = len(text)
-    return "short" if n < 150 else ("medium" if n <= 300 else "long")
+    return "short" if n < 150 else ("medium" if n <= 280 else "long")
 
 
 def engagement(m: dict) -> float:

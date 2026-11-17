@@ -12,6 +12,7 @@ DRY_RUN=true: shows which post it would publish, posts nothing, changes nothing.
 """
 
 import os
+import re
 import sys
 import time
 from datetime import datetime, timedelta
@@ -46,17 +47,70 @@ def due_slot(settings, state):
     return due
 
 
+X_LIMIT = 280  # standard (non-Premium) X account
+
+
+def x_len(text: str) -> int:
+    return len(text) + sum(1 for ch in text if ord(ch) > 0xFFFF)  # emoji count as 2
+
+
+def split_for_x(text: str, limit: int = X_LIMIT) -> list[str]:
+    """Splits a long post into tweets of max 280 chars: at paragraph breaks first,
+    then at sentence ends. Short posts stay one tweet."""
+    if x_len(text) <= limit:
+        return [text]
+    pieces = []
+    for para in text.split("\n\n"):
+        if x_len(para) <= limit:
+            pieces.append(para)
+        else:  # a very long paragraph: split by sentences
+            sentences = re.split(r"(?<=[.!?])\s+", para)
+            buf = ""
+            for snt in sentences:
+                cand = f"{buf} {snt}".strip()
+                if buf and x_len(cand) > limit:
+                    pieces.append(buf)
+                    buf = snt
+                else:
+                    buf = cand
+            if buf:
+                pieces.append(buf)
+    tweets, buf = [], ""
+    for piece in pieces:  # pack paragraphs back together while they fit
+        cand = f"{buf}\n\n{piece}" if buf else piece
+        if buf and x_len(cand) > limit:
+            tweets.append(buf)
+            buf = piece
+        else:
+            buf = cand
+    if buf:
+        tweets.append(buf)
+    return tweets
+
+
 def post_to_x(text: str) -> str:
+    """Posts to X. Over 280 chars: posts a short thread (each part replies to the previous).
+    Returns the link to the first tweet."""
     session = OAuth1Session(
         os.environ["X_API_KEY"].strip(),
         client_secret=os.environ["X_API_SECRET"].strip(),
         resource_owner_key=os.environ["X_ACCESS_TOKEN"].strip(),
         resource_owner_secret=os.environ["X_ACCESS_TOKEN_SECRET"].strip(),
     )
-    r = session.post("https://api.x.com/2/tweets", json={"text": text}, timeout=30)
-    if r.status_code not in (200, 201):
-        raise RuntimeError(f"X said {r.status_code}: {r.text[:300]}")
-    return f"https://x.com/i/web/status/{r.json()['data']['id']}"
+    first_id, reply_to = None, None
+    for part in split_for_x(text):
+        body = {"text": part}
+        if reply_to:
+            body["reply"] = {"in_reply_to_tweet_id": reply_to}
+        r = session.post("https://api.x.com/2/tweets", json=body, timeout=30)
+        if r.status_code not in (200, 201):
+            if first_id:  # first part is live, a later part failed: report but keep the link
+                print(f"X thread part failed ({r.status_code}): {r.text[:200]}")
+                break
+            raise RuntimeError(f"X said {r.status_code}: {r.text[:300]}")
+        reply_to = r.json()["data"]["id"]
+        first_id = first_id or reply_to
+    return f"https://x.com/i/web/status/{first_id}"
 
 
 def post_to_threads(text: str, topic_tag: str | None) -> tuple[str, str]:

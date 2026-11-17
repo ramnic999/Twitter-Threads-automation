@@ -88,12 +88,14 @@ Each story post ends with ONE lesson the reader can use, in his words.
   (a date, a number, a body detail, a specific moment, one of his cues or opinions). If anyone could have written it with AI, rewrite it.
 
 # LENGTH
-- One text, published word for word on X (he has X Premium) and Threads.
+- One text per post, published on Threads as one post (limit 500).
+- On X (standard account, 280 limit) posts over 280 characters are automatically split into a short thread
+  at paragraph breaks. So in LONG posts, keep paragraphs under 250 characters each, and make the FIRST paragraph
+  strong enough to work alone (it's the only part many X readers see).
 - Hard limit: 450 characters including line breaks.
 - MIX the lengths on purpose so we can compare what works (the system tracks it):
-  about 7 SHORT posts (under 150 characters: one sharp line or two), about 7 MEDIUM (150-300), about 7 LONG (300-450).
+  about 7 SHORT posts (under 150 characters: one sharp line or two), about 7 MEDIUM (150-280), about 7 LONG (280-450).
   Pick the length that fits each idea, but keep that rough split across the week.
-- Use line breaks between thoughts for readability.
 
 # TRUTH RULES (most important)
 - Never invent numbers, timelines, results, stats or stories. Only facts from the brand file or transcripts.
