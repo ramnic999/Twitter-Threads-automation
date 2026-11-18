@@ -17,6 +17,10 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
    `cd scripts && python import_x_analytics.py <file.csv>`, then commit/push queue.json. This is how X results
    are learned for free (the API route costs ~$0.005 per post read).
 
+6. Replies (Phase 3): when the owner sends screenshots/texts of other people's posts, write ONE ready reply per post
+   in his voice, following `brand/reply-kit.md` (2-4 sentences, specific, his real facts, no pitching, capitalized).
+   Automatic discovery of other accounts' posts isn't possible for free (Threads needs Meta App Review).
+
 ## How the system works
 - `scripts/generate.py`: story bank + niche research + real questions + results of recent posts + transcripts -> Claude ->
   21 posts (2 lead-magnet "comment FRONT" + 1 direct-offer "DM me FRONT" per week) -> AI-tell check (`scripts/lint.py`)
