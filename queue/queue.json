@@ -360,7 +360,7 @@
     },
     {
       "id": "2026-11-16-07",
-      "status": "approved",
+      "status": "posted",
       "text": "Don't train front lever every day.\n\nYour strength builds while you recover. I rest properly now and still progress every month.",
       "idea": "Conviction: don't train front lever every day.",
       "format": "conviction",
@@ -376,12 +376,13 @@
       "source_quote": "Don't train front lever every day. / Progressing every month, careful, warming up.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-18 12:08 EST",
+      "x_url": "https://x.com/i/web/status/2123100879226339805",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df5AXiAGguD",
+      "threads_id": "17980407293944201",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-18T17:08:00.213060+00:00"
     },
     {
       "id": "2026-11-16-08",
