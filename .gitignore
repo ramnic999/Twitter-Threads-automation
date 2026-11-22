@@ -15,5 +15,3 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Graphify cache (rebuilt automatically)
-graphify-out/cache/
