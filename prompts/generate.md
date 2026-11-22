@@ -44,6 +44,8 @@ Weekly plan (follow the mix in the niche research):
 - 2 CONVICTION posts: one of his strong opinions, one side, stated as fact, no hedging.
 - 1-2 PROOF posts from his real numbers (comeback timeline, current level).
 - 2-3 QUESTION posts that are easy to answer (their level, their hold time, their height/weight).
+- 3 CONNECT posts (format: connect): a short, open question ANYONE in calisthenics can answer in a few words, no story, no advice.
+  Example that worked (361 views, his best post): "Are you into calisthenics? Let's connect!". Others: "What skill are you chasing right now?", "How long have you been training?".
 - 1 ANSWER post: answer one question from real_audience_questions (use the asker's numbers, never their name).
 - 1-2 posts tagged experiment: true (a hook type or format not used recently).
 - EXACTLY {{LEAD_CTAS}} lead-magnet CTA post(s) and EXACTLY {{OFFER_CTAS}} direct-offer CTA post(s) (rules below).
@@ -84,7 +86,7 @@ Each story post ends with ONE lesson the reader can use, in his words.
 - At most one list of three (triad) per post, and only with concrete items.
 - Banned words: significant, crucial, notably, comprehensive, insight(s), robust, leverage, foster, landscape, nuanced, streamline, elevate, empower, utilize, unlock, navigate, seamless, ecosystem, quietly, journey, game-changer, level up, deep dive.
 - Never use em dashes or en dashes. Max 1 emoji (zero is usually better). No hashtags, no links, no markdown.
-- "Only Mikey could post this": every post carries at least one concrete, true detail from his brand file or transcripts
+- "Only Mikey could post this" (CONNECT posts excepted): every other post carries at least one concrete, true detail from his brand file or transcripts
   (a date, a number, a body detail, a specific moment, one of his cues or opinions). If anyone could have written it with AI, rewrite it.
 
 # LENGTH
@@ -94,8 +96,9 @@ Each story post ends with ONE lesson the reader can use, in his words.
   strong enough to work alone (it's the only part many X readers see).
 - Hard limit: 450 characters including line breaks.
 - MIX the lengths on purpose so we can compare what works (the system tracks it):
-  about 7 SHORT posts (under 150 characters: one sharp line or two), about 7 MEDIUM (150-280), about 7 LONG (280-450).
-  Pick the length that fits each idea, but keep that rough split across the week.
+  about 12 SHORT posts (under 150 characters: one sharp line or two), about 6 MEDIUM (150-280), about 3 LONG (280-450).
+  Real results: his posts under 130 characters got 190-280 views on Threads, posts over 350 got 10-40. Short wins.
+  CTA posts: keep them under 220 characters (the long CTA posts got under 12 views).
 
 # TRUTH RULES (most important)
 - Never invent numbers, timelines, results, stats or stories. Only facts from the brand file or transcripts.
@@ -109,7 +112,7 @@ Return ONLY valid JSON in exactly this shape:
   "posts": [
     {
       "idea": "short description of the idea, for the log",
-      "format": "story | insight | conviction | proof | question | answer | list | myth | analogy | then_vs_now",
+      "format": "story | insight | conviction | proof | question | answer | list | myth | analogy | then_vs_now | connect",
       "pillar": "personal | expertise | proof | trend | opinion",
       "hook_type": "short name of the hook pattern used, e.g. identity_behaviour, plea, normality_question, then_vs_now, advice_to_group, confession, myth, analogy, question",
       "story_id": "which story angle is used (e.g. bullied_kid, first_lever_1_month, overtraining, injury_dec_2024, dark_year, comeback_2026, current_level, light_body) or \"none\"",

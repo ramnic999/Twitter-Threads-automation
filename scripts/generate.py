@@ -27,7 +27,7 @@ from common import (
 )
 from lint import lint, most_similar, similarity
 
-FORMATS = ["story", "insight", "conviction", "proof", "question", "answer", "list", "myth", "analogy", "then_vs_now"]
+FORMATS = ["story", "insight", "conviction", "proof", "question", "answer", "list", "myth", "analogy", "then_vs_now", "connect"]
 POST_SCHEMA = {
     "type": "object",
     "properties": {
