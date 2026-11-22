@@ -20,13 +20,13 @@
       "error": null,
       "threads_id": "18084220355379657",
       "metrics": {
-        "views": 89,
+        "views": 90,
         "likes": 2,
         "replies": 0,
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-17 16:47 UTC",
+      "metrics_at": "2026-11-21 14:56 UTC",
       "x_metrics": {
         "views": 18,
         "likes": 0,
@@ -61,7 +61,7 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-17 16:47 UTC",
+      "metrics_at": "2026-11-21 14:56 UTC",
       "x_metrics": {
         "views": 16,
         "likes": 0,
@@ -90,13 +90,13 @@
       "length": "medium",
       "threads_id": "18181610350384415",
       "metrics": {
-        "views": 106,
+        "views": 107,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-17 16:47 UTC",
+      "metrics_at": "2026-11-21 14:56 UTC",
       "x_metrics": {
         "views": 18,
         "likes": 0,
@@ -128,7 +128,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dfzk7O1m85-",
       "threads_id": "18148691398570451",
       "metrics": {
-        "views": 108,
+        "views": 110,
         "likes": 2,
         "replies": 0,
         "reposts": 0,
@@ -136,7 +136,15 @@
       },
       "error": null,
       "length": "long",
-      "metrics_at": "2026-11-17 16:47 UTC"
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-50",
@@ -168,7 +176,15 @@
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-11-17 16:47 UTC"
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-02",
@@ -193,14 +209,22 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Df0LUOXlG4S",
       "threads_id": "18507743245096443",
       "metrics": {
-        "views": 35,
+        "views": 37,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-11-17 16:47 UTC"
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-03",
@@ -225,7 +249,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Df2HJiMnAYb",
       "threads_id": "18089475353707721",
       "metrics": {
-        "views": 45,
+        "views": 57,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -233,7 +257,15 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T14:09:33.325833+00:00",
-      "metrics_at": "2026-11-17 16:47 UTC"
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-04",
@@ -257,9 +289,24 @@
       "x_url": "https://x.com/i/web/status/2122738437379813533",
       "threads_url": "https://www.threads.com/@mikeycalis/post/Df2bjGRkQtW",
       "threads_id": "17944745295391784",
-      "metrics": null,
+      "metrics": {
+        "views": 194,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-11-17T17:07:49.623408+00:00"
+      "posted_utc": "2026-11-17T17:07:49.623408+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-05",
@@ -283,13 +330,28 @@
       "x_url": "https://x.com/i/web/status/2122783730284765660",
       "threads_url": "https://www.threads.com/@mikeycalis/post/Df2wJUKEkeI",
       "threads_id": "18076449782487592",
-      "metrics": null,
+      "metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-11-17T20:07:48.554298+00:00"
+      "posted_utc": "2026-11-17T20:07:48.554298+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-06",
-      "status": "approved",
+      "status": "posted",
       "text": "Hear me out on this one, especially if you're injured right now.\n\nAfter my back injury I did physio for months and nothing helped, so I gave up and started drinking and partying.\n\nWhen I finally wanted to come back, I went to one more party and broke my head. In total I was out for over a year.\n\nIf you're injured, don't drop everything like I did. The comeback starts the day you decide, so don't wait one more party.",
       "idea": "The dark year told raw: physio didn't help, gave up, drinking, partying, broke his head at one more party. Text version of his top plea hook.",
       "format": "story",
@@ -305,16 +367,32 @@
       "source_quote": "First months: physio exercises, nothing helped. He gave up for a few months. Started drinking and partying. When he wanted to come back, he went to one more party and broke his head. Overall he was injured / out for over a year.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-18 09:09 EST",
+      "x_url": "https://x.com/i/web/status/2123055945118781444",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df4r73SkQ-R",
+      "threads_id": "18132081317492939",
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-18T14:09:29.911437+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-07",
-      "status": "approved",
+      "status": "posted",
       "text": "Don't train front lever every day.\n\nYour strength builds while you recover. I rest properly now and still progress every month.",
       "idea": "Conviction: don't train front lever every day.",
       "format": "conviction",
@@ -330,16 +408,32 @@
       "source_quote": "Don't train front lever every day. / Progressing every month, careful, warming up.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-18 12:08 EST",
+      "x_url": "https://x.com/i/web/status/2123100879226339805",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df5AXiAGguD",
+      "threads_id": "17980407293944201",
+      "metrics": {
+        "views": 277,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-18T17:08:00.213060+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-08",
-      "status": "approved",
+      "status": "posted",
       "text": "My front lever went backwards right after I got it.\n\nI got my full front lever after about 1 month of training the skill. Then I regressed for a while, and that's completely normal.\n\nAbout 6 months in, I posted a 6-second hold for people who didn't even know I trained.\n\nIf you lost a few seconds on your hold this month, keep training the same progression. A dip like that is part of it.",
       "idea": "Got full front lever after 1 month of skill training, then regressed. Regression is normal. First posted a 6-second hold 6 months in.",
       "format": "story",
@@ -355,16 +449,32 @@
       "source_quote": "Unlocked his FULL front lever after about 1 month of training the skill. Later regressed for a while (normal). After about 6 months he first shared a front lever (6-second hold) on his Instagram story, to people who didn't even know he trained.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-18 15:07 EST",
+      "x_url": "https://x.com/i/web/status/2123145980912570382",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df5U4SSj09x",
+      "threads_id": "18101295737430311",
+      "metrics": {
+        "views": 32,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-18T20:07:18.242609+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-09",
-      "status": "approved",
+      "status": "posted",
       "text": "Stop copying your favorite athlete's program.\n\nTheir body, level and bottleneck are different from yours.\n\nWhen I came back in 2026 I figured it out on my own with the right knowledge, without copying anyone, and got everything back in about 4 months.",
       "idea": "Conviction: stop copying other athletes' programs. He learned his comeback on his own.",
       "format": "conviction",
@@ -380,16 +490,32 @@
       "source_quote": "Stop copying other athletes' programs. Your body, level and bottleneck are different. / He learned the comeback on his own, with the right knowledge, not by copying others.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-19 09:09 EST",
+      "x_url": "https://x.com/i/web/status/2123418291423121530",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df7QtdXleZC",
+      "threads_id": "18108794519573096",
+      "metrics": {
+        "views": 31,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-19T14:09:20.158993+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC",
+      "x_metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-10",
-      "status": "approved",
+      "status": "posted",
       "text": "At 15 my training had zero skills in it.\n\nIt was only pull-ups, dips and push-ups, plus building a bit of physique. Skills came the year after.\n\nIf you're new, give those basic months your full attention. Every skill I have now sits on top of them.",
       "idea": "Starting at 15 with only basic strength work, skills came the year after. Lesson: respect the basic months.",
       "format": "story",
@@ -405,16 +531,24 @@
       "source_quote": "2023, age 15: started calisthenics. First months only basic strength: pull-ups, dips, push-ups, building some physique. 2024: started learning skills.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-19 12:07 EST",
+      "x_url": "https://x.com/i/web/status/2123463181846859845",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df7lH5WmgrF",
+      "threads_id": "17878019538650751",
+      "metrics": {
+        "views": 73,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-19T17:07:40.380419+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC"
     },
     {
       "id": "2026-11-16-11",
-      "status": "approved",
+      "status": "posted",
       "text": "Banded front lever getting better but your strict one isn't moving?\n\nIf you change the band, where it sits or your technique, you have no way to measure progress. Keep all three identical every session.\n\nFollow me + comment FRONT and I'll send you my free 80-second video on the 3 mistakes keeping you stuck on front lever.",
       "idea": "Lead magnet: banded front lever improving but strict isn't. Cause: changing band, placement or technique so progress can't be measured.",
       "format": "insight",
@@ -430,16 +564,24 @@
       "source_quote": "Bands: same band, same placement, same technique, or you can't measure progress.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-19 15:07 EST",
+      "x_url": "https://x.com/i/web/status/2123508548906950737",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df75wWPj7Fi",
+      "threads_id": "18118079939122837",
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-19T20:07:59.381611+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC"
     },
     {
       "id": "2026-11-16-12",
-      "status": "approved",
+      "status": "posted",
       "text": "You're probably over-retracting your shoulders in front lever holds.\n\nIn a normal hold you don't need to actively pull your shoulder blades back. Let them sit in a natural position.\n\nRetraction is for front lever pull-ups and touches. That's where I use it.",
       "idea": "Scapula: no active retraction in a normal front lever hold, shoulders natural. Retraction is for pull-ups and touches.",
       "format": "insight",
@@ -455,16 +597,24 @@
       "source_quote": "In a normal front lever hold you don't need to actively retract the scapula. The shoulders should sit in a natural position. Retraction is for front lever pull-ups and touches.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-20 12:08 EST",
+      "x_url": "https://x.com/i/web/status/2123825682950029457",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df-J-HlGorU",
+      "threads_id": "18036930572889679",
+      "metrics": {
+        "views": 70,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-20T17:08:08.646221+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC"
     },
     {
       "id": "2026-11-16-13",
-      "status": "approved",
+      "status": "posted",
       "text": "You've watched every front lever tutorial and you're still at tuck.\n\nWatching someone explain the skill won't make you stronger. Find your weakness, pick the right progression for it and train it consistently.\n\nI built my comeback without online tutorials, and I'd tell you to do the same.",
       "idea": "Tutorial addiction: watching explanations doesn't build strength. Find weakness, right progression, consistency.",
       "format": "insight",
@@ -480,16 +630,24 @@
       "source_quote": "Watching someone explain the skill won't make you stronger. Find your weakness, pick the right progression, train it consistently. / Don't build your training from online tutorials.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
-      "metrics": null,
-      "error": null
+      "posted_at": "2026-11-20 16:04 EST",
+      "x_url": "https://x.com/i/web/status/2123885043827274073",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df-k9yNEr2o",
+      "threads_id": "18211626661373555",
+      "metrics": {
+        "views": 45,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "posted_utc": "2026-11-20T21:04:02.457969+00:00",
+      "metrics_at": "2026-11-21 14:56 UTC"
     },
     {
       "id": "2026-11-16-14",
-      "status": "approved",
+      "status": "posted",
       "text": "Stuck at a 5-second straddle with 22 kg weighted pull-ups?\n\nSomeone sent me this: 5'5, 50 kg, 3 reps with 22 kg added, and they want full front lever.\n\nStraddle strength doesn't automatically mean you're ready for full. Sometimes the gap between progressions is just too big.\n\nTrain the exercises in between instead of throwing yourself at full every session.",
       "idea": "Answer to the 5'5, 50kg, 22kg weighted pull-up athlete stuck at a 5-second straddle: straddle strength isn't readiness for full, train in-between exercises.",
       "format": "answer",
@@ -505,12 +663,13 @@
       "source_quote": "I am 5'5 and 50kg I can do 22kg added pullups for 3 repetitions I am stuck at straddle FL for 5 seconds whats the best I can do to get full / (brand) Straddle strength doesn't automatically mean you're ready for full. Sometimes the gap between progressions is too big: train exercises in between.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-21 15:05 EST",
+      "x_url": "https://x.com/i/web/status/2124232647044108684",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgBDCWHlLeC",
+      "threads_id": "17977766004159640",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-21T20:05:15.829127+00:00"
     },
     {
       "id": "2026-11-16-15",
