@@ -673,7 +673,7 @@
     },
     {
       "id": "2026-11-16-15",
-      "status": "approved",
+      "status": "posted",
       "text": "Your plan stopped working and you're about to throw it all away.\n\nChange the one thing that's wrong instead. Maybe it's the progression, how often you train it, or your recovery.\n\nA whole new program just resets you, and the problem usually comes with you.",
       "idea": "When a plan stops working, change the one wrong variable instead of scrapping the whole plan.",
       "format": "insight",
@@ -689,12 +689,13 @@
       "source_quote": "If your plan isn't working, change what's wrong, don't throw the whole plan away.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-22 09:07 EST",
+      "x_url": "https://x.com/i/web/status/2124505008129593347",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgC-5FTG7mG",
+      "threads_id": "17899273743414794",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-22T14:07:32.007388+00:00"
     },
     {
       "id": "2026-11-16-22",
