@@ -29,11 +29,12 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
 - `scripts/generate.py`: story bank + niche research + real questions + results of recent posts + transcripts -> Claude ->
   21 posts (2 lead-magnet "comment FRONT" + 1 direct-offer "DM me FRONT" per week) -> AI-tell check (`scripts/lint.py`)
   with one rewrite pass -> duplicate guard (last 60 posts) + 10-day story cooldown -> `queue/queue.json`.
-- `scripts/metrics.py` (daily): Threads Insights per post -> `metrics` (free). X results: read once per post via the API 2 days after posting
+- `scripts/metrics.py` (daily): Threads Insights per post -> `metrics` (free). Also adds the owner's hand-written Threads posts
+  to the queue as `manual-<id>` (status posted) so the generator learns from them. X results: read once per post via the API 2 days after posting
   (~$0.005 each), capped at 180 reads/month (~$0.90; owner's limit is $1/month). The generator learns top 5 / bottom 5 SEPARATELY per platform.
 - Same text on X and Threads, max 450 chars. Owner has NO X Premium: posts over 280 chars go to X as a short
   thread (split at paragraph breaks in `scripts/post.py`); Threads gets one post. Research = Threads/IG/Reddit only (owner: X niche too small).
-- Owner wants everything FREE (no paid APIs beyond what exists). No automatic replies under posts.
+- Owner wants everything FREE (no paid APIs beyond what exists). No automatic replies under posts. On X, "comment FRONT" is swapped to "DM me FRONT" at posting time (X punishes comment-keyword bait).
 - `brand/brand.md` is the confirmed story bank (owner said nothing is off-limits). `brand/questions.md` = real audience questions.
 - `scripts/post.py`: posts the next "approved" post at the times in `config/settings.json` (US Eastern): 5 a day on Threads, X only at `x_times` (3 a day). Reels (`drive_id`) go to both as video. A Claude scheduled task triggers post.yml at each slot.
 - `auto_approve` is on (owner's choice): generated posts are "approved" straight away and published without review,

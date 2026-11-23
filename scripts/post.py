@@ -241,7 +241,9 @@ def main():
     drive_id = post.get("drive_id")  # reels: always go to X too
     if "x" in platforms and (x_slot or drive_id) and not post.get("x_url"):
         try:
-            post["x_url"] = post_to_x(text, download_video(drive_id) if drive_id else None)
+            # X cracked down on "comment KEYWORD" bait, so on X the free-video CTA asks for a DM.
+            x_text = re.sub(r"(?i)\bcomment FRONT\b", "DM me FRONT", text)
+            post["x_url"] = post_to_x(x_text, download_video(drive_id) if drive_id else None)
             print(f"X: {post['x_url']}")
         except KeyError as e:
             errors.append(f"X: missing GitHub secret {e}")

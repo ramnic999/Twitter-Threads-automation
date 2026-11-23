@@ -96,16 +96,28 @@ def main():
     if load_settings().get("read_x_metrics", True) and os.getenv("X_API_KEY"):
         read_x(queue)
         save_queue(queue)
+    # Older posts were saved without their Threads id: find it by link or text.
+    by_link, by_text = {}, {}
+    mine = my_recent_threads()
+    for t in mine:
+        by_link[t.get("permalink", "").rstrip("/")] = t["id"]
+        by_text[(t.get("text") or "").strip()[:120]] = t["id"]
+    # Posts the owner wrote by hand on Threads: add them so the generator learns from them too.
+    known = {p.get("threads_id") for p in queue["posts"]} | {
+        by_link.get((p.get("threads_url") or "").rstrip("/")) for p in queue["posts"]} | {
+        by_text.get(post_text(p).strip()[:120]) for p in queue["posts"]}
+    for t in mine:
+        if t["id"] not in known and (t.get("text") or "").strip():
+            queue["posts"].append({
+                "id": f"manual-{t['id']}", "status": "posted", "text": t["text"], "format": "manual",
+                "source": "manual", "cta": "none", "story_id": "none", "created_at": t.get("timestamp", "")[:10],
+                "posted_at": t.get("timestamp"), "x_url": None, "threads_url": t.get("permalink"),
+                "threads_id": t["id"], "metrics": None, "error": None, "warnings": []})
+            print(f"Added hand-written post manual-{t['id']}")
     posted = [p for p in queue["posts"] if p.get("status") == "posted" and p.get("threads_url")]
     if not posted:
         print("No published posts yet.")
         return
-    # Older posts were saved without their Threads id: find it by link or text.
-    by_link, by_text = {}, {}
-    if any(not p.get("threads_id") for p in posted):
-        for t in my_recent_threads():
-            by_link[t.get("permalink", "").rstrip("/")] = t["id"]
-            by_text[(t.get("text") or "").strip()[:120]] = t["id"]
 
     updated, failed = 0, 0
     for p in posted:
