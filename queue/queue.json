@@ -26,7 +26,7 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:29 UTC",
       "x_metrics": {
         "views": 18,
         "likes": 0,
@@ -61,7 +61,7 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:29 UTC",
       "x_metrics": {
         "views": 16,
         "likes": 0,
@@ -96,7 +96,7 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:29 UTC",
       "x_metrics": {
         "views": 18,
         "likes": 0,
@@ -136,7 +136,7 @@
       },
       "error": null,
       "length": "long",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:29 UTC",
       "x_metrics": {
         "views": 12,
         "likes": 0,
@@ -176,7 +176,7 @@
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:29 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -216,7 +216,7 @@
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:29 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -257,7 +257,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T14:09:33.325833+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 6,
         "likes": 0,
@@ -298,7 +298,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T17:07:49.623408+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -339,7 +339,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T20:07:48.554298+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 10,
         "likes": 0,
@@ -380,7 +380,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-18T14:09:29.911437+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 12,
         "likes": 0,
@@ -421,7 +421,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-18T17:08:00.213060+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -462,7 +462,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-18T20:07:18.242609+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 11,
         "likes": 0,
@@ -503,7 +503,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-19T14:09:20.158993+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 8,
         "likes": 0,
@@ -544,7 +544,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-19T17:07:40.380419+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 11,
         "likes": 0,
@@ -585,7 +585,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-19T20:07:59.381611+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC",
+      "metrics_at": "2026-11-23 11:30 UTC",
       "x_metrics": {
         "views": 15,
         "likes": 0,
@@ -618,7 +618,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Df-J-HlGorU",
       "threads_id": "18036930572889679",
       "metrics": {
-        "views": 76,
+        "views": 77,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -626,7 +626,15 @@
       },
       "error": null,
       "posted_utc": "2026-11-20T17:08:08.646221+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC"
+      "metrics_at": "2026-11-23 11:30 UTC",
+      "x_metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-13",
@@ -651,7 +659,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Df-k9yNEr2o",
       "threads_id": "18211626661373555",
       "metrics": {
-        "views": 55,
+        "views": 57,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -659,7 +667,15 @@
       },
       "error": null,
       "posted_utc": "2026-11-20T21:04:02.457969+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC"
+      "metrics_at": "2026-11-23 11:30 UTC",
+      "x_metrics": {
+        "views": 9,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-11-16-14",
@@ -684,7 +700,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/DgBDCWHlLeC",
       "threads_id": "17977766004159640",
       "metrics": {
-        "views": 59,
+        "views": 62,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -692,7 +708,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-21T20:05:15.829127+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC"
+      "metrics_at": "2026-11-23 11:30 UTC"
     },
     {
       "id": "2026-11-16-15",
@@ -717,7 +733,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/DgC-5FTG7mG",
       "threads_id": "17899273743414794",
       "metrics": {
-        "views": 22,
+        "views": 77,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -725,7 +741,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-22T14:07:32.007388+00:00",
-      "metrics_at": "2026-11-22 14:54 UTC"
+      "metrics_at": "2026-11-23 11:30 UTC"
     },
     {
       "id": "2026-11-16-22",
@@ -749,9 +765,16 @@
       "x_url": "https://x.com/i/web/status/2124598745501196577",
       "threads_url": "https://www.threads.com/@mikeycalis/post/DgDphQTI59J",
       "threads_id": "18139957108638925",
-      "metrics": null,
+      "metrics": {
+        "views": 50,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-11-22T20:20:02.083196+00:00"
+      "posted_utc": "2026-11-22T20:20:02.083196+00:00",
+      "metrics_at": "2026-11-23 11:30 UTC"
     },
     {
       "id": "2026-11-16-16",
@@ -1818,6 +1841,150 @@
       "threads_id": null,
       "metrics": null,
       "error": null
+    },
+    {
+      "id": "manual-18121929892994393",
+      "status": "posted",
+      "text": "Are you into calisthenics?\n\nLet’s connect!",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-11-21",
+      "posted_at": "2026-11-21T22:14:49+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgBR4jrDldy",
+      "threads_id": "18121929892994393",
+      "metrics": {
+        "views": 619,
+        "likes": 11,
+        "replies": 19,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-11-23 11:30 UTC"
+    },
+    {
+      "id": "manual-18153831247543602",
+      "status": "posted",
+      "text": "Feeling destroyed after training is a bad sign!! \n\nExplaining more in the video 👇🏻",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-11-18",
+      "posted_at": "2026-11-18T22:22:18+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Df5kT0zjnvh",
+      "threads_id": "18153831247543602",
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-11-23 11:30 UTC"
+    },
+    {
+      "id": "manual-17878248264585852",
+      "status": "posted",
+      "text": "Why straddle front lever is EASY and FULL is really hard⁉️\n\nExplanation 👇🏻",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-11-16",
+      "posted_at": "2026-11-16T15:40:33+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DfzstguDBW_",
+      "threads_id": "17878248264585852",
+      "metrics": {
+        "views": 20,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-11-23 11:30 UTC"
+    },
+    {
+      "id": "manual-17971533545964422",
+      "status": "posted",
+      "text": "I lost a year because of lower back Injury. \n\nThen I got my old calisthenics level back in 4 months. \n\nWant to know how I did it? \n\nComment the word “INJURY” and I’ll send you my 80s free video with 3 common mistakes people are making which are stopping ppl from progressing 🫡",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-11-10",
+      "posted_at": "2026-11-10T15:50:03+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DfkRG2SDF9c",
+      "threads_id": "17971533545964422",
+      "metrics": {
+        "views": 50,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-11-23 11:30 UTC"
+    },
+    {
+      "id": "manual-18134839540741780",
+      "status": "posted",
+      "text": "You think it’s possible to get front lever back in 4 months after one year of injury?",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-11-10",
+      "posted_at": "2026-11-10T09:14:59+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dfjj5O9DbPP",
+      "threads_id": "18134839540741780",
+      "metrics": {
+        "views": 340,
+        "likes": 2,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-11-23 11:30 UTC"
+    },
+    {
+      "id": "manual-17911193580577426",
+      "status": "posted",
+      "text": "Anyone here training calisthenics?",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-11-06",
+      "posted_at": "2026-11-06T14:37:11+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DfZ1loDl_6I",
+      "threads_id": "17911193580577426",
+      "metrics": {
+        "views": 102,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-11-23 11:30 UTC"
     }
   ]
 }
