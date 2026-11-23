@@ -248,7 +248,7 @@ def main():
     # 3. Story cooldown: the same story angle at most once per 10 days
     today_d = now_in(settings["generator"]["timezone"]).date()
     recent_stories = {p.get("story_id") for p in history
-                      if p.get("story_id") not in (None, "none")
+                      if p.get("story_id") not in (None, "none") and p.get("format") == "story"
                       and p.get("created_at", "") >= str(today_d - timedelta(days=STORY_COOLDOWN_DAYS))}
 
     today = str(today_d)
@@ -261,9 +261,11 @@ def main():
         if lint_result["verdict"] == "rewrite":
             warnings.append("still sounds like AI: " + "; ".join(lint_result["issues"]))
         sid = p["story_id"]
-        if sid != "none" and (sid in recent_stories or sid in seen_stories):
+        # Only full story posts use up a story angle; a short post citing one fact doesn't.
+        if p["format"] == "story" and sid != "none" and (sid in recent_stories or sid in seen_stories):
             warnings.append(f"story '{sid}' used in the last {STORY_COOLDOWN_DAYS} days")
-        seen_stories.add(sid)
+        if p["format"] == "story":
+            seen_stories.add(sid)
         hard_problem = any(k in " ".join(warnings) for k in ("chars", "empty", "dash", "hashtag", "sounds like AI", "story '"))
         status = "approved" if settings.get("auto_approve") and not hard_problem else "pending"
         while f"{today}-{next_n:02d}" in used_ids:
