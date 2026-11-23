@@ -1039,7 +1039,7 @@
     },
     {
       "id": "2026-11-23-04",
-      "status": "approved",
+      "status": "posted",
       "text": "Nobody knew I trained until I shared my front lever.\n\nIt was a 6-second hold. You don't need anyone watching while you build a skill. Let them find out when it's real.",
       "idea": "First time he shared his front lever, nobody knew he trained; lesson: build before you show",
       "format": "story",
@@ -1056,12 +1056,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-23 15:55 EST",
+      "x_url": "https://x.com/i/web/status/2124970084540338387",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgGSYkxj1Ve",
+      "threads_id": "18121624075785920",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-23T20:55:35.551113+00:00"
     },
     {
       "id": "2026-11-23-05",
