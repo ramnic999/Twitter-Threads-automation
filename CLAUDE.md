@@ -11,7 +11,8 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
    Fix obvious mishearings (e.g. "tug" -> "tuck"). Hosts needed are already allowed in the environment.
 3. Save each transcript to `inputs/transcripts/<YYYY-MM-DD>-<reel name>.txt`, record the Drive file id in
    `inputs/processed_drive_files.json`, commit and push.
-4. Post the reels themselves: for each reel write a short caption in his voice (hook line, under 200 chars, no CTA) and run
+4. Post the reels themselves: for each reel write ONE line in his voice: a hook that says why to watch the video
+   (e.g. "Why straddle front lever is easy and full is really hard 👇"), under 120 chars, no CTA. Then run
    `cd scripts && python add_reel.py <FILE_ID> <local.mp4> "<caption>" "<Calisthenics|Mindset|Health|Front Lever>"`.
    It queues one reel per day; post.py posts it as a video to Threads AND X (reels always go to X). Max 140 s (no X Premium).
    The Drive file must stay shared by link until it's posted. Commit and push queue.json.

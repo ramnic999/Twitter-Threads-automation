@@ -23,6 +23,7 @@ def main():
     assert seconds <= X_MAX_SECONDS, f"{seconds:.0f}s is over X's {X_MAX_SECONDS}s limit"
     assert mb <= 500, f"{mb:.0f} MB is too big for X (512 MB)"
     caption = capitalize(caption)
+    assert "\n" not in caption and len(caption) <= 120, "Caption must be one hook line, max 120 chars"
     assert not text_problems(caption), text_problems(caption)
 
     queue = load_queue()
