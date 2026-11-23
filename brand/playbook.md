@@ -74,5 +74,22 @@ They have watched every tutorial already. Generic tips bore them.
 ## X and Threads
 - The same text goes to both. Length follows the idea, not the platform.
 
+## How the X algorithm scores posts (guide from owner, Nov 2026, based on X's published code)
+- Posts are scored on predicted actions. Biggest: someone copying the post link (20), reply from a mutual (5 + 15 boost),
+  replies (5), quotes (5), sharing by DM (5), follows from the post (4). A like is only 0.7, a repost 1.
+- Time spent reading counts more since Oct 2026: posts people read to the end get shown more.
+- Negative signals are brutal: report -234, mute -59, "not interested" -53, block -31. Never ragebait or negativity.
+- Posts older than 48 hours leave For You. Back-to-back posts are discounted: space posts 2-3 hours apart (we do 3h).
+- Small accounts get a New-Author Boost. Mutual follows matter most for replies; follow-for-follow doesn't count.
+- X cracked down on engagement bait in 2026: "Agree?", "Like if...", "Comment YES".
+- Mix: about 80% reach posts (one-liners, takes, proof) and 20% revenue posts (offers).
+- Tier list (@ryangrowth): S = original thoughts, free value, strong opinions, results/proof, video, copywriting, quality over quantity.
+  D (kills reach) = 100% AI-written posts, 20 posts back to back, reply-guy spam, "copy the link" bait, ragebait, buying followers.
+- Example of what NOT to be: an account with 37k posts and 1k followers. Volume without quality doesn't grow.
+- Profile turns views into follows: face close-up, bio "I help [who] get [result] without [pain]" + one proof line + one CTA,
+  pinned post = best-performing post that also says what you do.
+- Replies: 3-5 bigger accounts in the niche, first 15-30 minutes of their post, add a cue/number/counterpoint, never "Great post".
+
 ## Learnings from our own posts
-<!-- Add what worked / didn't for YOUR account here as you see analytics. -->
+- Nov 2026: posts under 130 chars got 190-280 Threads views, over 350 chars got 10-40. Long CTA posts got 9-11.
+- Owner's hand-written "Are you into calisthenics? Let's connect!" got 361 views and 4 replies, the only post with replies.

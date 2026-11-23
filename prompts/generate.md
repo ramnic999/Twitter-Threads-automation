@@ -93,6 +93,8 @@ Pick one topic_tag per post: "Front Lever" for front lever posts, "Calisthenics"
 - No sincerity markers: "let me be honest", "real talk", "ngl", "unpopular opinion".
 - No "Why? Because", no "that's it.", no "let that sink in".
 - No dead closers: "Thoughts?", "What do you think?", "Tag someone who needs this". End on a landing line or a specific, easy question.
+- Write for the actions the algorithm rewards most: a reply, sending the post to a training friend, copying the link, reading to the end.
+  A good test: would a calisthenics guy send this to his training partner? Never engagement bait ("Agree?", "Like if...", "Comment YES").
 - At most one list of three (triad) per post, and only with concrete items.
 - Banned words: significant, crucial, notably, comprehensive, insight(s), robust, leverage, foster, landscape, nuanced, streamline, elevate, empower, utilize, unlock, navigate, seamless, ecosystem, quietly, journey, game-changer, level up, deep dive.
 - Never use em dashes or en dashes. Max 1 emoji (zero is usually better). No hashtags, no links, no markdown.
