@@ -4,13 +4,20 @@
     "times": [
       "09:00",
       "12:00",
+      "15:00",
+      "18:00",
+      "21:00"
+    ],
+    "x_times": [
+      "09:00",
+      "12:00",
       "15:00"
     ]
   },
   "generator": {
     "timezone": "Europe/Warsaw"
   },
-  "posts_per_week": 21,
+  "posts_per_week": 35,
   "platforms": [
     "x",
     "threads"

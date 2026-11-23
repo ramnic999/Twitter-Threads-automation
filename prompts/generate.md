@@ -37,14 +37,14 @@ These went out recently. Don't repeat their idea, angle or hook. Respect the sto
 # TASK
 Write exactly {{NUM_POSTS}} posts for the coming week. Every post is a genuinely different idea.
 
-Weekly plan (follow the mix in the niche research):
+Weekly plan (follow the mix in the niche research). The counts below are for 21 posts: scale every count to {{NUM_POSTS}} posts (CTA counts are given exactly):
 - At least half the posts are BROAD calisthenics (pull-ups, the first pull-up, comparison, injury and recovery, discipline, body types). The rest are front lever / elite pulling.
 - 4-5 STORY posts telling his real story from different angles (see "Story variations" below).
 - 4-5 INSIGHT posts: why something happens and where to look. Hold back exact step-by-step plans.
 - 2 CONVICTION posts: one of his strong opinions, one side, stated as fact, no hedging.
 - 1-2 PROOF posts from his real numbers (comeback timeline, current level).
 - 2-3 QUESTION posts that are easy to answer (their level, their hold time, their height/weight).
-- 3 CONNECT posts (format: connect): a short, open question ANYONE in calisthenics can answer in a few words, no story, no advice.
+- 3 CONNECT posts (format: connect, topic_tag "Content Creators"): a short, open question ANYONE in calisthenics can answer in a few words, no story, no advice.
   Example that worked (361 views, his best post): "Are you into calisthenics? Let's connect!". Others: "What skill are you chasing right now?", "How long have you been training?".
 - 1 ANSWER post: answer one question from real_audience_questions (use the asker's numbers, never their name).
 - 1-2 posts tagged experiment: true (a hook type or format not used recently).
@@ -72,6 +72,16 @@ Each story post ends with ONE lesson the reader can use, in his words.
 - It hits the reader's pain, mistake, belief or identity, in the words they would search ("stuck at advanced tuck", "front lever not progressing").
 - Silently draft 3 hooks per post with different patterns from the niche research, keep the strongest. Never output the drafts.
 
+# SHORT-POST STYLE (from @jeyseboyce, a Threads account getting 200-16,000 likes per post)
+- One or two sentences, one clear value or identity statement the reader nods at: "Bro, having a wife who believes in you when you're starting from zero is a different kind of blessing."
+- Speak to a group directly, sometimes with an opener like "Bro,", "Man to man,", "Fellas,", "Calisthenics guys,". Use openers in at most a third of posts.
+- Questions that ask the reader about THEIR life get the most replies ("Fellas, what's one thing you're looking forward to this week?").
+- Never engagement bait ("anyone who interacts with this post will...").
+
+# TOPIC TAG (Threads)
+Pick one topic_tag per post: "Calisthenics" for skill/training posts, "Fitness" or "Workout" for broad training posts,
+"Mental Health" for injury, dark year, discipline and mindset posts, "Content Creators" for connect posts.
+
 # WRITING RULES (these remove the "AI sound", follow them strictly)
 - Write like Mikey texting a friend: casual, direct, honest.
 - Proper capitalization ALWAYS: every sentence starts with a capital letter, and "I" is always capital ("I'm", "I'd").
@@ -96,7 +106,7 @@ Each story post ends with ONE lesson the reader can use, in his words.
   strong enough to work alone (it's the only part many X readers see).
 - Hard limit: 450 characters including line breaks.
 - MIX the lengths on purpose so we can compare what works (the system tracks it):
-  about 12 SHORT posts (under 150 characters: one sharp line or two), about 6 MEDIUM (150-280), about 3 LONG (280-450).
+  about 60% SHORT posts (under 150 characters: one sharp line or two), about 30% MEDIUM (150-280), about 10% LONG (280-450).
   Real results: his posts under 130 characters got 190-280 views on Threads, posts over 350 got 10-40. Short wins.
   CTA posts: keep them under 220 characters (the long CTA posts got under 12 views).
 
@@ -121,7 +131,8 @@ Return ONLY valid JSON in exactly this shape:
       "text": "the post text",
       "source": "transcript | research | brand",
       "source_file": "transcript filename, or \"brand.md\" / \"niche-research.md\" / \"questions.md\"",
-      "source_quote": "the exact line(s) from the source this post is based on"
+      "source_quote": "the exact line(s) from the source this post is based on",
+      "topic_tag": "Calisthenics | Fitness | Workout | Mental Health | Content Creators"
     }
   ]
 }

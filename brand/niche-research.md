@@ -169,3 +169,14 @@ What the research says works:
 - "Only i could post this": every post carries one concrete, true detail from his life or numbers.
 - Use the literal words people search ("front lever not progressing", "stuck at advanced tuck").
 - Questions must be easy to answer ("where are you starting from?"). A post with 40 replies beats one with 400 likes.
+
+### Update Nov 23 2026: own results + @jeyseboyce (Threads, men's lifestyle, 200-16k likes/post)
+- Own data: posts under 130 chars got 190-280 Threads views; over 350 chars got 10-40; long CTA posts 9-11.
+- Own hand-written "Are you into calisthenics? Let's connect!" = 361 views, 4 replies (best post, only one with replies).
+- @jeyseboyce: almost every post is 1-2 sentences, a value/identity statement for one group ("Bro, having a wife who...").
+- Openers "Bro," / "Man to man," / "Fellas," speak to one group directly.
+- Questions about the reader's life get the most replies (6-19); "Fellas, let's connect. Drop your @ and tell us what you're working toward" = 56 replies.
+- Different topic tag per post (Marriage Threads, Mental Health, Content Creators, Spiritual), not one fixed tag.
+- CTA goes in a 2/2 self-reply under a post that's already doing well (16.2k likes post -> free ebook in the reply), not in a standalone post.
+- Posts many times a day.
+- Mentor (Nov 20): documentation content works: show the day's workout, show progress over the years. Owner posts his daily session himself.

@@ -179,7 +179,9 @@ def main():
     platforms = settings["platforms"]
     # A platform that already has a link is skipped, so a retried post
     # never shows up twice on the same platform.
-    if "x" in platforms and not post.get("x_url"):
+    # X posts only at x_times (X costs money per post); Threads posts at every slot.
+    x_slot = not slot or slot[-5:] in settings["posting"].get("x_times", settings["posting"]["times"])
+    if "x" in platforms and x_slot and not post.get("x_url"):
         try:
             post["x_url"] = post_to_x(text)
             print(f"X: {post['x_url']}")
@@ -190,7 +192,7 @@ def main():
         save_queue(queue)
     if "threads" in platforms and not post.get("threads_url"):
         try:
-            post["threads_url"], post["threads_id"] = post_to_threads(text, settings.get("threads_topic_tag"))
+            post["threads_url"], post["threads_id"] = post_to_threads(text, post.get("topic_tag") or settings.get("threads_topic_tag"))
             print(f"Threads: {post['threads_url']}")
         except KeyError as e:
             errors.append(f"Threads: missing GitHub secret {e}")

@@ -28,6 +28,7 @@ from common import (
 from lint import lint, most_similar, similarity
 
 FORMATS = ["story", "insight", "conviction", "proof", "question", "answer", "list", "myth", "analogy", "then_vs_now", "connect"]
+TOPIC_TAGS = ["Calisthenics", "Fitness", "Workout", "Mental Health", "Content Creators"]
 POST_SCHEMA = {
     "type": "object",
     "properties": {
@@ -47,9 +48,10 @@ POST_SCHEMA = {
                     "source": {"type": "string", "enum": ["transcript", "research", "brand"]},
                     "source_file": {"type": "string"},
                     "source_quote": {"type": "string"},
+                    "topic_tag": {"type": "string", "enum": TOPIC_TAGS},
                 },
                 "required": ["idea", "format", "pillar", "hook_type", "story_id", "cta", "experiment",
-                             "text", "source", "source_file", "source_quote"],
+                             "text", "source", "source_file", "source_quote", "topic_tag"],
                 "additionalProperties": False,
             },
         }
@@ -283,6 +285,7 @@ def main():
             "source": p["source"],
             "source_file": p["source_file"],
             "source_quote": p["source_quote"],
+            "topic_tag": p["topic_tag"],
             "warnings": warnings,
             "created_at": today,
             "posted_at": None,
