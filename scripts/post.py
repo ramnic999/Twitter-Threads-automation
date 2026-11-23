@@ -88,7 +88,51 @@ def split_for_x(text: str, limit: int = X_LIMIT) -> list[str]:
     return tweets
 
 
-def post_to_x(text: str) -> str:
+DRIVE_URL = "https://drive.usercontent.google.com/download?id={}&export=download&confirm=t"
+
+
+def download_video(drive_id: str, path: str = "/tmp/reel.mp4") -> str:
+    """Downloads a reel from Google Drive (file must be shared by link)."""
+    r = requests.get(DRIVE_URL.format(drive_id), stream=True, timeout=300)
+    if r.status_code != 200 or "text/html" in r.headers.get("content-type", ""):
+        raise RuntimeError(f"Drive download failed ({r.status_code}). Is the file shared by link?")
+    with open(path, "wb") as f:
+        for chunk in r.iter_content(1 << 20):
+            f.write(chunk)
+    return path
+
+
+def x_upload_video(session, path: str) -> str:
+    """Uploads a video to X in chunks and waits until X has processed it. Returns the media id."""
+    api = "https://api.x.com/2/media/upload"
+    size = os.path.getsize(path)
+    r = session.post(f"{api}/initialize", json={
+        "media_type": "video/mp4", "total_bytes": size, "media_category": "tweet_video"}, timeout=60)
+    if not r.ok:
+        raise RuntimeError(f"X video init said {r.status_code}: {r.text[:300]}")
+    media_id = r.json()["data"]["id"]
+    with open(path, "rb") as f:
+        for i, chunk in enumerate(iter(lambda: f.read(4 << 20), b"")):
+            r = session.post(f"{api}/{media_id}/append", data={"segment_index": i},
+                             files={"media": chunk}, timeout=300)
+            if not r.ok:
+                raise RuntimeError(f"X video upload said {r.status_code}: {r.text[:300]}")
+    r = session.post(f"{api}/{media_id}/finalize", timeout=60)
+    if not r.ok:
+        raise RuntimeError(f"X video finalize said {r.status_code}: {r.text[:300]}")
+    info = r.json()["data"].get("processing_info")
+    for _ in range(60):  # up to ~10 minutes
+        if not info or info.get("state") == "succeeded":
+            return media_id
+        if info.get("state") == "failed":
+            raise RuntimeError(f"X couldn't process the video: {info}")
+        time.sleep(info.get("check_after_secs", 5))
+        r = session.get(api, params={"command": "STATUS", "media_id": media_id}, timeout=60)
+        info = r.json()["data"].get("processing_info")
+    raise RuntimeError("X video processing took too long")
+
+
+def post_to_x(text: str, video_path: str | None = None) -> str:
     """Posts to X. Over 280 chars: posts a short thread (each part replies to the previous).
     Returns the link to the first tweet."""
     session = OAuth1Session(
@@ -97,9 +141,12 @@ def post_to_x(text: str) -> str:
         resource_owner_key=os.environ["X_ACCESS_TOKEN"].strip(),
         resource_owner_secret=os.environ["X_ACCESS_TOKEN_SECRET"].strip(),
     )
+    media_id = x_upload_video(session, video_path) if video_path else None
     first_id, reply_to = None, None
     for part in split_for_x(text):
         body = {"text": part}
+        if media_id and not first_id:
+            body["media"] = {"media_ids": [media_id]}
         if reply_to:
             body["reply"] = {"in_reply_to_tweet_id": reply_to}
         r = session.post("https://api.x.com/2/tweets", json=body, timeout=30)
@@ -113,11 +160,13 @@ def post_to_x(text: str) -> str:
     return f"https://x.com/i/web/status/{first_id}"
 
 
-def post_to_threads(text: str, topic_tag: str | None) -> tuple[str, str]:
+def post_to_threads(text: str, topic_tag: str | None, drive_id: str | None = None) -> tuple[str, str]:
     """Returns (link, post id). The id is used later to read the post's Insights."""
     token = os.environ["THREADS_ACCESS_TOKEN"]
-    # Step 1: create the post (not visible yet).
+    # Step 1: create the post (not visible yet). Threads fetches a video itself from a public link.
     data = {"media_type": "TEXT", "text": text, "access_token": token}
+    if drive_id:
+        data.update(media_type="VIDEO", video_url=DRIVE_URL.format(drive_id))
     if topic_tag:
         data["topic_tag"] = topic_tag  # Threads' topic label (not a hashtag in the text)
     r = requests.post(f"{THREADS_API}/me/threads", timeout=30, data=data)
@@ -125,6 +174,14 @@ def post_to_threads(text: str, topic_tag: str | None) -> tuple[str, str]:
         raise RuntimeError(f"Threads (create) said {r.status_code}: {r.text[:300]}")
     creation_id = r.json()["id"]
     time.sleep(5)  # Meta recommends a short wait before publishing.
+    for _ in range(60 if drive_id else 0):  # a video needs processing first, up to ~10 minutes
+        s = requests.get(f"{THREADS_API}/{creation_id}", timeout=30, params={
+            "fields": "status,error_message", "access_token": token}).json()
+        if s.get("status") == "FINISHED":
+            break
+        if s.get("status") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Threads couldn't process the video: {s.get('error_message')}")
+        time.sleep(10)
     # Step 2: publish it.
     r = requests.post(f"{THREADS_API}/me/threads_publish", timeout=30, data={
         "creation_id": creation_id, "access_token": token})
@@ -181,9 +238,10 @@ def main():
     # never shows up twice on the same platform.
     # X posts only at x_times (X costs money per post); Threads posts at every slot.
     x_slot = not slot or slot[-5:] in settings["posting"].get("x_times", settings["posting"]["times"])
-    if "x" in platforms and x_slot and not post.get("x_url"):
+    drive_id = post.get("drive_id")  # reels: always go to X too
+    if "x" in platforms and (x_slot or drive_id) and not post.get("x_url"):
         try:
-            post["x_url"] = post_to_x(text)
+            post["x_url"] = post_to_x(text, download_video(drive_id) if drive_id else None)
             print(f"X: {post['x_url']}")
         except KeyError as e:
             errors.append(f"X: missing GitHub secret {e}")
@@ -192,7 +250,7 @@ def main():
         save_queue(queue)
     if "threads" in platforms and not post.get("threads_url"):
         try:
-            post["threads_url"], post["threads_id"] = post_to_threads(text, post.get("topic_tag") or settings.get("threads_topic_tag"))
+            post["threads_url"], post["threads_id"] = post_to_threads(text, post.get("topic_tag") or settings.get("threads_topic_tag"), drive_id)
             print(f"Threads: {post['threads_url']}")
         except KeyError as e:
             errors.append(f"Threads: missing GitHub secret {e}")

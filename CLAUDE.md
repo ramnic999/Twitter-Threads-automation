@@ -11,13 +11,17 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
    Fix obvious mishearings (e.g. "tug" -> "tuck"). Hosts needed are already allowed in the environment.
 3. Save each transcript to `inputs/transcripts/<YYYY-MM-DD>-<reel name>.txt`, record the Drive file id in
    `inputs/processed_drive_files.json`, commit and push.
-4. Run the "Generate posts" workflow (dry_run=false) on GitHub, then tell the owner the posts are ready to review.
+4. Post the reels themselves: for each reel write a short caption in his voice (hook line, under 200 chars, no CTA) and run
+   `cd scripts && python add_reel.py <FILE_ID> <local.mp4> "<caption>" "<Calisthenics|Mindset|Health|Front Lever>"`.
+   It queues one reel per day; post.py posts it as a video to Threads AND X (reels always go to X). Max 140 s (no X Premium).
+   The Drive file must stay shared by link until it's posted. Commit and push queue.json.
+5. Run the "Generate posts" workflow (dry_run=false) on GitHub, then tell the owner the posts are ready to review.
 
-5. (Only if he gets X Premium again) X Analytics CSV export can be imported for free:
+6. (Only if he gets X Premium again) X Analytics CSV export can be imported for free:
    `cd scripts && python import_x_analytics.py <file.csv>`, then commit/push queue.json. This is how X results
    are learned for free (the API route costs ~$0.005 per post read).
 
-6. Replies (Phase 3): when the owner sends screenshots/texts of other people's posts, write ONE ready reply per post
+7. Replies (Phase 3): when the owner sends screenshots/texts of other people's posts, write ONE ready reply per post
    in his voice, following `brand/reply-kit.md` (2-4 sentences, specific, his real facts, no pitching, capitalized).
    Automatic discovery of other accounts' posts isn't possible for free (Threads needs Meta App Review).
 
@@ -31,7 +35,7 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
   thread (split at paragraph breaks in `scripts/post.py`); Threads gets one post. Research = Threads/IG/Reddit only (owner: X niche too small).
 - Owner wants everything FREE (no paid APIs beyond what exists). No automatic replies under posts.
 - `brand/brand.md` is the confirmed story bank (owner said nothing is off-limits). `brand/questions.md` = real audience questions.
-- `scripts/post.py`: hourly; posts the next "approved" post at the times in `config/settings.json` (US Eastern time); the same text goes to X and Threads.
+- `scripts/post.py`: posts the next "approved" post at the times in `config/settings.json` (US Eastern): 5 a day on Threads, X only at `x_times` (3 a day). Reels (`drive_id`) go to both as video. A Claude scheduled task triggers post.yml at each slot.
 - `auto_approve` is on (owner's choice): generated posts are "approved" straight away and published without review,
   except posts breaking a hard rule (length, dash, hashtag), which stay "pending". The owner checks posts after they go live.
 - `brand/brand.md` (voice, story), `brand/playbook.md` (tips that work on X/Threads) and `brand/niche-research.md`
