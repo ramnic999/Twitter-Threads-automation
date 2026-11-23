@@ -28,7 +28,7 @@ from common import (
 from lint import lint, most_similar, similarity
 
 FORMATS = ["story", "insight", "conviction", "proof", "question", "answer", "list", "myth", "analogy", "then_vs_now", "connect"]
-TOPIC_TAGS = ["Calisthenics", "Fitness", "Workout", "Mental Health", "Content Creators"]
+TOPIC_TAGS = ["Calisthenics", "Mindset", "Health", "Front Lever"]
 POST_SCHEMA = {
     "type": "object",
     "properties": {

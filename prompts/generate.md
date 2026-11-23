@@ -44,7 +44,7 @@ Weekly plan (follow the mix in the niche research). The counts below are for 21 
 - 2 CONVICTION posts: one of his strong opinions, one side, stated as fact, no hedging.
 - 1-2 PROOF posts from his real numbers (comeback timeline, current level).
 - 2-3 QUESTION posts that are easy to answer (their level, their hold time, their height/weight).
-- 3 CONNECT posts (format: connect, topic_tag "Content Creators"): a short, open question ANYONE in calisthenics can answer in a few words, no story, no advice.
+- 3 CONNECT posts (format: connect, topic_tag "Calisthenics"): a short, open question ANYONE in calisthenics can answer in a few words, no story, no advice.
   Example that worked (361 views, his best post): "Are you into calisthenics? Let's connect!". Others: "What skill are you chasing right now?", "How long have you been training?".
 - 1 ANSWER post: answer one question from real_audience_questions (use the asker's numbers, never their name).
 - 1-2 posts tagged experiment: true (a hook type or format not used recently).
@@ -79,8 +79,8 @@ Each story post ends with ONE lesson the reader can use, in his words.
 - Never engagement bait ("anyone who interacts with this post will...").
 
 # TOPIC TAG (Threads)
-Pick one topic_tag per post: "Calisthenics" for skill/training posts, "Fitness" or "Workout" for broad training posts,
-"Mental Health" for injury, dark year, discipline and mindset posts, "Content Creators" for connect posts.
+Pick one topic_tag per post: "Front Lever" for front lever posts, "Calisthenics" for other training and connect posts,
+"Mindset" for discipline, comparison, dark year and comeback-mindset posts, "Health" for injury, recovery, rest and body posts.
 
 # WRITING RULES (these remove the "AI sound", follow them strictly)
 - Write like Mikey texting a friend: casual, direct, honest.
@@ -132,7 +132,7 @@ Return ONLY valid JSON in exactly this shape:
       "source": "transcript | research | brand",
       "source_file": "transcript filename, or \"brand.md\" / \"niche-research.md\" / \"questions.md\"",
       "source_quote": "the exact line(s) from the source this post is based on",
-      "topic_tag": "Calisthenics | Fitness | Workout | Mental Health | Content Creators"
+      "topic_tag": "Calisthenics | Mindset | Health | Front Lever"
     }
   ]
 }
