@@ -1005,7 +1005,7 @@
     },
     {
       "id": "2026-11-23-01",
-      "status": "approved",
+      "status": "posted",
       "text": "What skill are you chasing right now?",
       "idea": "Connect: open question about the skill they're chasing",
       "format": "connect",
@@ -1022,12 +1022,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-23 13:34 EST",
+      "x_url": "https://x.com/i/web/status/2124934663097757886",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgGCRoUlE_v",
+      "threads_id": "18133355089828424",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-23T18:34:49.003428+00:00"
     },
     {
       "id": "2026-11-23-04",
