@@ -37,7 +37,7 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
   thread (split at paragraph breaks in `scripts/post.py`); Threads gets one post. Research = Threads/IG/Reddit only (owner: X niche too small).
 - Owner wants everything FREE (no paid APIs beyond what exists). No automatic replies under posts. On X, "comment FRONT" is swapped to "DM me FRONT" at posting time (X punishes comment-keyword bait).
 - `brand/brand.md` is the confirmed story bank (owner said nothing is off-limits). `brand/questions.md` = real audience questions.
-- `scripts/post.py`: posts the next "approved" post at the times in `config/settings.json` (US Eastern): 5 a day on Threads, X only at `x_times` (3 a day). Reels (`drive_id`) go to both as video. A Claude scheduled task triggers post.yml at each slot.
+- `scripts/post.py`: posts the next "approved" post at the times in `config/settings.json` (US Eastern): 5 a day on Threads, X only at `x_times` (3 a day). Reels (`drive_id`) go to both as video. `scheduler.yml` (free GitHub loop: wait for slot -> run post.yml -> restart itself; hourly cron restarts it if it stops) triggers post.yml at each slot. The old Claude scheduled task is disabled (it burned Claude usage and got blocked).
 - `auto_approve` is on (owner's choice): generated posts are "approved" straight away and published without review,
   except posts breaking a hard rule (length, dash, hashtag), which stay "pending". The owner checks posts after they go live.
 - `brand/brand.md` (voice, story), `brand/playbook.md` (tips that work on X/Threads) and `brand/niche-research.md`

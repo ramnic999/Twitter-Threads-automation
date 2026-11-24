@@ -1,0 +1,40 @@
+# SCHEDULER: a free, reliable timer. Waits until each posting time, starts "Post to X and Threads",
+# then starts itself again. The hourly cron only restarts the loop if it ever stops.
+name: Scheduler
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 * * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: scheduler
+  cancel-in-progress: false
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install python-dotenv
+      - name: Wait for the next posting time
+        id: slot
+        run: python scripts/wait_for_slot.py
+      - name: Start posting
+        if: steps.slot.outputs.result == 'due'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run post.yml --repo ${{ github.repository }} --ref ${{ github.ref_name }} -f dry_run=false -f post_now=false
+      - name: Start the next wait
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run scheduler.yml --repo ${{ github.repository }} --ref ${{ github.ref_name }}
