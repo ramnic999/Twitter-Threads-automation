@@ -1150,7 +1150,7 @@
     },
     {
       "id": "2026-11-23-07",
-      "status": "approved",
+      "status": "posted",
       "text": "Right before my comeback, I went to one more party.\n\nI broke my head. In total I was out for over a year. If you're putting your comeback off until after one more thing, start before it.",
       "idea": "One more party before the comeback broke his head; lesson: don't delay the restart",
       "format": "story",
@@ -1167,12 +1167,13 @@
       "topic_tag": "Mindset",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
+      "posted_at": "2026-11-24 18:00 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgJFcMjAPFl",
+      "threads_id": "18114939695235995",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-24T23:00:11.338303+00:00"
     },
     {
       "id": "2026-11-23-08",
