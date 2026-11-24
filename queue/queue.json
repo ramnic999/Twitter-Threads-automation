@@ -1123,7 +1123,7 @@
     },
     {
       "id": "2026-11-23-06",
-      "status": "approved",
+      "status": "posted",
       "text": "4 front lever pull-ups and 10 handstand push-ups.\n\nI had both back about 4 months after restarting from zero in February 2026.",
       "idea": "Proof: 4 FL pull-ups and 10 HSPU back in about 4 months",
       "format": "proof",
@@ -1140,12 +1140,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-24 16:29 EST",
+      "x_url": "https://x.com/i/web/status/2125341015359803641",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgI7EGYib1n",
+      "threads_id": "18089623832710940",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-24T21:29:31.219827+00:00"
     },
     {
       "id": "2026-11-23-07",
