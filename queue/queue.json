@@ -1204,7 +1204,7 @@
     },
     {
       "id": "2026-11-23-02",
-      "status": "approved",
+      "status": "posted",
       "text": "How long have you been training calisthenics?",
       "idea": "Connect: how long have you been training",
       "format": "connect",
@@ -1221,12 +1221,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-25 09:06 EST",
+      "x_url": "https://x.com/i/web/status/2125591892058669170",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgKtJjOEUsp",
+      "threads_id": "17968496562238700",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-25T14:06:25.355259+00:00"
     },
     {
       "id": "2026-11-23-09",
