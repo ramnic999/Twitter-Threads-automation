@@ -1231,7 +1231,7 @@
     },
     {
       "id": "2026-11-23-09",
-      "status": "approved",
+      "status": "posted",
       "text": "At 18, I've already lost over a year to injury.\n\nBeing young didn't protect my lower back. A proper warm-up takes a few minutes, and now I take it seriously.",
       "idea": "Being young didn't protect him from injury; lesson: warm up properly",
       "format": "story",
@@ -1248,12 +1248,13 @@
       "topic_tag": "Health",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-11-25 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2125637196707463267",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgLBwGvmIHf",
+      "threads_id": "17982491181137537",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-25T17:06:26.690249+00:00"
     },
     {
       "id": "2026-11-23-10",
