@@ -1177,7 +1177,7 @@
     },
     {
       "id": "2026-11-23-08",
-      "status": "approved",
+      "status": "posted",
       "text": "I'm about 5x the level I was before my injury.\n\nI restarted from zero pull-ups in February 2026.",
       "idea": "Proof: about 5x pre-injury level after restarting from zero",
       "format": "proof",
@@ -1194,12 +1194,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
+      "posted_at": "2026-11-24 21:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgJav9ZIMt2",
+      "threads_id": "18137849581742171",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-11-25T02:06:23.630326+00:00"
     },
     {
       "id": "2026-11-23-02",
