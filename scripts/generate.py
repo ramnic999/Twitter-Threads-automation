@@ -223,6 +223,12 @@ def main():
     transcripts = read_transcripts()
     num_posts = int(os.getenv("MAX_POSTS", "").strip() or settings["posts_per_week"])
     queue = load_queue()
+    # The automatic Monday run only writes a new week if none was written in the last 5 days.
+    week_ago = str(now_in(settings["generator"]["timezone"]).date() - timedelta(days=5))
+    if os.getenv("SCHEDULED") == "true" and any(
+            p.get("created_at", "") >= week_ago and p.get("idea") for p in queue["posts"]):
+        print("This week's posts were already written. Nothing to do.")
+        return
     history = queue["posts"]
 
     print(f"Transcripts: {[n for n, _ in transcripts] or 'none'}")

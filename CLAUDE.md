@@ -16,7 +16,8 @@ The owner is not a programmer. Explain things simply, step by step, and stop whe
    `cd scripts && python add_reel.py <FILE_ID> <local.mp4> "<caption>" "<Calisthenics|Mindset|Health|Front Lever>"`.
    It queues one reel per day; post.py posts it as a video to Threads AND X (reels always go to X). Max 140 s (no X Premium).
    The Drive file must stay shared by link until it's posted. Commit and push queue.json.
-5. Run the "Generate posts" workflow (dry_run=false) on GitHub, then tell the owner the posts are ready to review.
+5. "Generate posts" runs by itself every Monday (12:17 and 15:17 UTC; skips if posts were written in the last 5 days).
+   Process reels before that if possible. If it already ran without them, the new transcripts feed next week.
 
 6. (Only if he gets X Premium again) X Analytics CSV export can be imported for free:
    `cd scripts && python import_x_analytics.py <file.csv>`, then commit/push queue.json. This is how X results
