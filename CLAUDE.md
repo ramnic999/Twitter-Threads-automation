@@ -2,7 +2,11 @@
 
 The owner is not a programmer. Explain things simply, step by step, and stop when they need to do something themselves.
 
-## Weekly routine (owner sends a Google Drive link with new reels, usually Monday)
+## Weekly routine
+Nov 26 2026: owner said skip reels. Nothing for him to send; the Monday generator runs on research + results alone.
+Steps 1-4 below only apply if he sends reels again.
+
+## Reel steps (only if the owner sends a Google Drive link with reels)
 1. Open the Drive folder/files with the Google Drive tools. Skip any file already listed in `inputs/processed_drive_files.json`.
 2. Download each reel (too big for the Drive tool) with
    `curl -L -o reel.mp4 "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t"`
