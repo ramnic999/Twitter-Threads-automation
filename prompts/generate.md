@@ -80,7 +80,8 @@ Each story post ends with ONE lesson the reader can use, in his words.
 
 # TOPIC TAG (Threads)
 Pick one topic_tag per post: "Front Lever" for front lever posts, "Calisthenics" for other training and connect posts,
-"Mindset" for discipline, comparison, dark year and comeback-mindset posts, "Health" for injury, recovery, rest and body posts.
+"Mindset" for discipline, comparison, dark year and comeback-mindset posts, "Health" for injury, recovery, rest and body posts,
+"Fitness" for broad training posts anyone who works out can relate to (warm-up, consistency, pull-ups, body types). Use all five across the week.
 
 # WRITING RULES (these remove the "AI sound", follow them strictly)
 - Write like Mikey texting a friend: casual, direct, honest.
@@ -134,7 +135,7 @@ Return ONLY valid JSON in exactly this shape:
       "source": "transcript | research | brand",
       "source_file": "transcript filename, or \"brand.md\" / \"niche-research.md\" / \"questions.md\"",
       "source_quote": "the exact line(s) from the source this post is based on",
-      "topic_tag": "Calisthenics | Mindset | Health | Front Lever"
+      "topic_tag": "Calisthenics | Mindset | Health | Fitness | Front Lever"
     }
   ]
 }
