@@ -3,12 +3,14 @@
 name: Post to X and Threads
 
 on:
-  # GitHub often delays or skips scheduled runs, so we check 3 times an hour, but only
-  # around the posting hours (9:00, 12:00, 15:00, 18:00, 21:00 New York = 13-14h, 16-17h, 19-20h, 22-23h, 1-2h UTC,
-  # covering summer and winter time). The script checks the real New York time and posts
-  # each slot only once. If you change the posting times in config/settings.json, update these hours too.
+  # Private repo = 2,000 free GitHub minutes a month, so no always-on timer. We check 4 times per
+  # posting time (9:00, 12:00, 15:00, 18:00, 21:00 New York = 14h, 17h, 20h, 23h, 2h UTC in winter),
+  # because GitHub sometimes skips a scheduled run. post.py posts each slot only once and allows
+  # 2 hours of delay, so in summer time (1 hour earlier) posts go out up to an hour late.
+  # About 20 runs a day = ~600 minutes a month.
   schedule:
-    - cron: "11,31,51 0,1,2,13,14,16,17,19,20,22,23 * * *"
+    - cron: "6,26,46 14,17,20,23,2 * * *"
+    - cron: "6 15,18,21,0,3 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
