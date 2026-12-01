@@ -1478,7 +1478,7 @@
     },
     {
       "id": "2026-11-23-03",
-      "status": "approved",
+      "status": "posted",
       "text": "Calisthenics guys, where do you train: park, gym or home?",
       "idea": "Connect: where do you train, with a group opener",
       "format": "connect",
@@ -1495,12 +1495,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-01 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2127811545774035154",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dgaeh-9iaPQ",
+      "threads_id": "18137911636665981",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-01T17:06:32.177557+00:00"
     },
     {
       "id": "2026-11-23-16",
