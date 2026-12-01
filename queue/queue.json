@@ -1451,7 +1451,7 @@
     },
     {
       "id": "2026-11-23-15",
-      "status": "approved",
+      "status": "posted",
       "text": "Have to ask if your front lever counts?\n\nMy SAT is 1 second right now and I don't count it yet. Count it when it's clean.",
       "idea": "Answer: can I count this as a front lever, using his own uncounted 1-second SAT",
       "format": "answer",
@@ -1468,12 +1468,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-01 09:55 EST",
+      "x_url": "https://x.com/i/web/status/2127778587147440313",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgaPi1KkQPw",
+      "threads_id": "18123025375976239",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-01T14:55:35.426171+00:00"
     },
     {
       "id": "2026-11-23-03",
