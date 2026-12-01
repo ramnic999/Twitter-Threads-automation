@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}  # latest queue, not the copy from when the run was queued
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
