@@ -1702,7 +1702,7 @@
     },
     {
       "id": "2026-11-23-22",
-      "status": "approved",
+      "status": "posted",
       "text": "Stuck between two progressions? Some stairs are too tall.\n\nFront lever progressions are steps. When one is too big, build a smaller one in between.",
       "idea": "Analogy: progressions are stairs, some steps too tall, build one in between",
       "format": "analogy",
@@ -1719,12 +1719,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
+      "posted_at": "2026-12-02 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgdsizUD5B_",
+      "threads_id": "18120796988014422",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-02T23:06:43.212648+00:00"
     },
     {
       "id": "2026-11-23-23",
