@@ -1648,7 +1648,7 @@
     },
     {
       "id": "2026-11-23-20",
-      "status": "approved",
+      "status": "posted",
       "text": "Hill I'd die on: straddle strength won't hand you full.\n\nSometimes the gap is too big, and you need exercises in between.",
       "idea": "Hill I'd die on: straddle strength doesn't automatically carry to full",
       "format": "conviction",
@@ -1665,12 +1665,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-02 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2128173950131634276",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgdDVUhHERk",
+      "threads_id": "18122621350771091",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-02T17:06:34.526652+00:00"
     },
     {
       "id": "2026-11-23-21",
