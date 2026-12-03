@@ -1872,7 +1872,7 @@
     },
     {
       "id": "2026-11-23-27",
-      "status": "approved",
+      "status": "posted",
       "text": "Signs you moved up a progression too early:\n\nYour arms bend.\nYour hips start to drop.\nThe hold only looks clean on good days.\n\nWhat would you add?",
       "idea": "Signs you moved up a progression too early, ending with what would you add",
       "format": "list",
@@ -1889,12 +1889,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
+      "posted_at": "2026-12-03 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DggRUCKFIrG",
+      "threads_id": "18078858680733487",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-03T23:06:27.471732+00:00"
     },
     {
       "id": "2026-11-23-28",
