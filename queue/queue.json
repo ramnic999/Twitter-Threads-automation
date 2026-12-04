@@ -2027,7 +2027,7 @@
     },
     {
       "id": "2026-11-23-30",
-      "status": "approved",
+      "status": "posted",
       "text": "What's the longest an injury has kept you out of training?\n\nMine was over a year.",
       "idea": "Question: longest injury layoff",
       "format": "question",
@@ -2044,12 +2044,13 @@
       "topic_tag": "Health",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-04 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2128898692841132039",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgiM6Gqm_Ck",
+      "threads_id": "18128274941313732",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-04T17:06:27.263180+00:00"
     },
     {
       "id": "2026-11-23-31",
