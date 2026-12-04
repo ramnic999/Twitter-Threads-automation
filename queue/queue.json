@@ -1926,7 +1926,7 @@
     },
     {
       "id": "2026-11-23-29",
-      "status": "approved",
+      "status": "posted",
       "text": "How old were you when you started calisthenics? I was 15.",
       "idea": "Question: what age did you start calisthenics",
       "format": "question",
@@ -1943,12 +1943,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-04 09:06 EST",
+      "x_url": "https://x.com/i/web/status/2128853392021688758",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dgh4TsQkQXv",
+      "threads_id": "17966646909233428",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-04T14:06:29.692654+00:00"
     },
     {
       "id": "2026-11-23-30",
