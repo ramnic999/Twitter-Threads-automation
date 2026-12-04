@@ -2054,7 +2054,7 @@
     },
     {
       "id": "2026-11-23-31",
-      "status": "approved",
+      "status": "posted",
       "text": "How many strict pull-ups can you do right now?\n\nI was at zero in February 2026.",
       "idea": "Question: max strict pull-ups right now",
       "format": "question",
@@ -2071,12 +2071,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-11-23",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-04 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2128943981379907698",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgihgJsieFp",
+      "threads_id": "17918425092501060",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-04T20:06:25.048320+00:00"
     },
     {
       "id": "2026-11-23-32",
