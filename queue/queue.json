@@ -2274,7 +2274,7 @@
     },
     {
       "id": "2026-11-16-18",
-      "status": "approved",
+      "status": "posted",
       "text": "How long have you been stuck at your current front lever progression?\n\nAfter my injury, getting full back from zero took me about 2 months.",
       "idea": "Easy reply question: how long stuck at current front lever progression, with his 2-month rebuild detail.",
       "format": "question",
@@ -2290,12 +2290,13 @@
       "source_quote": "First full front lever again after about 2 months, starting from zero.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
+      "posted_at": "2026-12-05 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dgla5utFmf9",
+      "threads_id": "18132608857844277",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-05T23:06:26.842117+00:00"
     },
     {
       "id": "2026-11-16-19",
