@@ -2248,7 +2248,7 @@
     },
     {
       "id": "2026-11-16-16",
-      "status": "approved",
+      "status": "posted",
       "text": "You're maxing out every session and wondering why you stall.\n\nNot every session needs to be a PR. Max attempts are for test days.",
       "idea": "Maxing out every session causes stalls. Not every session needs to be a PR.",
       "format": "insight",
@@ -2264,12 +2264,13 @@
       "source_quote": "Not every session needs to be a PR. Max attempts only when you test.",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-05 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2129306381476123032",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DglGTagFAQA",
+      "threads_id": "18149817181569571",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-05T20:06:26.979581+00:00"
     },
     {
       "id": "2026-11-16-18",
