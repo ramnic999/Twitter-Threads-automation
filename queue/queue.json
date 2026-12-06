@@ -2300,7 +2300,7 @@
     },
     {
       "id": "2026-11-16-19",
-      "status": "approved",
+      "status": "posted",
       "text": "Drop your height, weight and best pulling skill.\n\nI'll start: 170 cm, 66 kg, super wide front lever touch holds.",
       "idea": "Body-type reply question: height, weight and best pulling skill. He goes first with 170 cm, 66 kg.",
       "format": "question",
@@ -2316,12 +2316,13 @@
       "source_quote": "170 cm, 66 kg. / Current level: super wide front lever touch holds. / Buying questions come from specific technical posts and body-type posts (height / weight).",
       "warnings": [],
       "created_at": "2026-11-16",
-      "posted_at": null,
+      "posted_at": "2026-12-05 21:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dglvf1kji2N",
+      "threads_id": "18001928478061577",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-06T02:06:25.167676+00:00"
     },
     {
       "id": "2026-11-16-20",
