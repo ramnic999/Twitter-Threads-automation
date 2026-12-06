@@ -2461,7 +2461,7 @@
     },
     {
       "id": "2026-12-01-01",
-      "status": "approved",
+      "status": "posted",
       "text": "Training calisthenics alone? Let's connect.",
       "idea": "Open connect post for anyone who trains alone",
       "format": "connect",
@@ -2478,12 +2478,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-12-01",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-06 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2129668749431042126",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgnrFxOH5zZ",
+      "threads_id": "17878878393594659",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-06T20:06:24.316862+00:00"
     },
     {
       "id": "2026-12-01-02",
