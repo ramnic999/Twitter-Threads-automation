@@ -30,7 +30,7 @@ until a lower-back injury and over a year without calisthenics.
   "if your feet touch the floor in straddle"), always through his own experience.
 - CONNECT / ATTENTION (~25%): short open questions anyone in calisthenics answers in a few words, and
   broad skill/identity lines ("short skinny kid -> front lever athlete"). These bring new people in.
-- CTA posts: the lead magnet (FRONT) and the coaching offer (COACHING), counts given in the task.
+- CTA posts: the lead magnet (FRONT) and the coaching offer (also FRONT), counts given in the task.
 
 ## Hook rules
 - First words name front lever or the 2024 skinny guy (connect posts excepted). If a stranger stuck on front lever
@@ -42,8 +42,8 @@ until a lower-back injury and over a year without calisthenics.
 - Views don't decide quality: a specific post reaching 800 of the right people beats 10k of the wrong ones.
 
 ## CTAs
-- FRONT (lead magnet) now sends his story video (injury + comeback, ~10 min on YouTube) plus one question.
-- COACHING only on the offer post, told as a belief change: who he was, what changed, what coaching gives. Never the price.
+- FRONT (lead magnet) sends BOTH the free 80-second video (3 front lever mistakes) and his story video (injury + comeback, ~10 min YouTube), plus one question.
+- The coaching offer post also ends with "comment FRONT" (never COACHING), told as a belief change: who he was, what changed, what coaching gives. Never the price.
 
 ## Why our posts get views and replies (our own data, Nov-Dec 2026)
 - Short wins: posts under 130 characters got 190-280 Threads views, posts over 350 got 10-40.

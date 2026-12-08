@@ -65,8 +65,8 @@ Lessons he draws from it (use these):
 - (From his posts) If your plan isn't working, change what's wrong, don't throw the whole plan away.
 
 ## Free resources (for CTA posts)
-- **FRONT (lead magnet)**: comment FRONT -> he sends his story video (injury + comeback, ~10 min YouTube) plus one question.
-- **COACHING (offer)**: "DM me COACHING". Told as a belief change (training smarter, not harder). Never mention a price.
+- **FRONT (lead magnet)**: comment FRONT -> he sends the free 80-second video (3 mistakes) AND his story video (injury + comeback, ~10 min YouTube), plus one question.
+- **Offer (1:1 coaching)**: ends with "comment FRONT and we'll work 1:1". Told as a belief change (training smarter, not harder). Never mention a price.
 
 ## How he talks
 - Casual, direct, like texting a friend. Says "bro" sometimes.

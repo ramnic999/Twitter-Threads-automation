@@ -65,10 +65,10 @@ Never say he was "stuck for months" in 2024: the plateau was short and normal. H
 
 # CTA POSTS (exactly as many as stated above, none in other posts)
 - Lead magnet (cta: "lead_magnet"): a belief or technical post about a specific front lever mistake, then:
-  "comment FRONT and I'll send you my story video: how training front lever 6 days a week got me injured, and how training less brought it all back."
-  (You may reword it naturally, but keep: comment FRONT + his story video + injury/training less.)
+  "comment FRONT and I'll send you my free 80-second video on the 3 mistakes keeping you stuck on front lever, plus my story video."
+  (You may reword it naturally, but keep: comment FRONT + the free 80-second video + his story video.)
 - Coaching offer (cta: "offer"): told as a belief change: who he was, what changed, what coaching gives
-  ("I help calisthenics athletes get their front lever by training smarter, not harder"), ending with "DM me COACHING". Never mention a price.
+  ("I help calisthenics athletes get their front lever by training smarter, not harder"), ending with "comment FRONT and we'll work 1:1". Never mention a price.
 - People reply on the same platform they read the post on: never mention Instagram or other apps.
 - All other posts: no CTA, no "follow me", no "link in bio". Belief posts end without a CTA or with an easy question.
 
