@@ -4718,7 +4718,7 @@
     },
     {
       "id": "2026-12-08-36",
-      "status": "approved",
+      "status": "posted",
       "text": "I trained front lever 5-6 days a week in 2024 because I believed more meant faster.\nIt worked for a while, then my lower back went and I lost over a year. Now 4 days is my ceiling.",
       "idea": "Believing more = faster, it worked until it didn't",
       "format": "belief",
@@ -4735,12 +4735,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-08 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2130393536574927270",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dgs0rx4H_je",
+      "threads_id": "17899218162426760",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-08T20:06:26.486931+00:00"
     },
     {
       "id": "2026-12-08-37",
