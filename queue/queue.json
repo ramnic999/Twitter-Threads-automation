@@ -2739,7 +2739,7 @@
     },
     {
       "id": "2026-12-01-08",
-      "status": "approved",
+      "status": "posted",
       "text": "What's your longest clean advanced tuck hold right now?\n\nClean means hips level and arms straight. That's the only kind of hold I count.",
       "idea": "Longest clean advanced tuck hold, with his clean standard",
       "format": "question",
@@ -2756,12 +2756,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-01",
-      "posted_at": null,
+      "posted_at": "2026-12-07 21:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dgq5Fq4kW9_",
+      "threads_id": "18077930249772624",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-08T02:06:26.455353+00:00"
     },
     {
       "id": "2026-12-01-09",
