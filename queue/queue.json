@@ -4745,7 +4745,7 @@
     },
     {
       "id": "2026-12-08-37",
-      "status": "approved",
+      "status": "posted",
       "text": "My front lever came in about a month, and that speed fooled me.\nBy December 2024 I had a 6-second full hold and 3 front lever pull-ups, so I kept pushing harder.\nFast progress hid my mistakes until my back paid for them.",
       "idea": "Fast early progress hid his mistakes",
       "format": "belief",
@@ -4762,12 +4762,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
+      "posted_at": "2026-12-08 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgtJSuCCbQD",
+      "threads_id": "18083163713418184",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-08T23:06:30.867904+00:00"
     },
     {
       "id": "2026-12-08-38",
