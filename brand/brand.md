@@ -65,11 +65,8 @@ Lessons he draws from it (use these):
 - (From his posts) If your plan isn't working, change what's wrong, don't throw the whole plan away.
 
 ## Free resources (for CTA posts)
-- **The free 80-second video**: the 3 mistakes that keep people stuck on front lever.
-  CTA shape: "follow me + comment FRONT and i'll send you my free 80-second video on the 3 mistakes
-  keeping you stuck on front lever."
-- **Direct offer (1:1 coaching)**: "if you've been stuck on front lever for months, DM me FRONT and we'll work 1:1."
-  Never mention a price.
+- **FRONT (lead magnet)**: comment FRONT -> he sends his story video (injury + comeback, ~10 min YouTube) plus one question.
+- **COACHING (offer)**: "DM me COACHING". Told as a belief change (training smarter, not harder). Never mention a price.
 
 ## How he talks
 - Casual, direct, like texting a friend. Says "bro" sometimes.

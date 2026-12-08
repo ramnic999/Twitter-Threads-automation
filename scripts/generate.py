@@ -21,13 +21,13 @@ from datetime import date, timedelta
 import anthropic
 
 from common import (
-    BRAND_FILE, NICHE_FILE, PLAYBOOK_FILE, PROMPT_FILE, QUESTIONS_FILE, RESEARCH_FILE,
+    AUDIENCE_FILE, BRAND_FILE, NICHE_FILE, PLAYBOOK_FILE, PROMPT_FILE, QUESTIONS_FILE, RESEARCH_FILE,
     TRANSCRIPTS_DIR, USED_DIR, capitalize, is_dry_run, load_queue, load_settings, now_in, post_text,
     save_queue, strip_comments, text_problems,
 )
 from lint import lint, most_similar, similarity
 
-FORMATS = ["story", "insight", "conviction", "proof", "question", "answer", "list", "myth", "analogy", "then_vs_now", "connect"]
+FORMATS = ["belief", "technical", "attention", "story", "insight", "conviction", "proof", "question", "answer", "list", "myth", "analogy", "then_vs_now", "connect"]
 TOPIC_TAGS = ["Calisthenics", "Mindset", "Health", "Fitness", "Front Lever"]
 POST_SCHEMA = {
     "type": "object",
@@ -142,6 +142,7 @@ def build_prompt(settings, transcripts, research, queue_posts, num_posts) -> str
     lead, offer = round(cta["lead_magnet"] * scale), round(cta["offer"] * scale)
     return (PROMPT_FILE.read_text(encoding="utf-8")
             .replace("{{BRAND}}", brand)
+            .replace("{{AUDIENCE}}", read_file(AUDIENCE_FILE) or "(none)")
             .replace("{{NICHE}}", read_file(NICHE_FILE) or "(none)")
             .replace("{{QUESTIONS}}", read_file(QUESTIONS_FILE) or "(none yet)")
             .replace("{{PERFORMANCE}}", performance_block(queue_posts))

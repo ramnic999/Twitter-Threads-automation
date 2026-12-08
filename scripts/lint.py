@@ -94,7 +94,7 @@ def _tokens(text: str) -> set:
 def strip_cta(text: str) -> str:
     """Removes the standard CTA lines so CTA posts aren't flagged as duplicates of each other."""
     keep = [l for l in text.splitlines()
-            if not re.search(r"(?i)\b(comment|dm me)\s+front\b", l)]
+            if not re.search(r"(?i)\b(comment|dm me)\s+(front|coaching)\b", l)]
     return "\n".join(keep)
 
 
