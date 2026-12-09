@@ -4799,7 +4799,7 @@
     },
     {
       "id": "2026-12-08-39",
-      "status": "approved",
+      "status": "posted",
       "text": "Front lever training stopped for me on 27 December 2024, for over a year.\nI hurt my lower back, with nerve damage, after training with no real rest. Rest is part of my plan now.",
       "idea": "The injury date and what changed about rest",
       "format": "belief",
@@ -4816,12 +4816,13 @@
       "topic_tag": "Health",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-09 09:06 EST",
+      "x_url": "https://x.com/i/web/status/2130665324605305127",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DguwR0xIa23",
+      "threads_id": "18391463509226426",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-09T14:06:24.088600+00:00"
     },
     {
       "id": "2026-12-08-40",
