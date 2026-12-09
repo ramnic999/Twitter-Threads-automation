@@ -4954,7 +4954,7 @@
     },
     {
       "id": "2026-12-08-42",
-      "status": "approved",
+      "status": "posted",
       "text": "I spent summer 2025 at the pool instead of training front lever, out with a back injury.\nOne extra rest day in 2024 would have been cheaper.",
       "idea": "Summer at the pool instead of the bar",
       "format": "belief",
@@ -4971,12 +4971,13 @@
       "topic_tag": "Health",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
+      "posted_at": "2026-12-09 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgvuFDJmXeR",
+      "threads_id": "18023282708738653",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-09T23:06:27.823588+00:00"
     },
     {
       "id": "2026-12-08-43",
