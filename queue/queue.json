@@ -5089,7 +5089,7 @@
     },
     {
       "id": "2026-12-08-47",
-      "status": "approved",
+      "status": "posted",
       "text": "My front lever is about 5x what it was in 2024, and I train less than I did then.",
       "idea": "5x the level with less training",
       "format": "belief",
@@ -5106,12 +5106,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
+      "posted_at": "2026-12-10 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgyS32ClJ_G",
+      "threads_id": "17970139683243569",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-10T23:06:26.175406+00:00"
     },
     {
       "id": "2026-12-08-48",
