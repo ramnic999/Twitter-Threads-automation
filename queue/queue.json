@@ -5062,7 +5062,7 @@
     },
     {
       "id": "2026-12-08-46",
-      "status": "approved",
+      "status": "posted",
       "text": "I came back to front lever training 2 days a week, then 3, then 4, never more.\nMy full front lever was back in about 2 months.",
       "idea": "Training less: 2, 3, 4 days, full lever back in 2 months",
       "format": "belief",
@@ -5079,12 +5079,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-10 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2131118343700770939",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dgx-SdwjzAc",
+      "threads_id": "17898198366433658",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-10T20:06:34.754383+00:00"
     },
     {
       "id": "2026-12-08-47",
