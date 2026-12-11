@@ -5209,7 +5209,7 @@
     },
     {
       "id": "2026-12-08-49",
-      "status": "approved",
+      "status": "posted",
       "text": "In 2024 I posted my first front lever, a 6-second hold.\nThe people who saw it didn't even know I trained. I wanted their attention, and chasing it pushed me to train almost every day.",
       "idea": "First posted front lever was for attention",
       "format": "belief",
@@ -5226,12 +5226,13 @@
       "topic_tag": "Mindset",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-11 09:06 EST",
+      "x_url": "https://x.com/i/web/status/2131390105868763470",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dgz53wVFJ_z",
+      "threads_id": "18120296566832661",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-11T14:06:25.366761+00:00"
     },
     {
       "id": "2026-12-08-50",
