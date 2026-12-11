@@ -5290,7 +5290,7 @@
     },
     {
       "id": "2026-12-08-52",
-      "status": "approved",
+      "status": "posted",
       "text": "When my front lever stops moving, I change the one thing that's wrong.\nThrowing the whole plan away just restarts the clock.",
       "idea": "Change one thing when front lever stalls",
       "format": "technical",
@@ -5307,12 +5307,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
+      "posted_at": "2026-12-11 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dg03qsVm3QS",
+      "threads_id": "18181255945455614",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-11T23:06:25.711783+00:00"
     },
     {
       "id": "2026-12-08-53",
