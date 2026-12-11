@@ -5182,7 +5182,7 @@
     },
     {
       "id": "2026-12-08-48",
-      "status": "approved",
+      "status": "posted",
       "text": "After front lever, I'm chasing the SAT, and my 1-second hold doesn't count yet.\nI'll build it the way I rebuilt my front lever: few sessions, clean reps.",
       "idea": "Chasing the SAT the same careful way",
       "format": "belief",
@@ -5199,12 +5199,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
+      "posted_at": "2026-12-10 21:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DgyneUqlKWa",
+      "threads_id": "18122002031083667",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-11T02:06:26.805046+00:00"
     },
     {
       "id": "2026-12-08-49",
