@@ -5457,7 +5457,7 @@
     },
     {
       "id": "2026-12-08-56",
-      "status": "approved",
+      "status": "posted",
       "text": "What got you into calisthenics?",
       "idea": "What got you into calisthenics",
       "format": "connect",
@@ -5474,12 +5474,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-12 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2131843100528251148",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dg3H3pAlFFk",
+      "threads_id": "17903908104612754",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-12T20:06:28.214599+00:00"
     },
     {
       "id": "2026-12-08-57",
