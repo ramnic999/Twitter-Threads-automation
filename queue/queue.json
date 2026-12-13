@@ -5590,7 +5590,7 @@
     },
     {
       "id": "2026-12-08-59",
-      "status": "approved",
+      "status": "posted",
       "text": "What's the hardest part of calisthenics for you right now?",
       "idea": "Hardest part of calisthenics right now",
       "format": "connect",
@@ -5607,12 +5607,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-12-08",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-13 09:06 EST",
+      "x_url": "https://x.com/i/web/status/2132114886545035561",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dg5DdrBlgkE",
+      "threads_id": "18400115845231939",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-13T14:06:28.297320+00:00"
     },
     {
       "id": "2026-12-08-60",
