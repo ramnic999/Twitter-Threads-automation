@@ -5961,7 +5961,7 @@
     },
     {
       "id": "2026-12-14-01",
-      "status": "approved",
+      "status": "posted",
       "text": "In 2024 every front lever session had a max hold in it.\nNow I only max out on test days, and I progress every month.",
       "idea": "Max holds every session in 2024 vs max only on test days now",
       "format": "belief",
@@ -5978,12 +5978,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
+      "posted_at": "2026-12-14 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dg8mEfVD7lU",
+      "threads_id": "18081400430736998",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-14T23:06:35.338137+00:00"
     },
     {
       "id": "2026-12-14-02",
