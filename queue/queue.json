@@ -26,7 +26,7 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 18,
         "likes": 0,
@@ -61,7 +61,7 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 16,
         "likes": 0,
@@ -96,7 +96,7 @@
         "reposts": 0,
         "quotes": 0
       },
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 18,
         "likes": 0,
@@ -136,7 +136,7 @@
       },
       "error": null,
       "length": "long",
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 12,
         "likes": 0,
@@ -176,7 +176,7 @@
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -216,7 +216,7 @@
         "quotes": 0
       },
       "error": null,
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -257,7 +257,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T14:09:33.325833+00:00",
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 6,
         "likes": 0,
@@ -298,7 +298,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T17:07:49.623408+00:00",
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -339,7 +339,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-17T20:07:48.554298+00:00",
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 10,
         "likes": 0,
@@ -380,7 +380,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-18T14:09:29.911437+00:00",
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 12,
         "likes": 0,
@@ -421,7 +421,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-18T17:08:00.213060+00:00",
-      "metrics_at": "2026-12-13 22:17 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -454,7 +454,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Df5U4SSj09x",
       "threads_id": "18101295737430311",
       "metrics": {
-        "views": 42,
+        "views": 44,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -462,7 +462,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-18T20:07:18.242609+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 11,
         "likes": 0,
@@ -503,7 +503,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-19T14:09:20.158993+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 8,
         "likes": 0,
@@ -544,7 +544,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-19T17:07:40.380419+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 11,
         "likes": 0,
@@ -585,7 +585,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-19T20:07:59.381611+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 15,
         "likes": 0,
@@ -626,7 +626,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-20T17:08:08.646221+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 12,
         "likes": 0,
@@ -667,7 +667,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-20T21:04:02.457969+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -708,7 +708,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-21T20:05:15.829127+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 8,
         "likes": 0,
@@ -749,7 +749,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-22T14:07:32.007388+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 4,
         "likes": 0,
@@ -790,7 +790,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-22T20:20:02.083196+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 10,
         "likes": 0,
@@ -905,7 +905,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "manual-18153831247543602",
@@ -929,7 +929,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "manual-17878248264585852",
@@ -953,7 +953,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "manual-17971533545964422",
@@ -977,7 +977,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "manual-18134839540741780",
@@ -1001,7 +1001,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "manual-17911193580577426",
@@ -1017,7 +1017,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/DfZ1loDl_6I",
       "threads_id": "17911193580577426",
       "metrics": {
-        "views": 105,
+        "views": 106,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -1025,7 +1025,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-01",
@@ -1059,7 +1059,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-23T18:34:49.003428+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 8,
         "likes": 0,
@@ -1101,7 +1101,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-23T20:55:35.551113+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 8,
         "likes": 0,
@@ -1143,7 +1143,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-24T00:48:25.929151+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-06",
@@ -1177,7 +1177,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-24T21:29:31.219827+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 7,
         "likes": 0,
@@ -1219,7 +1219,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-24T23:00:11.338303+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-08",
@@ -1253,7 +1253,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-25T02:06:23.630326+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-02",
@@ -1287,7 +1287,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-25T14:06:25.355259+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 7,
         "likes": 0,
@@ -1329,7 +1329,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-25T17:06:26.690249+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 6,
         "likes": 0,
@@ -1379,7 +1379,7 @@
         "quotes": 0,
         "bookmarks": 0
       },
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-11",
@@ -1413,7 +1413,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-25T23:06:27.707377+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-13",
@@ -1447,7 +1447,7 @@
       },
       "error": null,
       "posted_utc": "2026-11-26T02:06:30.000183+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-15",
@@ -1481,7 +1481,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-01T14:55:35.426171+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 5,
         "likes": 0,
@@ -1515,7 +1515,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgaeh-9iaPQ",
       "threads_id": "18137911636665981",
       "metrics": {
-        "views": 224,
+        "views": 226,
         "likes": 2,
         "replies": 11,
         "reposts": 0,
@@ -1523,7 +1523,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-01T17:06:32.177557+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 6,
         "likes": 0,
@@ -1565,7 +1565,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-01T20:06:25.519303+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 12,
         "likes": 0,
@@ -1607,7 +1607,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-01T23:06:31.089771+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-18",
@@ -1641,7 +1641,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-02T02:06:26.652900+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-19",
@@ -1675,7 +1675,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-02T14:06:27.686999+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -1717,7 +1717,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-02T17:06:34.526652+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -1759,7 +1759,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-02T20:06:32.349374+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -1801,7 +1801,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-02T23:06:43.212648+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-23",
@@ -1835,7 +1835,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-03T02:06:31.445799+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-24",
@@ -1861,7 +1861,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/DgfTguIFjrZ",
       "threads_id": "18191994445412114",
       "metrics": {
-        "views": 99,
+        "views": 100,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1869,7 +1869,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-03T14:06:24.654431+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 1,
         "likes": 0,
@@ -1911,7 +1911,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-03T17:06:24.955939+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 1,
         "likes": 0,
@@ -1953,7 +1953,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-03T20:06:36.812076+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 1,
         "likes": 0,
@@ -1995,7 +1995,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-03T23:06:27.471732+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-28",
@@ -2029,7 +2029,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-04T02:06:37.380444+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-29",
@@ -2055,7 +2055,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgh4TsQkQXv",
       "threads_id": "17966646909233428",
       "metrics": {
-        "views": 359,
+        "views": 360,
         "likes": 1,
         "replies": 8,
         "reposts": 0,
@@ -2063,7 +2063,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-04T14:06:29.692654+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 4,
         "likes": 0,
@@ -2105,7 +2105,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-04T17:06:27.263180+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -2139,7 +2139,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/DgihgJsieFp",
       "threads_id": "17918425092501060",
       "metrics": {
-        "views": 809,
+        "views": 811,
         "likes": 1,
         "replies": 12,
         "reposts": 0,
@@ -2147,7 +2147,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-04T20:06:25.048320+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -2181,7 +2181,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgi2GkfFN9T",
       "threads_id": "18056511206815292",
       "metrics": {
-        "views": 48,
+        "views": 49,
         "likes": 1,
         "replies": 3,
         "reposts": 1,
@@ -2189,7 +2189,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-04T23:06:26.343340+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-33",
@@ -2223,7 +2223,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-05T02:06:25.292545+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-23-34",
@@ -2257,7 +2257,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-05T14:06:37.400099+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -2299,7 +2299,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-05T17:06:24.467447+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -2340,7 +2340,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-05T20:06:26.979581+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -2373,7 +2373,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgla5utFmf9",
       "threads_id": "18132608857844277",
       "metrics": {
-        "views": 42,
+        "views": 43,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -2381,7 +2381,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-05T23:06:26.842117+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-16-19",
@@ -2406,7 +2406,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dglvf1kji2N",
       "threads_id": "18001928478061577",
       "metrics": {
-        "views": 789,
+        "views": 790,
         "likes": 6,
         "replies": 20,
         "reposts": 0,
@@ -2414,7 +2414,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-06T02:06:25.167676+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-11-16-20",
@@ -2447,7 +2447,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-06T14:06:30.599119+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 1,
         "likes": 0,
@@ -2488,7 +2488,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-06T17:06:23.796117+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 1,
         "likes": 0,
@@ -2520,7 +2520,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-12-01-01",
@@ -2554,7 +2554,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-06T20:06:24.316862+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 9,
         "likes": 0,
@@ -2596,7 +2596,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-06T23:06:33.426250+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-12-01-03",
@@ -2630,7 +2630,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-07T02:06:26.676069+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-12-01-04",
@@ -2656,7 +2656,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgpmr-4Fu_c",
       "threads_id": "18670849450056258",
       "metrics": {
-        "views": 935,
+        "views": 937,
         "likes": 10,
         "replies": 17,
         "reposts": 0,
@@ -2664,7 +2664,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-07T14:06:24.864405+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -2706,7 +2706,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-07T17:06:30.787155+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 4,
         "likes": 0,
@@ -2748,7 +2748,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-07T20:06:38.839803+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:45 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -2790,7 +2790,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-07T23:06:28.243079+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-12-01-08",
@@ -2824,7 +2824,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-08T02:06:26.455353+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "2026-12-01-09",
@@ -3554,7 +3554,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "manual-18115802584886228",
@@ -3570,7 +3570,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/DgTng1CDVlM",
       "threads_id": "18115802584886228",
       "metrics": {
-        "views": 18,
+        "views": 19,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -3578,7 +3578,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:45 UTC"
     },
     {
       "id": "manual-18133849729702277",
@@ -3602,7 +3602,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18083375834377494",
@@ -3626,7 +3626,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18031526642699807",
@@ -3650,7 +3650,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18351296017255495",
@@ -3674,7 +3674,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18039802967887259",
@@ -3698,7 +3698,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18137459332666714",
@@ -3722,7 +3722,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18292273195291094",
@@ -3746,7 +3746,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18132773066313026",
@@ -3770,7 +3770,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18362303917173858",
@@ -3786,7 +3786,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/DgqJbPrkkkn",
       "threads_id": "18362303917173858",
       "metrics": {
-        "views": 25,
+        "views": 26,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -3794,7 +3794,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18119796800324629",
@@ -3818,7 +3818,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-01",
@@ -4712,7 +4712,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-08T14:06:41.014362+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -4754,7 +4754,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-08T17:06:37.821586+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 4,
         "likes": 0,
@@ -4788,7 +4788,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgs0rx4H_je",
       "threads_id": "17899218162426760",
       "metrics": {
-        "views": 128,
+        "views": 129,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -4796,7 +4796,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-08T20:06:26.486931+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 4,
         "likes": 0,
@@ -4838,7 +4838,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-08T23:06:30.867904+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-38",
@@ -4864,7 +4864,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgtd6BqG6he",
       "threads_id": "18665580931012485",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -4872,7 +4872,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-09T02:06:39.940496+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-39",
@@ -4906,7 +4906,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-09T14:06:24.088600+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -4948,7 +4948,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-09T17:06:26.449455+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -4990,7 +4990,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-09T20:06:39.247011+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -5032,7 +5032,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-09T23:06:27.823588+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-43",
@@ -5066,7 +5066,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-10T02:06:28.343843+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-44",
@@ -5100,7 +5100,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-10T14:06:35.795662+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -5142,7 +5142,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-10T17:06:27.856271+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -5176,7 +5176,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dgx-SdwjzAc",
       "threads_id": "17898198366433658",
       "metrics": {
-        "views": 102,
+        "views": 103,
         "likes": 2,
         "replies": 0,
         "reposts": 0,
@@ -5184,7 +5184,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-10T20:06:34.754383+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 3,
         "likes": 0,
@@ -5226,7 +5226,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-10T23:06:26.175406+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-48",
@@ -5260,7 +5260,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-11T02:06:26.805046+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-49",
@@ -5294,7 +5294,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-11T14:06:25.366761+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 1,
         "likes": 0,
@@ -5336,7 +5336,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-11T17:06:27.508447+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 2,
         "likes": 0,
@@ -5378,7 +5378,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-11T20:06:35.101284+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC",
+      "metrics_at": "2026-12-15 02:46 UTC",
       "x_metrics": {
         "views": 1,
         "likes": 0,
@@ -5412,7 +5412,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg03qsVm3QS",
       "threads_id": "18181255945455614",
       "metrics": {
-        "views": 144,
+        "views": 145,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -5420,7 +5420,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-11T23:06:25.711783+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-53",
@@ -5446,7 +5446,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg1MQzGEXVu",
       "threads_id": "18003211142826169",
       "metrics": {
-        "views": 135,
+        "views": 136,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -5454,7 +5454,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-12T02:06:22.179918+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-54",
@@ -5480,7 +5480,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg2eqa9lvyd",
       "threads_id": "18036014327683155",
       "metrics": {
-        "views": 137,
+        "views": 138,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -5488,7 +5488,15 @@
       },
       "error": null,
       "posted_utc": "2026-12-12T14:06:26.520633+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC",
+      "x_metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-12-08-55",
@@ -5514,7 +5522,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg2zQkXGgnK",
       "threads_id": "18005894573816502",
       "metrics": {
-        "views": 312,
+        "views": 313,
         "likes": 2,
         "replies": 0,
         "reposts": 0,
@@ -5522,7 +5530,15 @@
       },
       "error": null,
       "posted_utc": "2026-12-12T17:06:22.782280+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC",
+      "x_metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-12-08-56",
@@ -5548,7 +5564,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg3H3pAlFFk",
       "threads_id": "17903908104612754",
       "metrics": {
-        "views": 42,
+        "views": 46,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -5556,7 +5572,15 @@
       },
       "error": null,
       "posted_utc": "2026-12-12T20:06:28.214599+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC",
+      "x_metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
     },
     {
       "id": "2026-12-08-57",
@@ -5582,7 +5606,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg3cdsQGUFZ",
       "threads_id": "18120222776030352",
       "metrics": {
-        "views": 125,
+        "views": 129,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -5590,7 +5614,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-12T23:06:28.637346+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-58",
@@ -5616,7 +5640,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg3xD_TkbCP",
       "threads_id": "18041278199855629",
       "metrics": {
-        "views": 99,
+        "views": 106,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -5624,7 +5648,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-13T02:06:25.134072+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-59",
@@ -5650,7 +5674,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg5DdrBlgkE",
       "threads_id": "18400115845231939",
       "metrics": {
-        "views": 585,
+        "views": 725,
         "likes": 2,
         "replies": 2,
         "reposts": 0,
@@ -5658,7 +5682,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-13T14:06:28.297320+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-60",
@@ -5684,7 +5708,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg5YDrCFnFt",
       "threads_id": "18137115628692063",
       "metrics": {
-        "views": 306,
+        "views": 321,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -5692,7 +5716,7 @@
       },
       "error": null,
       "posted_utc": "2026-12-13T17:06:23.965753+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-61",
@@ -5718,15 +5742,15 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg5sp44mFP-",
       "threads_id": "18119924486155887",
       "metrics": {
-        "views": 308,
+        "views": 344,
         "likes": 0,
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
         "quotes": 0
       },
       "error": null,
       "posted_utc": "2026-12-13T20:06:24.175916+00:00",
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-62",
@@ -5751,9 +5775,16 @@
       "x_url": null,
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg6BQMfGwRs",
       "threads_id": "17920412976566770",
-      "metrics": null,
+      "metrics": {
+        "views": 400,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-12-13T23:06:24.207976+00:00"
+      "posted_utc": "2026-12-13T23:06:24.207976+00:00",
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-63",
@@ -5778,9 +5809,16 @@
       "x_url": null,
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg6V3IujCVm",
       "threads_id": "17939253885426892",
-      "metrics": null,
+      "metrics": {
+        "views": 929,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-12-14T02:06:28.322170+00:00"
+      "posted_utc": "2026-12-14T02:06:28.322170+00:00",
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-64",
@@ -5805,9 +5843,16 @@
       "x_url": "https://x.com/i/web/status/2132477269310403000",
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg7oQXVFiZO",
       "threads_id": "18137993047846421",
-      "metrics": null,
+      "metrics": {
+        "views": 153,
+        "likes": 1,
+        "replies": 2,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-12-14T14:06:27.179233+00:00"
+      "posted_utc": "2026-12-14T14:06:27.179233+00:00",
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-65",
@@ -5832,9 +5877,16 @@
       "x_url": "https://x.com/i/web/status/2132522579579797927",
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg783IvFGdA",
       "threads_id": "18650958895046961",
-      "metrics": null,
+      "metrics": {
+        "views": 92,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-12-14T17:06:29.865102+00:00"
+      "posted_utc": "2026-12-14T17:06:29.865102+00:00",
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-08-66",
@@ -5859,9 +5911,16 @@
       "x_url": "https://x.com/i/web/status/2132567912896712990",
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg8RekJj5cg",
       "threads_id": "17910058848350982",
-      "metrics": null,
+      "metrics": {
+        "views": 34,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-12-14T20:06:38.542921+00:00"
+      "posted_utc": "2026-12-14T20:06:38.542921+00:00",
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18403080802167992",
@@ -5885,7 +5944,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18103926287081178",
@@ -5909,7 +5968,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18103012691108681",
@@ -5925,7 +5984,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg03csRlSUv",
       "threads_id": "18103012691108681",
       "metrics": {
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -5933,7 +5992,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "manual-18165034207509414",
@@ -5949,7 +6008,7 @@
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg503n9EgrC",
       "threads_id": "18165034207509414",
       "metrics": {
-        "views": 13,
+        "views": 21,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -5957,7 +6016,7 @@
       },
       "error": null,
       "warnings": [],
-      "metrics_at": "2026-12-13 22:18 UTC"
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-14-01",
@@ -5982,9 +6041,16 @@
       "x_url": null,
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg8mEfVD7lU",
       "threads_id": "18081400430736998",
-      "metrics": null,
+      "metrics": {
+        "views": 290,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-12-14T23:06:35.338137+00:00"
+      "posted_utc": "2026-12-14T23:06:35.338137+00:00",
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-14-02",
@@ -6009,9 +6075,16 @@
       "x_url": null,
       "threads_url": "https://www.threads.com/@mikeycalis/post/Dg86p4HGKkt",
       "threads_id": "18124225120993747",
-      "metrics": null,
+      "metrics": {
+        "views": 25,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
       "error": null,
-      "posted_utc": "2026-12-15T02:06:27.111700+00:00"
+      "posted_utc": "2026-12-15T02:06:27.111700+00:00",
+      "metrics_at": "2026-12-15 02:46 UTC"
     },
     {
       "id": "2026-12-14-03",
@@ -6870,6 +6943,54 @@
       "threads_id": null,
       "metrics": null,
       "error": null
+    },
+    {
+      "id": "manual-18018122025003139",
+      "status": "posted",
+      "text": "It is how it is 🤷🏻‍♂️\n\n#calisthenics #frontlever #lie",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-12-14",
+      "posted_at": "2026-12-14T21:52:19+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dg8dlpMlazY",
+      "threads_id": "18018122025003139",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-12-15 02:46 UTC"
+    },
+    {
+      "id": "manual-17933067708184338",
+      "status": "posted",
+      "text": "Rest is part of front lever training, not a break from it.\n\nIn 2024 I trained front lever five or six days a week and didn’t take rest seriously. At the end of that year I hurt my lower back.\n\nNow I plan sleep, sauna and cold plunges, and front lever four days a week, never more. How many rest days did you take last week?\n\n#calisthenics #frontlever #injury #rest #recovery",
+      "format": "manual",
+      "source": "manual",
+      "cta": "none",
+      "story_id": "none",
+      "created_at": "2026-12-14",
+      "posted_at": "2026-12-14T18:25:00+0000",
+      "x_url": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dg8F3ISjirn",
+      "threads_id": "17933067708184338",
+      "metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "error": null,
+      "warnings": [],
+      "metrics_at": "2026-12-15 02:46 UTC"
     }
   ]
 }
