@@ -6366,7 +6366,7 @@
     },
     {
       "id": "2026-12-14-10",
-      "status": "approved",
+      "status": "posted",
       "text": "Bent arms make my front lever feel easier, because they turn it into a different skill.\nWhen my arms start to bend, I end the set and go back to a progression I can hold with straight arms.",
       "idea": "Bent arms make the lever feel easier because it becomes a different skill",
       "format": "technical",
@@ -6383,12 +6383,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-16 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2133292650987958354",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhBbDH3ie9X",
+      "threads_id": "18448717474195730",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-16T20:06:28.723648+00:00"
     },
     {
       "id": "2026-12-14-11",
