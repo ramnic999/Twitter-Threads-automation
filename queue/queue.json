@@ -6724,7 +6724,7 @@
     },
     {
       "id": "2026-12-14-20",
-      "status": "approved",
+      "status": "posted",
       "text": "I came back in February 2026 unable to do one pull-up.\nAbout 3 weeks later I did 10.",
       "idea": "0 pull-ups in Feb 2026 to 10 about 3 weeks later",
       "format": "attention",
@@ -6741,12 +6741,13 @@
       "topic_tag": "Fitness",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
+      "posted_at": "2026-12-18 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhG5PMuGrJ3",
+      "threads_id": "18141302515708896",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-18T23:06:28.415018+00:00"
     },
     {
       "id": "2026-12-14-21",
