@@ -6670,7 +6670,7 @@
     },
     {
       "id": "2026-12-14-18",
-      "status": "approved",
+      "status": "posted",
       "text": "Front lever 5-6 days a week felt like free progress in 2024.\nIt was a credit card, and the bill came that December: over a year out.",
       "idea": "Analogy: overtraining as a credit card, the bill came in December 2024",
       "format": "analogy",
@@ -6687,12 +6687,13 @@
       "topic_tag": "Health",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-18 09:06 EST",
+      "x_url": "https://x.com/i/web/status/2133926848719700211",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhF7ct7oDux",
+      "threads_id": "18276904447305717",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-18T14:06:33.605438+00:00"
     },
     {
       "id": "2026-12-14-19",
