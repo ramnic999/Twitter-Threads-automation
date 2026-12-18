@@ -6697,7 +6697,7 @@
     },
     {
       "id": "2026-12-14-19",
-      "status": "approved",
+      "status": "posted",
       "text": "In 2024 I had 3 front lever pull-ups, training 5-6 days a week.\nIn 2026 I got to 4, training 4 days max.",
       "idea": "3 FL pull-ups on 5-6 days in 2024 vs 4 on 4 days max in 2026",
       "format": "proof",
@@ -6714,12 +6714,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-18 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2133972139329868103",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhGQC3eINjd",
+      "threads_id": "18117318683130813",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-18T17:06:31.559453+00:00"
     },
     {
       "id": "2026-12-14-20",
