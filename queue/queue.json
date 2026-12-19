@@ -6857,7 +6857,7 @@
     },
     {
       "id": "2026-12-14-23",
-      "status": "approved",
+      "status": "posted",
       "text": "My first front lever post was a 6-second hold.\nNow I hold super wide front lever touches.",
       "idea": "First front lever post was a 6-second hold; now super wide touch holds",
       "format": "attention",
@@ -6874,12 +6874,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-19 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2134334524871876982",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhI01pukcA-",
+      "threads_id": "18150876223571676",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-19T17:06:31.222815+00:00"
     },
     {
       "id": "2026-12-14-24",
