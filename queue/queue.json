@@ -7051,7 +7051,7 @@
     },
     {
       "id": "2026-12-14-28",
-      "status": "approved",
+      "status": "posted",
       "text": "How old were you when you started calisthenics?\n\nI'll start: 15, with pull-ups, dips and push-ups.",
       "idea": "Question: how old were you when you started, he started at 15",
       "format": "question",
@@ -7068,12 +7068,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-20 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2134696910627688958",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhLZoeRIEIO",
+      "threads_id": "18120727577325865",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-20T17:06:31.531663+00:00"
     },
     {
       "id": "2026-12-14-29",
