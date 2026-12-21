@@ -7306,7 +7306,7 @@
     },
     {
       "id": "2026-12-14-35",
-      "status": "approved",
+      "status": "posted",
       "text": "Calisthenics guys, what did you train today?",
       "idea": "Connect: what did you train today",
       "format": "connect",
@@ -7323,12 +7323,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-12-14",
-      "posted_at": null,
+      "posted_at": "2026-12-21 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhOnpAqHM21",
+      "threads_id": "17959188672323319",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-21T23:06:37.272440+00:00"
     },
     {
       "id": "manual-18018122025003139",
