@@ -7934,7 +7934,7 @@
     },
     {
       "id": "2026-12-21-10",
-      "status": "approved",
+      "status": "posted",
       "text": "Calisthenics guys, do you train alone or with a training partner?",
       "idea": "Open question: train alone or with a partner",
       "format": "connect",
@@ -7951,12 +7951,13 @@
       "topic_tag": "Calisthenics",
       "warnings": [],
       "created_at": "2026-12-21",
-      "posted_at": null,
+      "posted_at": "2026-12-23 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhTxN_5lXBx",
+      "threads_id": "17871314808679439",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-23T23:06:30.819337+00:00"
     },
     {
       "id": "2026-12-21-11",
