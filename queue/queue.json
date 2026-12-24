@@ -7988,7 +7988,7 @@
     },
     {
       "id": "2026-12-21-12",
-      "status": "approved",
+      "status": "posted",
       "text": "Training front lever 5-6 days a week ended in nerve damage in my lower back.\nOn 27 December 2024 I couldn't do anything. The rest days I skipped would've cost me far less than the year I lost.",
       "idea": "Injury date and nerve damage, skipped rest days cost less than the lost year",
       "format": "belief",
@@ -8005,12 +8005,13 @@
       "topic_tag": "Health",
       "warnings": [],
       "created_at": "2026-12-21",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-24 09:06 EST",
+      "x_url": "https://x.com/i/web/status/2136101172112998824",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhVYN0oFUty",
+      "threads_id": "18449596960181520",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-24T14:06:31.933531+00:00"
     },
     {
       "id": "2026-12-21-13",
