@@ -8128,7 +8128,7 @@
     },
     {
       "id": "2026-12-21-15",
-      "status": "approved",
+      "status": "posted",
       "text": "Sometimes the gap between two front lever progressions is too big for me.\nThen I train exercises in between instead of forcing the harder one.",
       "idea": "Gap between progressions too big: train exercises in between",
       "format": "technical",
@@ -8145,12 +8145,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-21",
-      "posted_at": null,
+      "posted_at": "2026-12-24 18:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhWWA-VGwTF",
+      "threads_id": "18124266859955239",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-24T23:06:32.309327+00:00"
     },
     {
       "id": "2026-12-21-16",
