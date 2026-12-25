@@ -8295,7 +8295,7 @@
     },
     {
       "id": "2026-12-21-19",
-      "status": "approved",
+      "status": "posted",
       "text": "How do I train pull? Someone asked me this.\nFront lever 4 days a week max, only progressions I can control, and max attempts only when I test.",
       "idea": "Answer: how do you train pull",
       "format": "answer",
@@ -8312,12 +8312,13 @@
       "topic_tag": "Fitness",
       "warnings": [],
       "created_at": "2026-12-21",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-25 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2136554138657792054",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhYmM5toO4P",
+      "threads_id": "18450759895197567",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-25T20:06:27.616379+00:00"
     },
     {
       "id": "2026-12-21-20",
