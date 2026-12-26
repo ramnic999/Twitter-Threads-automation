@@ -8447,7 +8447,7 @@
     },
     {
       "id": "2026-12-21-23",
-      "status": "approved",
+      "status": "posted",
       "text": "Front lever 4 days a week is my ceiling now, even when I feel strong.\nA lower back injury in December 2024 set that ceiling.",
       "idea": "Front lever ceiling of 4 days a week set by the injury",
       "format": "belief",
@@ -8464,12 +8464,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-21",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-26 12:06 EST",
+      "x_url": "https://x.com/i/web/status/2136871235719942160",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dha2ZpsiTTK",
+      "threads_id": "18351451036255663",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-26T17:06:29.332496+00:00"
     },
     {
       "id": "2026-12-21-24",
