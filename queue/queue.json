@@ -8349,7 +8349,7 @@
     },
     {
       "id": "2026-12-21-21",
-      "status": "approved",
+      "status": "posted",
       "text": "Strong straddle front lever doesn't automatically make me ready for full.\nThe full is a longer lever, so I train it as its own position.",
       "idea": "Straddle strength doesn't automatically mean ready for full",
       "format": "technical",
@@ -8366,12 +8366,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-21",
-      "posted_at": null,
+      "posted_at": "2026-12-25 21:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhZPZptFI_K",
+      "threads_id": "17928030123225344",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-26T02:06:26.856386+00:00"
     },
     {
       "id": "2026-12-21-22",
