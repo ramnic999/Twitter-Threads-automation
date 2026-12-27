@@ -8668,7 +8668,7 @@
     },
     {
       "id": "2026-12-21-29",
-      "status": "approved",
+      "status": "posted",
       "text": "Have you ever lost a skill you worked hard for?\n\nI lost my full front lever and every pull-up after my back injury in December 2024.",
       "idea": "Question with own answer: ever lost a skill",
       "format": "question",
@@ -8685,12 +8685,13 @@
       "topic_tag": "Mindset",
       "warnings": [],
       "created_at": "2026-12-21",
-      "posted_at": null,
-      "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "posted_at": "2026-12-27 15:06 EST",
+      "x_url": "https://x.com/i/web/status/2137278934685548572",
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhdvzOGDzL4",
+      "threads_id": "18086037971554072",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-27T20:06:32.640180+00:00"
     },
     {
       "id": "2026-12-21-30",
