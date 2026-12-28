@@ -32,6 +32,7 @@ Steps 1-4 below only apply if he sends reels again.
    Automatic discovery of other accounts' posts isn't possible for free (Threads needs Meta App Review).
 
 ## How the system works
+- Dec 28 2026: X posting is OFF (owner's choice: 97 posts, median 4 views). `platforms` = threads only. X code stays; add "x" back to turn it on.
 - `scripts/generate.py`: story bank + niche research + real questions + results of recent posts + transcripts -> Claude ->
   21 posts (2 lead-magnet "comment FRONT" + 1 direct-offer "DM me FRONT" per week) -> AI-tell check (`scripts/lint.py`)
   with one rewrite pass -> duplicate guard (last 60 posts) + 10-day story cooldown -> `queue/queue.json`.

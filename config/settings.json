@@ -19,7 +19,6 @@
   },
   "posts_per_week": 35,
   "platforms": [
-    "x",
     "threads"
   ],
   "claude_model": "claude-opus-5-5",
