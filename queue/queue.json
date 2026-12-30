@@ -9296,7 +9296,7 @@
     },
     {
       "id": "2026-12-28-09",
-      "status": "approved",
+      "status": "posted",
       "text": "At 170 cm and 66 kg, my front lever is a short, light lever.\nSomeone at 178 cm and 75 kg holding the same 5 seconds is doing more work than me, so I never compare hold times across bodies.",
       "idea": "Body size changes the lever, so he never compares hold times",
       "format": "technical",
@@ -9313,12 +9313,13 @@
       "topic_tag": "Fitness",
       "warnings": [],
       "created_at": "2026-12-28",
-      "posted_at": null,
+      "posted_at": "2026-12-30 09:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/Dhk0_DRkfkx",
+      "threads_id": "18130395164034931",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-30T14:06:31.908011+00:00"
     },
     {
       "id": "2026-12-28-10",
