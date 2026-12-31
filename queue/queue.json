@@ -9571,7 +9571,7 @@
     },
     {
       "id": "2026-12-28-16",
-      "status": "approved",
+      "status": "posted",
       "text": "At 18 I've already had to build my front lever twice.\nThe second time I did it carefully, and I'm way past the first.",
       "idea": "Built front lever twice by 18",
       "format": "attention",
@@ -9588,12 +9588,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-28",
-      "posted_at": null,
+      "posted_at": "2026-12-31 15:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhoC_M2FhuO",
+      "threads_id": "18157386871545919",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-31T20:06:34.765980+00:00"
     },
     {
       "id": "2026-12-28-17",
