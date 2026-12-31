@@ -9544,7 +9544,7 @@
     },
     {
       "id": "2026-12-28-15",
-      "status": "approved",
+      "status": "posted",
       "text": "The first front lever I showed anyone was a 6-second hold in 2024, to people who didn't even know I trained.\nTheir reaction is what I started training for. Now I train for the next clean second instead.",
       "idea": "First front lever shown to people who didn't know he trained, attention became the reason",
       "format": "belief",
@@ -9561,12 +9561,13 @@
       "topic_tag": "Mindset",
       "warnings": [],
       "created_at": "2026-12-28",
-      "posted_at": null,
+      "posted_at": "2026-12-31 12:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhnuYKPkeT4",
+      "threads_id": "17962823277314053",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2026-12-31T17:06:30.123428+00:00"
     },
     {
       "id": "2026-12-28-16",
