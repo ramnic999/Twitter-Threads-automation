@@ -9625,7 +9625,7 @@
     },
     {
       "id": "2026-12-28-18",
-      "status": "approved",
+      "status": "posted",
       "text": "Front lever rest days felt like falling behind in 2024.\nSo I barely took them, and my lower back made me take over a year off instead.",
       "idea": "Rest days felt like falling behind",
       "format": "belief",
@@ -9642,12 +9642,13 @@
       "topic_tag": "Health",
       "warnings": [],
       "created_at": "2026-12-28",
-      "posted_at": null,
+      "posted_at": "2026-12-31 21:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhosKoHkehS",
+      "threads_id": "17937249681427062",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2027-01-01T02:06:24.524166+00:00"
     },
     {
       "id": "2026-12-28-19",
