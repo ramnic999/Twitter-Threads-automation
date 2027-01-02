@@ -9795,7 +9795,7 @@
     },
     {
       "id": "2026-12-28-23",
-      "status": "approved",
+      "status": "posted",
       "text": "Advanced tuck is the front lever progression I'd never rush.\nIt's the first one with a flat back, where my hips have to stay up on their own.",
       "idea": "Advanced tuck is the progression he'd never rush, and why",
       "format": "technical",
@@ -9812,12 +9812,13 @@
       "topic_tag": "Front Lever",
       "warnings": [],
       "created_at": "2026-12-28",
-      "posted_at": null,
+      "posted_at": "2027-01-01 21:06 EST",
       "x_url": null,
-      "threads_url": null,
-      "threads_id": null,
+      "threads_url": "https://www.threads.com/@mikeycalis/post/DhrQ9jpjN94",
+      "threads_id": "18145710601718785",
       "metrics": null,
-      "error": null
+      "error": null,
+      "posted_utc": "2027-01-02T02:06:25.525440+00:00"
     },
     {
       "id": "2026-12-28-24",
